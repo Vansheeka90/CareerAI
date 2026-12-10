@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+BCA_0001,BCA,Cyber Security,8.46,81.14,59,73,23,4,4,6,Placed
+BCA_0002,BCA,Data Science,4.09,53.21,37,35,21,3,4,7,Not Placed
+BCA_0003,BCA,Cyber Security,8.33,80.63,41,66,38,5,4,4,Placed
+BCA_0004,BCA,Cyber Security,8.32,85.95,90,91,87,3,3,4,Placed
+BCA_0005,BCA,Cyber Security,9.39,96.47,46,20,43,3,4,0,Not Placed
+BCA_0006,BCA,Cyber Security,7.32,76.52,99,93,68,5,4,0,Placed
+BCA_0007,BCA,Software Development,6.16,98.09,100,70,59,7,1,6,Not Placed
+BCA_0008,BCA,Software Development,6.9,55.81,34,88,86,2,3,5,Not Placed
+BCA_0009,BCA,Data Science,4.94,65.58,45,27,82,3,4,6,Not Placed
+BCA_0010,BCA,Data Science,4.11,73.42,60,56,66,3,4,3,Not Placed
+BCA_0011,BCA,Web Development,9.27,75.15,88,49,97,7,3,5,Placed
+BCA_0012,BCA,Data Science,6.33,45.74,34,68,30,3,2,6,Not Placed
+BCA_0013,BCA,Software Development,7.98,65.16,92,72,66,7,3,2,Placed
+BCA_0014,BCA,Cyber Security,9.4,66.89,99,60,13,1,2,1,Not Placed
+BCA_0015,BCA,Software Development,5.61,59.73,88,28,93,1,2,2,Not Placed
+BCA_0016,BCA,Software Development,8.83,48.27,53,88,24,2,2,3,Not Placed
+BCA_0017,BCA,Data Science,8.42,76.08,64,78,54,4,0,0,Not Placed
+BCA_0018,BCA,Data Science,6.51,82.85,42,49,19,7,3,0,Not Placed
+BCA_0019,BCA,Cyber Security,7.78,44.77,75,93,29,8,4,4,Placed
+BCA_0020,BCA,Cyber Security,9.0,87.99,79,45,81,2,1,5,Placed
+BCA_0021,BCA,Software Development,4.21,64.55,54,86,92,7,4,7,Not Placed
+BCA_0022,BCA,Software Development,6.98,58.36,67,90,10,4,2,3,Not Placed
+BCA_0023,BCA,Data Science,9.76,69.97,53,44,13,3,1,7,Not Placed
+BCA_0024,BCA,Data Science,6.47,42.14,27,97,19,2,4,6,Not Placed
+BCA_0025,BCA,Data Science,5.51,88.64,47,45,19,3,1,2,Not Placed
+BCA_0026,BCA,Web Development,7.56,48.9,38,39,22,0,1,3,Not Placed
+BCA_0027,BCA,Data Science,5.89,45.22,58,53,53,7,0,3,Not Placed
+BCA_0028,BCA,Software Development,8.97,59.38,76,56,86,5,2,7,Not Placed
+BCA_0029,BCA,Software Development,8.84,57.37,67,38,81,6,0,3,Placed
+BCA_0030,BCA,Software Development,8.94,80.96,21,50,39,2,0,0,Not Placed
+BCA_0031,BCA,Cyber Security,5.28,79.44,30,32,100,7,1,7,Not Placed
+BCA_0032,BCA,Software Development,9.89,63.47,62,27,22,4,3,2,Not Placed
+BCA_0033,BCA,Data Science,5.69,54.0,80,95,73,8,3,3,Placed
+BCA_0034,BCA,Software Development,5.18,86.64,47,73,83,2,3,5,Not Placed
+BCA_0035,BCA,Cyber Security,8.44,65.06,58,66,30,8,3,1,Not Placed
+BCA_0036,BCA,Software Development,4.76,63.91,36,66,94,6,2,5,Not Placed
+BCA_0037,BCA,Web Development,6.47,96.86,72,35,99,4,0,5,Not Placed
+BCA_0038,BCA,Web Development,8.87,59.17,72,48,28,7,4,1,Placed
+BCA_0039,BCA,Data Science,5.11,46.82,77,24,25,0,1,7,Not Placed
+BCA_0040,BCA,Cyber Security,4.82,70.41,20,77,92,7,3,6,Not Placed
+BCA_0041,BCA,Web Development,7.31,85.17,39,33,14,8,1,3,Not Placed
+BCA_0042,BCA,Data Science,9.07,60.78,52,52,53,3,4,6,Placed
+BCA_0043,BCA,Cyber Security,5.88,67.58,58,43,95,5,1,7,Not Placed
+BCA_0044,BCA,Web Development,9.05,75.01,70,95,65,5,1,6,Placed
+BCA_0045,BCA,Software Development,4.25,70.18,49,68,50,3,4,1,Not Placed
+BCA_0046,BCA,Web Development,4.11,83.95,38,61,27,8,4,1,Not Placed
+BCA_0047,BCA,Software Development,7.15,69.8,36,28,97,7,4,2,Not Placed
+BCA_0048,BCA,Web Development,7.03,89.03,65,65,84,4,2,3,Placed
+BCA_0049,BCA,Software Development,8.15,78.24,96,95,56,1,4,6,Placed
+BCA_0050,BCA,Data Science,5.02,89.04,52,81,88,7,3,0,Not Placed
+BCA_0051,BCA,Data Science,6.4,51.08,53,75,41,6,3,0,Not Placed
+BCA_0052,BCA,Software Development,4.45,96.6,76,21,22,3,3,1,Not Placed
+BCA_0053,BCA,Data Science,7.19,92.31,48,27,21,8,1,1,Not Placed
+BCA_0054,BCA,Web Development,8.83,41.17,100,80,21,0,4,2,Placed
+BCA_0055,BCA,Cyber Security,7.16,42.29,56,44,25,8,2,0,Not Placed
+BCA_0056,BCA,Data Science,6.36,53.65,25,82,47,1,3,7,Not Placed
+BCA_0057,BCA,Cyber Security,9.36,63.36,53,98,69,8,2,5,Placed
+BCA_0058,BCA,Data Science,5.29,89.52,32,47,93,0,4,6,Not Placed
+BCA_0059,BCA,Cyber Security,8.57,86.41,87,61,95,4,1,1,Placed
+BCA_0060,BCA,Data Science,7.83,79.27,72,44,98,0,4,0,Placed
+BCA_0061,BCA,Data Science,5.12,65.53,68,87,24,0,4,3,Not Placed
+BCA_0062,BCA,Cyber Security,8.32,78.63,47,64,82,8,1,2,Not Placed
+BCA_0063,BCA,Data Science,4.07,81.79,97,70,53,1,4,0,Placed
+BCA_0064,BCA,Cyber Security,6.04,68.59,35,82,85,4,4,4,Not Placed
+BCA_0065,BCA,Software Development,6.24,73.77,56,98,85,0,0,6,Not Placed
+BCA_0066,BCA,Software Development,6.41,49.7,88,52,87,0,0,2,Not Placed
+BCA_0067,BCA,Software Development,9.49,45.41,89,78,15,0,2,6,Placed
+BCA_0068,BCA,Cyber Security,6.91,58.33,61,76,77,7,4,6,Placed
+BCA_0069,BCA,Web Development,5.69,54.65,38,28,70,3,1,4,Not Placed
+BCA_0070,BCA,Web Development,8.41,52.7,49,27,30,5,1,1,Not Placed
+BCA_0071,BCA,Cyber Security,6.74,41.8,45,45,43,7,1,7,Not Placed
+BCA_0072,BCA,Web Development,9.98,57.56,37,42,71,6,2,6,Placed
+BCA_0073,BCA,Data Science,9.12,86.49,99,35,79,1,4,3,Placed
+BCA_0074,BCA,Software Development,4.64,79.61,43,90,43,6,0,0,Not Placed
+BCA_0075,BCA,Software Development,6.03,68.19,84,66,67,4,0,4,Not Placed
+BCA_0076,BCA,Data Science,7.67,65.98,37,40,63,7,4,0,Not Placed
+BCA_0077,BCA,Cyber Security,5.73,45.17,42,41,77,1,3,6,Not Placed
+BCA_0078,BCA,Web Development,6.11,95.83,84,89,78,8,4,3,Placed
+BCA_0079,BCA,Data Science,8.23,88.17,66,86,74,7,3,2,Placed
+BCA_0080,BCA,Data Science,9.33,68.07,58,64,41,0,4,2,Placed
+BCA_0081,BCA,Web Development,7.51,81.36,74,39,90,0,3,4,Placed
+BCA_0082,BCA,Web Development,8.66,73.13,45,74,57,1,3,1,Placed
+BCA_0083,BCA,Web Development,7.58,41.88,40,43,12,7,0,4,Not Placed
+BCA_0084,BCA,Software Development,5.11,78.06,39,87,54,4,0,0,Not Placed
+BCA_0085,BCA,Cyber Security,6.41,94.54,37,97,28,7,0,3,Not Placed
+BCA_0086,BCA,Data Science,5.03,56.26,72,26,14,7,3,5,Not Placed
+BCA_0087,BCA,Data Science,7.73,76.08,56,34,60,7,4,7,Not Placed
+BCA_0088,BCA,Cyber Security,8.21,83.25,32,88,50,0,0,7,Not Placed
+BCA_0089,BCA,Data Science,6.82,73.28,29,47,15,7,3,5,Not Placed
+BCA_0090,BCA,Software Development,6.48,92.61,55,33,87,2,0,4,Not Placed
+BCA_0091,BCA,Web Development,7.01,81.22,38,95,63,4,1,0,Placed
+BCA_0092,BCA,Web Development,7.22,94.65,59,73,53,2,3,0,Placed
+BCA_0093,BCA,Software Development,5.6,93.97,38,62,21,5,3,2,Not Placed
+BCA_0094,BCA,Data Science,8.54,53.41,86,61,97,7,3,2,Placed
+BCA_0095,BCA,Cyber Security,6.98,81.4,32,54,56,5,3,4,Not Placed
+BCA_0096,BCA,Software Development,6.7,51.96,79,42,38,2,1,3,Not Placed
+BCA_0097,BCA,Web Development,5.01,86.49,34,78,12,7,0,7,Not Placed
+BCA_0098,BCA,Software Development,4.88,57.35,45,91,78,6,4,7,Placed
+BCA_0099,BCA,Software Development,9.86,78.68,36,55,79,3,4,7,Placed
+BCA_0100,BCA,Cyber Security,8.92,64.25,32,65,91,0,4,7,Placed
+BCA_0101,BCA,Data Science,8.01,77.8,89,86,57,3,0,3,Not Placed
+BCA_0102,BCA,Data Science,7.03,84.88,45,85,21,5,0,6,Not Placed
+BCA_0103,BCA,Data Science,5.61,60.86,30,20,34,3,4,2,Not Placed
+BCA_0104,BCA,Data Science,6.14,54.99,35,85,14,1,2,2,Not Placed
+BCA_0105,BCA,Web Development,9.65,85.3,26,69,23,5,0,2,Not Placed
+BCA_0106,BCA,Software Development,5.27,77.96,89,21,79,3,4,2,Not Placed
+BCA_0107,BCA,Software Development,6.83,62.97,67,62,100,3,0,0,Not Placed
+BCA_0108,BCA,Cyber Security,7.36,53.7,74,20,99,4,1,0,Not Placed
+BCA_0109,BCA,Cyber Security,7.52,50.78,68,61,36,6,2,0,Not Placed
+BCA_0110,BCA,Cyber Security,4.42,88.16,85,33,62,6,1,6,Not Placed
+BCA_0111,BCA,Cyber Security,9.24,44.53,45,31,52,2,2,1,Not Placed
+BCA_0112,BCA,Data Science,9.26,94.75,86,29,80,4,4,5,Placed
+BCA_0113,BCA,Software Development,8.32,45.65,46,73,13,7,2,1,Not Placed
+BCA_0114,BCA,Data Science,5.81,50.03,40,72,96,5,3,0,Not Placed
+BCA_0115,BCA,Web Development,8.03,85.24,26,48,57,2,1,7,Not Placed
+BCA_0116,BCA,Data Science,9.55,72.94,51,68,22,8,4,3,Placed
+BCA_0117,BCA,Data Science,7.74,73.52,39,53,14,1,3,6,Not Placed
+BCA_0118,BCA,Web Development,5.78,57.78,56,67,63,5,1,6,Not Placed
+BCA_0119,BCA,Web Development,4.42,98.33,32,66,53,8,1,1,Not Placed
+BCA_0120,BCA,Cyber Security,9.33,56.98,35,79,69,8,4,2,Placed
+BCA_0121,BCA,Software Development,9.94,44.55,40,55,74,3,3,1,Not Placed
+BCA_0122,BCA,Web Development,8.35,47.26,79,99,14,6,2,0,Placed
+BCA_0123,BCA,Software Development,6.24,81.33,86,43,19,8,4,7,Placed
+BCA_0124,BCA,Software Development,4.02,65.96,72,59,29,7,4,4,Not Placed
+BCA_0125,BCA,Web Development,8.99,74.31,68,58,11,6,4,7,Placed
+BCA_0126,BCA,Cyber Security,9.88,72.73,57,34,16,1,0,5,Not Placed
+BCA_0127,BCA,Data Science,4.96,72.67,96,67,91,0,0,4,Not Placed
+BCA_0128,BCA,Cyber Security,5.66,53.05,32,63,56,6,2,5,Not Placed
+BCA_0129,BCA,Software Development,6.18,67.87,63,47,11,4,0,0,Not Placed
+BCA_0130,BCA,Data Science,6.51,66.45,92,97,18,6,2,4,Not Placed
+BCA_0131,BCA,Data Science,5.26,57.42,63,79,72,4,1,1,Not Placed
+BCA_0132,BCA,Web Development,7.82,78.72,61,24,59,4,1,6,Placed
+BCA_0133,BCA,Cyber Security,4.43,81.44,40,81,100,0,1,1,Not Placed
+BCA_0134,BCA,Data Science,6.41,46.14,21,84,53,5,1,1,Not Placed
+BCA_0135,BCA,Data Science,8.46,43.05,77,81,94,5,2,0,Placed
+BCA_0136,BCA,Data Science,6.44,61.34,59,93,75,7,1,0,Not Placed
+BCA_0137,BCA,Web Development,5.58,62.53,40,81,19,7,2,4,Not Placed
+BCA_0138,BCA,Cyber Security,5.03,42.63,80,60,14,1,3,2,Not Placed
+BCA_0139,BCA,Cyber Security,5.23,84.23,64,47,36,0,1,0,Not Placed
+BCA_0140,BCA,Web Development,8.33,51.43,40,66,57,8,4,4,Placed
+BCA_0141,BCA,Data Science,7.38,88.18,67,100,77,7,2,7,Placed
+BCA_0142,BCA,Data Science,9.48,56.53,88,22,47,2,1,2,Not Placed
+BCA_0143,BCA,Cyber Security,5.16,80.08,85,63,32,5,1,4,Not Placed
+BCA_0144,BCA,Software Development,7.54,52.04,42,27,85,4,1,6,Not Placed
+BCA_0145,BCA,Web Development,9.41,95.05,86,85,15,4,0,1,Placed
+BCA_0146,BCA,Cyber Security,5.83,84.68,64,63,100,0,3,5,Not Placed
+BCA_0147,BCA,Software Development,7.47,70.91,96,45,95,4,3,7,Placed
+BCA_0148,BCA,Data Science,7.04,59.74,42,32,90,3,0,5,Not Placed
+BCA_0149,BCA,Cyber Security,4.12,97.74,97,66,12,0,1,7,Not Placed
+BCA_0150,BCA,Software Development,5.91,86.03,45,22,60,7,3,3,Not Placed
+BCA_0151,BCA,Data Science,7.19,88.54,52,26,61,7,2,2,Not Placed
+BCA_0152,BCA,Web Development,9.65,91.9,43,80,27,5,0,0,Not Placed
+BCA_0153,BCA,Web Development,6.53,48.81,69,25,94,2,3,6,Not Placed
+BCA_0154,BCA,Web Development,4.8,71.12,24,91,78,7,0,1,Not Placed
+BCA_0155,BCA,Web Development,4.79,67.45,94,22,72,4,2,1,Not Placed
+BCA_0156,BCA,Software Development,5.87,78.27,91,57,77,8,4,7,Placed
+BCA_0157,BCA,Data Science,8.13,87.55,96,90,85,4,1,3,Placed
+BCA_0158,BCA,Data Science,5.33,56.17,93,81,10,0,0,0,Not Placed
+BCA_0159,BCA,Software Development,9.55,48.81,31,60,24,1,2,2,Not Placed
+BCA_0160,BCA,Cyber Security,8.6,60.33,76,38,80,1,3,4,Placed
+BCA_0161,BCA,Cyber Security,7.69,61.91,63,28,67,3,4,0,Placed
+BCA_0162,BCA,Cyber Security,7.88,41.98,20,36,18,3,4,7,Not Placed
+BCA_0163,BCA,Web Development,4.23,69.29,57,79,10,8,4,6,Not Placed
+BCA_0164,BCA,Software Development,5.2,47.85,97,87,34,2,1,4,Not Placed
+BCA_0165,BCA,Cyber Security,4.09,55.57,33,91,36,4,3,0,Not Placed
+BCA_0166,BCA,Cyber Security,7.89,83.29,35,38,38,3,2,1,Not Placed
+BCA_0167,BCA,Web Development,7.22,86.27,21,75,88,6,3,0,Placed
+BCA_0168,BCA,Cyber Security,4.09,93.4,83,51,89,2,1,5,Not Placed
+BCA_0169,BCA,Cyber Security,8.94,80.84,79,84,90,8,2,0,Placed
+BCA_0170,BCA,Web Development,7.17,84.15,65,66,88,5,4,5,Placed
+BCA_0171,BCA,Web Development,7.36,59.92,89,52,15,3,1,5,Not Placed
+BCA_0172,BCA,Software Development,5.18,94.65,59,77,27,8,2,5,Placed
+BCA_0173,BCA,Cyber Security,5.03,55.7,44,77,84,0,1,5,Not Placed
+BCA_0174,BCA,Data Science,9.79,53.03,70,99,22,3,4,3,Not Placed
+BCA_0175,BCA,Web Development,9.94,88.1,99,71,25,8,1,3,Placed
+BCA_0176,BCA,Software Development,6.24,48.93,76,51,76,8,3,7,Placed
+BCA_0177,BCA,Web Development,4.18,59.69,36,99,47,7,2,5,Not Placed
+BCA_0178,BCA,Web Development,9.69,62.03,34,67,41,4,0,7,Not Placed
+BCA_0179,BCA,Software Development,7.68,71.91,35,47,10,8,3,3,Not Placed
+BCA_0180,BCA,Web Development,4.02,58.21,98,49,98,6,4,5,Not Placed
+BCA_0181,BCA,Software Development,5.19,44.78,43,32,29,7,4,3,Not Placed
+BCA_0182,BCA,Web Development,7.41,95.69,70,66,35,3,1,3,Not Placed
+BCA_0183,BCA,Cyber Security,6.1,84.51,80,42,46,8,3,2,Placed
+BCA_0184,BCA,Web Development,9.14,40.01,47,47,75,4,1,2,Placed
+BCA_0185,BCA,Web Development,9.86,97.42,56,90,29,1,2,1,Not Placed
+BCA_0186,BCA,Cyber Security,7.99,66.33,36,38,57,2,0,2,Not Placed
+BCA_0187,BCA,Web Development,9.69,69.1,89,36,90,7,0,1,Not Placed
+BCA_0188,BCA,Data Science,6.24,59.97,56,33,36,2,0,5,Not Placed
+BCA_0189,BCA,Software Development,6.21,43.24,76,94,31,3,0,7,Not Placed
+BCA_0190,BCA,Data Science,4.08,40.42,57,40,19,7,3,7,Not Placed
+BCA_0191,BCA,Data Science,8.42,49.13,32,95,100,5,0,4,Placed
+BCA_0192,BCA,Cyber Security,5.25,58.67,49,27,47,0,3,0,Not Placed
+BCA_0193,BCA,Data Science,5.8,77.39,62,78,55,7,4,2,Not Placed
+BCA_0194,BCA,Software Development,8.86,67.61,24,74,29,7,3,1,Not Placed
+BCA_0195,BCA,Web Development,6.69,86.51,53,36,14,8,1,3,Not Placed
+BCA_0196,BCA,Data Science,4.89,79.23,32,39,75,2,2,4,Not Placed
+BCA_0197,BCA,Software Development,5.15,45.2,23,74,43,6,2,6,Not Placed
+BCA_0198,BCA,Software Development,6.09,83.14,33,73,87,5,0,1,Not Placed
+BCA_0199,BCA,Cyber Security,8.54,53.62,59,58,61,8,2,5,Placed
+BCA_0200,BCA,Data Science,8.32,54.47,100,42,81,6,0,5,Placed
+BCA_0201,BCA,Web Development,6.9,60.47,42,54,76,1,0,5,Not Placed
+BCA_0202,BCA,Web Development,5.52,80.14,89,78,41,4,3,2,Placed
+BCA_0203,BCA,Web Development,5.5,93.44,75,32,65,1,0,3,Not Placed
+BCA_0204,BCA,Cyber Security,7.74,67.62,23,76,39,7,3,5,Not Placed
+BCA_0205,BCA,Cyber Security,4.39,58.45,96,73,17,6,4,3,Not Placed
+BCA_0206,BCA,Cyber Security,8.7,71.16,44,71,77,4,1,6,Placed
+BCA_0207,BCA,Data Science,6.86,69.68,91,47,94,5,2,0,Not Placed
+BCA_0208,BCA,Software Development,7.7,68.46,67,41,58,3,0,1,Not Placed
+BCA_0209,BCA,Cyber Security,9.24,67.71,92,92,86,5,2,4,Placed
+BCA_0210,BCA,Data Science,7.76,83.66,58,93,26,6,3,2,Placed
+BCA_0211,BCA,Data Science,4.58,40.81,32,37,30,0,3,1,Not Placed
+BCA_0212,BCA,Data Science,8.46,99.15,46,38,32,2,1,2,Not Placed
+BCA_0213,BCA,Data Science,5.03,58.33,88,60,81,6,4,4,Placed
+BCA_0214,BCA,Data Science,4.71,74.22,96,81,96,5,4,4,Not Placed
+BCA_0215,BCA,Cyber Security,7.25,45.47,42,22,54,7,4,4,Placed
+BCA_0216,BCA,Web Development,5.16,55.71,71,56,81,2,3,4,Not Placed
+BCA_0217,BCA,Cyber Security,8.64,59.96,84,44,36,6,3,1,Placed
+BCA_0218,BCA,Cyber Security,8.36,70.6,28,93,46,8,1,1,Not Placed
+BCA_0219,BCA,Software Development,5.52,42.43,79,28,11,6,2,6,Not Placed
+BCA_0220,BCA,Data Science,7.09,82.81,30,89,29,2,3,6,Not Placed
+BCA_0221,BCA,Software Development,6.39,58.61,81,61,92,4,1,4,Not Placed
+BCA_0222,BCA,Data Science,7.74,89.81,20,77,88,6,0,1,Not Placed
+BCA_0223,BCA,Cyber Security,8.0,99.49,91,88,15,6,3,5,Placed
+BCA_0224,BCA,Data Science,4.04,59.0,31,85,62,2,3,0,Not Placed
+BCA_0225,BCA,Cyber Security,4.93,55.06,34,30,33,2,1,1,Not Placed
+BCA_0226,BCA,Web Development,5.69,97.21,68,72,65,7,2,7,Placed
+BCA_0227,BCA,Web Development,7.33,44.82,52,42,86,5,4,0,Not Placed
+BCA_0228,BCA,Web Development,5.2,54.54,84,51,88,3,4,1,Not Placed
+BCA_0229,BCA,Web Development,7.68,61.23,49,21,92,8,1,5,Not Placed
+BCA_0230,BCA,Web Development,6.41,84.37,60,76,45,0,1,7,Not Placed
+BCA_0231,BCA,Cyber Security,5.36,40.48,50,85,77,0,3,2,Not Placed
+BCA_0232,BCA,Software Development,4.43,87.17,45,59,47,5,3,6,Not Placed
+BCA_0233,BCA,Web Development,7.6,43.45,54,52,42,5,1,0,Not Placed
+BCA_0234,BCA,Cyber Security,7.64,61.9,25,60,24,2,2,6,Not Placed
+BCA_0235,BCA,Data Science,5.07,70.78,45,31,11,0,2,7,Not Placed
+BCA_0236,BCA,Data Science,9.36,51.65,79,63,14,6,0,4,Placed
+BCA_0237,BCA,Web Development,6.82,96.94,93,70,50,8,0,5,Not Placed
+BCA_0238,BCA,Data Science,7.87,63.72,42,62,91,7,0,6,Not Placed
+BCA_0239,BCA,Data Science,8.71,54.24,87,43,45,1,3,1,Not Placed
+BCA_0240,BCA,Web Development,5.12,66.89,93,72,47,3,2,2,Not Placed
+BCA_0241,BCA,Data Science,4.62,90.26,64,99,34,1,2,6,Not Placed
+BCA_0242,BCA,Software Development,8.16,85.57,25,75,17,6,2,0,Not Placed
+BCA_0243,BCA,Cyber Security,9.67,42.9,37,31,96,2,4,6,Not Placed
+BCA_0244,BCA,Software Development,7.49,50.09,82,96,46,4,0,7,Not Placed
+BCA_0245,BCA,Data Science,7.12,81.76,52,90,28,1,1,5,Not Placed
+BCA_0246,BCA,Data Science,5.25,67.71,100,47,28,3,0,2,Not Placed
+BCA_0247,BCA,Software Development,8.17,86.17,62,88,67,7,1,3,Not Placed
+BCA_0248,BCA,Web Development,4.15,87.8,35,22,100,1,4,5,Not Placed
+BCA_0249,BCA,Cyber Security,7.61,87.38,87,73,66,8,3,0,Not Placed
+BCA_0250,BCA,Data Science,7.84,44.03,74,44,35,0,4,0,Not Placed
+BCA_0251,BCA,Data Science,7.88,69.65,75,28,79,7,2,5,Placed
+BCA_0252,BCA,Web Development,4.43,93.53,57,79,47,7,1,3,Not Placed
+BCA_0253,BCA,Software Development,7.58,65.67,36,37,66,6,4,3,Not Placed
+BCA_0254,BCA,Cyber Security,5.03,58.67,77,22,72,4,0,5,Not Placed
+BCA_0255,BCA,Data Science,4.96,66.12,38,81,96,6,3,3,Placed
+BCA_0256,BCA,Software Development,5.86,98.28,39,59,67,5,4,0,Not Placed
+BCA_0257,BCA,Software Development,7.15,72.64,96,41,25,1,1,5,Not Placed
+BCA_0258,BCA,Cyber Security,9.44,94.06,65,67,79,3,0,3,Placed
+BCA_0259,BCA,Data Science,9.37,40.59,71,64,46,0,4,5,Placed
+BCA_0260,BCA,Web Development,8.66,77.55,54,77,66,8,4,2,Placed
+BCA_0261,BCA,Web Development,7.29,76.57,21,77,45,7,4,1,Placed
+BCA_0262,BCA,Software Development,5.95,95.4,62,97,63,6,4,6,Not Placed
+BCA_0263,BCA,Data Science,5.54,95.83,56,71,66,7,3,3,Not Placed
+BCA_0264,BCA,Web Development,7.69,94.17,34,26,26,5,3,1,Not Placed
+BCA_0265,BCA,Cyber Security,7.33,84.55,35,88,11,3,3,0,Placed
+BCA_0266,BCA,Software Development,8.59,50.07,69,20,81,8,1,3,Not Placed
+BCA_0267,BCA,Web Development,4.44,93.49,38,69,68,4,2,1,Not Placed
+BCA_0268,BCA,Software Development,7.41,62.94,71,79,61,7,1,4,Not Placed
+BCA_0269,BCA,Web Development,9.0,82.89,36,97,11,8,1,7,Placed
+BCA_0270,BCA,Data Science,9.45,52.9,100,90,52,7,3,2,Placed
+BCA_0271,BCA,Data Science,7.68,51.29,26,89,34,8,2,4,Placed
+BCA_0272,BCA,Software Development,4.62,63.26,27,64,27,7,3,5,Not Placed
+BCA_0273,BCA,Cyber Security,4.41,97.31,33,67,65,6,3,5,Not Placed
+BCA_0274,BCA,Web Development,4.3,55.82,81,67,71,4,2,6,Not Placed
+BCA_0275,BCA,Web Development,7.23,79.73,66,69,98,7,0,3,Not Placed
+BCA_0276,BCA,Web Development,8.07,53.87,80,39,83,7,1,4,Placed
+BCA_0277,BCA,Cyber Security,8.39,71.47,52,87,80,8,4,1,Placed
+BCA_0278,BCA,Software Development,9.14,68.93,43,30,61,2,0,4,Placed
+BCA_0279,BCA,Software Development,4.99,86.63,27,75,92,5,3,3,Not Placed
+BCA_0280,BCA,Software Development,5.57,83.36,93,93,38,0,0,5,Not Placed
+BCA_0281,BCA,Web Development,5.1,85.03,72,36,55,7,4,4,Not Placed
+BCA_0282,BCA,Software Development,7.53,61.21,45,21,68,8,4,4,Not Placed
+BCA_0283,BCA,Data Science,5.21,52.84,25,34,24,3,4,3,Not Placed
+BCA_0284,BCA,Data Science,6.16,80.16,65,92,93,4,1,5,Not Placed
+BCA_0285,BCA,Software Development,8.72,60.34,88,59,84,0,4,1,Not Placed
+BCA_0286,BCA,Data Science,4.11,81.95,41,72,79,6,1,6,Not Placed
+BCA_0287,BCA,Cyber Security,5.0,58.06,86,85,61,4,2,1,Not Placed
+BCA_0288,BCA,Software Development,8.23,74.64,91,83,29,1,3,1,Not Placed
+BCA_0289,BCA,Data Science,9.73,47.71,99,45,34,3,0,2,Placed
+BCA_0290,BCA,Software Development,7.45,93.4,34,71,81,1,0,7,Not Placed
+BCA_0291,BCA,Web Development,7.14,73.0,39,99,16,6,1,1,Not Placed
+BCA_0292,BCA,Software Development,4.63,66.96,48,94,14,0,3,6,Not Placed
+BCA_0293,BCA,Data Science,7.64,96.97,36,95,98,7,0,1,Not Placed
+BCA_0294,BCA,Web Development,8.36,99.96,26,95,19,4,4,2,Placed
+BCA_0295,BCA,Data Science,9.0,64.31,33,23,27,2,3,5,Not Placed
+BCA_0296,BCA,Cyber Security,8.54,78.69,85,32,71,1,2,5,Placed
+BCA_0297,BCA,Cyber Security,7.67,49.17,93,38,80,8,2,7,Placed
+BCA_0298,BCA,Cyber Security,7.94,76.53,24,60,96,7,4,4,Placed
+BCA_0299,BCA,Software Development,5.38,40.34,33,79,81,8,1,2,Placed
+BCA_0300,BCA,Web Development,6.79,98.26,49,50,86,3,0,1,Not Placed
+BCA_0301,BCA,Data Science,9.54,88.3,80,74,76,7,2,7,Placed
+BCA_0302,BCA,Software Development,7.55,91.5,55,51,54,4,0,2,Not Placed
+BCA_0303,BCA,Data Science,5.92,60.37,86,30,59,2,1,6,Not Placed
+BCA_0304,BCA,Cyber Security,4.49,92.5,20,78,78,1,3,1,Not Placed
+BCA_0305,BCA,Web Development,6.37,84.65,85,94,71,1,3,1,Not Placed
+BCA_0306,BCA,Data Science,5.48,80.1,71,55,37,3,0,4,Not Placed
+BCA_0307,BCA,Cyber Security,5.8,64.01,59,75,13,8,0,4,Not Placed
+BCA_0308,BCA,Software Development,9.22,61.57,34,56,92,6,2,2,Placed
+BCA_0309,BCA,Software Development,4.83,75.47,82,50,84,6,2,5,Not Placed
+BCA_0310,BCA,Cyber Security,5.44,92.63,98,29,30,6,3,4,Placed
+BCA_0311,BCA,Cyber Security,9.35,41.86,42,69,96,3,3,0,Not Placed
+BCA_0312,BCA,Web Development,9.05,67.96,89,26,28,0,2,4,Not Placed
+BCA_0313,BCA,Web Development,8.37,87.93,33,49,53,3,3,2,Not Placed
+BCA_0314,BCA,Software Development,6.21,82.78,56,84,88,7,0,1,Not Placed
+BCA_0315,BCA,Software Development,4.8,79.28,93,55,32,7,4,1,Not Placed
+BCA_0316,BCA,Software Development,5.63,83.24,34,34,34,4,4,6,Not Placed
+BCA_0317,BCA,Web Development,5.35,73.12,40,87,53,2,1,1,Not Placed
+BCA_0318,BCA,Web Development,6.45,56.43,49,96,100,2,4,6,Not Placed
+BCA_0319,BCA,Web Development,7.04,62.85,55,22,28,6,0,4,Not Placed
+BCA_0320,BCA,Web Development,5.99,68.23,70,27,78,2,3,5,Not Placed
+BCA_0321,BCA,Cyber Security,9.25,86.0,76,50,15,2,4,2,Placed
+BCA_0322,BCA,Web Development,7.93,78.5,29,52,76,4,3,0,Not Placed
+BCA_0323,BCA,Cyber Security,9.26,95.69,35,40,85,2,4,3,Placed
+BCA_0324,BCA,Cyber Security,6.69,91.08,53,75,84,2,1,5,Placed
+BCA_0325,BCA,Web Development,7.38,49.73,21,75,19,6,1,5,Not Placed
+BCA_0326,BCA,Cyber Security,4.09,86.93,40,35,29,1,2,7,Not Placed
+BCA_0327,BCA,Cyber Security,5.86,96.58,48,64,77,0,3,7,Not Placed
+BCA_0328,BCA,Data Science,8.57,59.75,33,82,90,4,2,7,Placed
+BCA_0329,BCA,Data Science,4.52,90.6,74,95,19,3,4,6,Not Placed
+BCA_0330,BCA,Software Development,4.18,83.43,92,72,99,7,2,6,Not Placed
+BCA_0331,BCA,Cyber Security,8.0,57.0,92,81,57,3,4,7,Placed
+BCA_0332,BCA,Cyber Security,8.44,87.02,43,66,27,3,3,4,Not Placed
+BCA_0333,BCA,Software Development,7.64,85.32,65,88,40,5,2,7,Not Placed
+BCA_0334,BCA,Cyber Security,4.23,56.5,83,42,36,0,0,7,Not Placed
+BCA_0335,BCA,Software Development,6.56,95.91,22,36,70,1,1,1,Not Placed
+BCA_0336,BCA,Data Science,6.54,82.16,38,48,32,0,0,6,Not Placed
+BCA_0337,BCA,Software Development,7.77,51.2,30,25,76,4,0,3,Not Placed
+BCA_0338,BCA,Software Development,8.64,68.46,40,81,55,5,0,2,Not Placed
+BCA_0339,BCA,Data Science,9.9,74.78,58,90,39,4,0,0,Placed
+BCA_0340,BCA,Software Development,4.2,89.26,38,78,64,3,3,2,Not Placed
+BCA_0341,BCA,Software Development,5.23,95.96,49,58,22,6,2,4,Not Placed
+BCA_0342,BCA,Cyber Security,8.9,85.68,70,65,29,5,4,7,Placed
+BCA_0343,BCA,Cyber Security,5.2,96.84,69,98,61,5,2,5,Not Placed
+BCA_0344,BCA,Software Development,8.38,42.54,83,28,16,8,0,1,Not Placed
+BCA_0345,BCA,Cyber Security,4.7,42.33,83,33,29,8,1,0,Not Placed
+BCA_0346,BCA,Software Development,8.81,84.2,35,59,36,7,0,1,Not Placed
+BCA_0347,BCA,Data Science,7.61,67.3,72,100,75,0,1,6,Not Placed
+BCA_0348,BCA,Data Science,4.89,85.97,97,65,47,2,0,5,Not Placed
+BCA_0349,BCA,Cyber Security,9.32,83.79,36,47,59,7,1,2,Placed
+BCA_0350,BCA,Cyber Security,6.39,50.19,41,35,21,3,2,0,Not Placed
+BCA_0351,BCA,Data Science,9.68,48.69,72,80,63,4,0,1,Placed
+BCA_0352,BCA,Cyber Security,4.76,86.92,91,77,91,3,2,5,Not Placed
+BCA_0353,BCA,Data Science,5.46,83.74,52,97,57,0,4,0,Not Placed
+BCA_0354,BCA,Web Development,4.81,56.36,33,65,44,3,1,3,Not Placed
+BCA_0355,BCA,Web Development,6.55,85.33,37,41,92,4,0,7,Not Placed
+BCA_0356,BCA,Web Development,9.94,64.41,38,72,85,5,3,6,Not Placed
+BCA_0357,BCA,Data Science,8.4,56.15,59,58,81,1,0,5,Not Placed
+BCA_0358,BCA,Software Development,7.04,63.92,81,45,77,5,0,0,Placed
+BCA_0359,BCA,Software Development,4.53,80.98,92,31,94,2,4,1,Not Placed
+BCA_0360,BCA,Web Development,8.99,61.9,80,87,77,4,3,3,Not Placed
+BCA_0361,BCA,Cyber Security,8.85,47.84,84,83,88,1,3,5,Placed
+BCA_0362,BCA,Data Science,5.8,97.59,100,81,97,7,2,4,Placed
+BCA_0363,BCA,Data Science,6.49,41.06,69,48,83,6,0,4,Placed
+BCA_0364,BCA,Cyber Security,6.54,58.43,96,58,37,8,0,3,Not Placed
+BCA_0365,BCA,Web Development,9.59,81.0,96,74,19,5,2,1,Placed
+BCA_0366,BCA,Software Development,6.6,82.18,100,90,37,5,4,3,Placed
+BCA_0367,BCA,Software Development,7.62,63.35,94,75,13,2,1,3,Not Placed
+BCA_0368,BCA,Cyber Security,6.9,96.42,42,76,59,4,2,1,Not Placed
+BCA_0369,BCA,Software Development,7.28,43.2,52,37,87,5,4,0,Placed
+BCA_0370,BCA,Web Development,9.04,93.0,52,58,32,6,1,1,Placed
+BCA_0371,BCA,Web Development,6.17,63.82,86,90,45,6,4,0,Placed
+BCA_0372,BCA,Cyber Security,5.3,44.17,84,81,52,7,0,0,Not Placed
+BCA_0373,BCA,Cyber Security,4.57,47.16,64,53,60,5,1,3,Not Placed
+BCA_0374,BCA,Cyber Security,8.25,89.97,55,90,83,0,3,1,Placed
+BCA_0375,BCA,Software Development,7.06,96.7,25,45,64,6,0,4,Placed
+BCA_0376,BCA,Software Development,7.39,91.66,91,40,66,8,2,4,Placed
+BCA_0377,BCA,Web Development,4.51,42.79,62,61,12,0,3,6,Not Placed
+BCA_0378,BCA,Web Development,7.12,83.45,58,22,39,2,1,0,Not Placed
+BCA_0379,BCA,Software Development,9.5,80.79,33,54,37,6,4,2,Not Placed
+BCA_0380,BCA,Web Development,4.27,87.07,43,59,38,4,4,5,Not Placed
+BCA_0381,BCA,Cyber Security,6.88,88.7,83,23,84,1,1,0,Not Placed
+BCA_0382,BCA,Software Development,6.31,90.19,53,46,22,3,2,0,Not Placed
+BCA_0383,BCA,Software Development,9.63,47.71,49,40,15,4,0,7,Not Placed
+BCA_0384,BCA,Web Development,8.2,57.6,52,82,34,3,1,6,Not Placed
+BCA_0385,BCA,Web Development,4.43,85.63,51,55,37,1,1,7,Not Placed
+BCA_0386,BCA,Software Development,4.13,91.39,57,64,67,0,0,7,Not Placed
+BCA_0387,BCA,Cyber Security,8.93,66.1,93,93,45,8,3,1,Placed
+BCA_0388,BCA,Web Development,7.01,97.07,87,69,38,0,1,2,Not Placed
+BCA_0389,BCA,Software Development,8.88,62.84,50,40,69,8,4,3,Placed
+BCA_0390,BCA,Cyber Security,9.71,44.62,33,68,86,8,2,0,Not Placed
+BCA_0391,BCA,Software Development,9.43,42.21,33,78,90,2,1,7,Not Placed
+BCA_0392,BCA,Web Development,5.19,84.92,40,44,53,8,0,6,Not Placed
+BCA_0393,BCA,Web Development,7.92,56.78,35,56,85,7,1,3,Not Placed
+BCA_0394,BCA,Data Science,4.7,50.78,46,63,44,0,1,6,Not Placed
+BCA_0395,BCA,Data Science,4.89,78.16,23,75,32,0,1,1,Not Placed
+BCA_0396,BCA,Software Development,5.61,79.12,85,56,77,2,3,1,Placed
+BCA_0397,BCA,Cyber Security,7.42,64.63,46,50,100,0,2,1,Not Placed
+BCA_0398,BCA,Software Development,6.85,66.96,23,96,91,3,4,0,Not Placed
+BCA_0399,BCA,Cyber Security,9.57,67.52,79,68,74,5,2,3,Placed
+BCA_0400,BCA,Web Development,9.36,43.63,51,68,77,3,4,0,Placed
+BCA_0401,BCA,Software Development,6.4,70.47,37,73,56,5,1,0,Not Placed
+BCA_0402,BCA,Data Science,7.39,54.92,44,99,44,0,1,3,Not Placed
+BCA_0403,BCA,Data Science,4.06,41.33,88,99,24,1,2,7,Not Placed
+BCA_0404,BCA,Cyber Security,7.27,91.48,42,81,22,8,0,3,Not Placed
+BCA_0405,BCA,Cyber Security,8.37,79.99,43,52,29,8,4,0,Placed
+BCA_0406,BCA,Cyber Security,8.55,44.08,21,87,26,0,3,5,Not Placed
+BCA_0407,BCA,Cyber Security,6.24,99.59,23,57,72,2,2,4,Not Placed
+BCA_0408,BCA,Web Development,9.79,96.45,63,67,61,7,1,4,Placed
+BCA_0409,BCA,Cyber Security,6.06,86.4,67,80,61,5,2,3,Not Placed
+BCA_0410,BCA,Cyber Security,9.62,49.88,58,77,39,1,1,1,Not Placed
+BCA_0411,BCA,Web Development,9.03,84.38,90,26,78,0,1,4,Placed
+BCA_0412,BCA,Data Science,7.16,61.68,34,25,72,7,4,1,Not Placed
+BCA_0413,BCA,Cyber Security,7.38,47.2,59,33,84,5,0,4,Not Placed
+BCA_0414,BCA,Cyber Security,9.63,87.36,43,23,97,6,4,1,Placed
+BCA_0415,BCA,Software Development,7.78,99.21,86,68,67,7,3,0,Placed
+BCA_0416,BCA,Software Development,6.56,78.09,100,71,67,8,3,3,Placed
+BCA_0417,BCA,Software Development,6.83,47.13,28,52,42,3,3,0,Not Placed
+BCA_0418,BCA,Software Development,6.1,66.64,44,74,18,0,4,3,Not Placed
+BCA_0419,BCA,Software Development,4.4,93.74,26,45,84,7,2,1,Not Placed
+BCA_0420,BCA,Web Development,8.21,85.38,95,71,95,4,3,4,Placed
+BCA_0421,BCA,Software Development,8.33,93.03,81,77,27,4,3,6,Placed
+BCA_0422,BCA,Data Science,5.91,50.61,32,61,58,7,1,2,Not Placed
+BCA_0423,BCA,Software Development,7.39,44.65,26,32,100,4,3,1,Not Placed
+BCA_0424,BCA,Web Development,9.5,56.66,71,39,49,7,4,5,Placed
+BCA_0425,BCA,Web Development,8.1,41.18,54,72,43,2,3,5,Not Placed
+BCA_0426,BCA,Cyber Security,6.16,42.73,88,56,36,6,0,3,Not Placed
+BCA_0427,BCA,Data Science,7.29,67.18,68,72,83,0,0,1,Not Placed
+BCA_0428,BCA,Cyber Security,9.05,65.86,85,89,82,4,3,4,Placed
+BCA_0429,BCA,Software Development,5.65,48.51,91,39,36,7,4,4,Not Placed
+BCA_0430,BCA,Software Development,6.47,41.15,24,30,24,1,4,5,Not Placed
+BCA_0431,BCA,Cyber Security,4.19,98.04,83,69,39,5,0,3,Not Placed
+BCA_0432,BCA,Software Development,8.32,45.1,59,88,86,0,1,1,Not Placed
+BCA_0433,BCA,Cyber Security,5.26,77.46,42,64,11,5,1,7,Not Placed
+BCA_0434,BCA,Cyber Security,4.16,62.6,86,50,42,7,0,3,Not Placed
+BCA_0435,BCA,Data Science,5.3,42.93,46,31,76,6,1,6,Not Placed
+BCA_0436,BCA,Cyber Security,8.75,41.45,65,51,52,3,0,7,Placed
+BCA_0437,BCA,Data Science,8.85,49.6,59,37,76,6,1,3,Not Placed
+BCA_0438,BCA,Data Science,6.43,53.58,46,57,31,5,4,2,Placed
+BCA_0439,BCA,Web Development,4.75,51.38,37,62,21,2,1,7,Not Placed
+BCA_0440,BCA,Web Development,4.41,65.08,58,70,18,2,3,3,Not Placed
+BCA_0441,BCA,Cyber Security,7.97,66.47,96,59,63,0,0,6,Not Placed
+BCA_0442,BCA,Data Science,5.73,77.65,40,93,62,8,2,4,Not Placed
+BCA_0443,BCA,Web Development,9.09,76.99,38,88,34,0,3,1,Not Placed
+BCA_0444,BCA,Cyber Security,4.17,46.77,85,70,88,1,3,5,Not Placed
+BCA_0445,BCA,Software Development,6.63,98.09,73,66,48,6,0,1,Not Placed
+BCA_0446,BCA,Data Science,6.55,90.24,94,25,30,0,2,6,Not Placed
+BCA_0447,BCA,Cyber Security,7.11,53.59,72,43,65,1,3,0,Not Placed
+BCA_0448,BCA,Data Science,9.01,53.79,47,29,54,0,1,2,Not Placed
+BCA_0449,BCA,Software Development,7.61,97.65,77,40,30,0,2,4,Not Placed
+BCA_0450,BCA,Web Development,6.58,69.25,26,46,17,8,3,6,Not Placed
+BCA_0451,BCA,Web Development,4.47,63.5,29,52,16,2,3,5,Not Placed
+BCA_0452,BCA,Cyber Security,4.01,66.8,57,69,47,6,0,1,Not Placed
+BCA_0453,BCA,Data Science,8.09,42.28,74,74,10,7,3,4,Placed
+BCA_0454,BCA,Web Development,6.62,89.39,20,48,96,0,3,0,Not Placed
+BCA_0455,BCA,Data Science,9.44,51.34,25,68,31,0,4,3,Not Placed
+BCA_0456,BCA,Software Development,8.08,58.93,24,47,90,6,4,0,Placed
+BCA_0457,BCA,Web Development,9.36,86.58,50,26,39,2,2,2,Not Placed
+BCA_0458,BCA,Web Development,6.95,80.95,20,76,47,8,1,0,Placed
+BCA_0459,BCA,Web Development,6.02,62.75,27,79,49,0,0,5,Not Placed
+BCA_0460,BCA,Data Science,4.67,52.73,30,79,77,5,4,0,Not Placed
+BCA_0461,BCA,Web Development,9.95,46.17,35,33,89,8,0,3,Placed
+BCA_0462,BCA,Software Development,4.63,52.57,82,76,76,0,0,6,Not Placed
+BCA_0463,BCA,Software Development,7.21,87.85,67,41,63,3,3,0,Not Placed
+BCA_0464,BCA,Web Development,6.62,84.43,95,84,74,1,1,0,Not Placed
+BCA_0465,BCA,Cyber Security,7.42,50.06,28,40,72,5,0,6,Not Placed
+BCA_0466,BCA,Data Science,7.88,52.96,54,55,48,3,1,5,Not Placed
+BCA_0467,BCA,Software Development,6.03,62.78,93,86,99,0,2,1,Not Placed
+BCA_0468,BCA,Software Development,9.67,75.37,34,66,53,1,2,3,Not Placed
+BCA_0469,BCA,Cyber Security,9.75,50.34,72,27,31,6,4,7,Placed
+BCA_0470,BCA,Software Development,6.76,94.42,44,27,30,1,3,7,Not Placed
+BCA_0471,BCA,Web Development,7.47,82.04,72,71,56,1,3,0,Not Placed
+BCA_0472,BCA,Data Science,6.45,81.57,38,50,86,8,4,6,Not Placed
+BCA_0473,BCA,Data Science,9.67,91.88,52,51,68,4,0,3,Placed
+BCA_0474,BCA,Software Development,5.35,72.82,90,50,61,1,2,5,Not Placed
+BCA_0475,BCA,Cyber Security,8.74,68.64,94,39,29,8,3,6,Placed
+BCA_0476,BCA,Software Development,5.69,90.45,40,24,44,4,3,0,Not Placed
+BCA_0477,BCA,Cyber Security,9.47,85.06,81,54,79,0,4,7,Placed
+BCA_0478,BCA,Web Development,6.74,52.34,20,84,37,3,3,7,Not Placed
+BCA_0479,BCA,Cyber Security,7.25,97.64,68,44,83,8,4,3,Not Placed
+BCA_0480,BCA,Data Science,5.56,72.29,100,54,74,1,1,3,Not Placed
+BCA_0481,BCA,Data Science,4.43,42.61,88,38,48,4,3,3,Not Placed
+BCA_0482,BCA,Web Development,9.83,48.57,70,62,43,0,0,1,Not Placed
+BCA_0483,BCA,Software Development,7.28,82.06,24,43,73,5,0,1,Placed
+BCA_0484,BCA,Web Development,9.15,79.11,90,40,29,4,1,0,Not Placed
+BCA_0485,BCA,Data Science,5.91,62.08,63,81,15,4,1,3,Not Placed
+BCA_0486,BCA,Software Development,7.7,49.31,20,31,65,1,3,1,Not Placed
+BCA_0487,BCA,Cyber Security,8.69,40.92,80,69,68,3,3,5,Placed
+BCA_0488,BCA,Web Development,5.73,50.33,24,75,40,5,2,5,Not Placed
+BCA_0489,BCA,Data Science,5.47,53.06,26,55,85,3,0,5,Not Placed
+BCA_0490,BCA,Web Development,8.07,72.76,84,60,24,5,1,6,Placed
+BCA_0491,BCA,Web Development,6.3,40.94,39,35,76,7,1,2,Not Placed
+BCA_0492,BCA,Web Development,8.83,52.43,53,75,64,3,1,0,Placed
+BCA_0493,BCA,Cyber Security,7.76,89.28,62,81,85,4,1,5,Not Placed
+BCA_0494,BCA,Web Development,9.18,59.28,49,56,62,6,2,5,Placed
+BCA_0495,BCA,Data Science,6.81,99.18,74,74,13,0,4,6,Placed
+BCA_0496,BCA,Cyber Security,4.1,75.5,50,40,56,6,0,3,Not Placed
+BCA_0497,BCA,Software Development,7.92,43.22,99,49,86,3,4,4,Placed
+BCA_0498,BCA,Data Science,4.3,93.35,78,24,41,5,1,4,Not Placed
+BCA_0499,BCA,Software Development,7.63,80.79,39,91,69,8,4,2,Placed
+BCA_0500,BCA,Software Development,7.82,92.88,53,57,70,6,4,0,Not Placed
+BCA_0501,BCA,Data Science,8.71,80.01,49,77,63,4,0,6,Placed
+BCA_0502,BCA,Data Science,8.87,46.58,38,51,38,8,2,4,Not Placed
+BCA_0503,BCA,Software Development,7.25,63.27,72,70,46,8,3,7,Placed
+BCA_0504,BCA,Cyber Security,7.81,81.06,22,43,22,7,2,1,Not Placed
+BCA_0505,BCA,Data Science,6.33,65.55,76,26,57,6,3,0,Not Placed
+BCA_0506,BCA,Web Development,6.31,47.59,28,70,26,0,0,3,Not Placed
+BCA_0507,BCA,Web Development,8.66,49.12,22,27,95,8,3,1,Not Placed
+BCA_0508,BCA,Software Development,4.81,49.34,92,79,35,8,3,7,Not Placed
+BCA_0509,BCA,Data Science,6.52,45.79,92,41,10,4,0,4,Not Placed
+BCA_0510,BCA,Data Science,7.38,56.71,62,56,83,8,4,7,Placed
+BCA_0511,BCA,Data Science,8.29,74.07,61,21,77,7,4,5,Not Placed
+BCA_0512,BCA,Cyber Security,4.51,54.68,83,45,41,8,4,0,Not Placed
+BCA_0513,BCA,Cyber Security,5.74,54.01,70,29,61,1,2,2,Not Placed
+BCA_0514,BCA,Cyber Security,7.21,95.91,89,80,52,0,4,1,Placed
+BCA_0515,BCA,Cyber Security,4.62,44.31,57,76,13,1,3,2,Not Placed
+BCA_0516,BCA,Software Development,5.0,53.37,54,67,24,6,4,5,Not Placed
+BCA_0517,BCA,Data Science,6.24,90.76,41,46,24,2,3,1,Not Placed
+BCA_0518,BCA,Web Development,4.71,55.04,64,91,67,2,2,0,Not Placed
+BCA_0519,BCA,Cyber Security,5.55,85.27,93,37,44,1,2,7,Not Placed
+BCA_0520,BCA,Cyber Security,4.95,50.06,93,98,40,5,0,2,Not Placed
+BCA_0521,BCA,Data Science,4.34,71.5,95,44,70,8,4,3,Placed
+BCA_0522,BCA,Web Development,8.97,74.18,85,94,33,2,1,0,Placed
+BCA_0523,BCA,Data Science,9.59,74.21,34,54,78,7,4,0,Placed
+BCA_0524,BCA,Web Development,5.93,41.17,98,71,44,6,4,4,Not Placed
+BCA_0525,BCA,Cyber Security,9.02,62.4,48,27,10,3,2,4,Placed
+BCA_0526,BCA,Cyber Security,5.66,98.48,71,20,16,0,1,2,Not Placed
+BCA_0527,BCA,Data Science,7.52,76.78,41,57,63,1,1,5,Not Placed
+BCA_0528,BCA,Data Science,6.89,80.8,66,40,29,6,3,4,Placed
+BCA_0529,BCA,Software Development,6.34,81.48,82,33,68,2,1,3,Not Placed
+BCA_0530,BCA,Web Development,8.75,97.32,96,70,10,6,3,2,Placed
+BCA_0531,BCA,Web Development,7.35,43.48,64,97,67,7,2,7,Placed
+BCA_0532,BCA,Software Development,7.55,57.87,100,80,46,2,3,6,Placed
+BCA_0533,BCA,Software Development,9.89,62.57,25,29,32,0,3,3,Not Placed
+BCA_0534,BCA,Data Science,9.68,44.68,63,71,76,2,1,2,Not Placed
+BCA_0535,BCA,Data Science,6.75,71.38,68,34,92,8,3,6,Placed
+BCA_0536,BCA,Software Development,9.66,93.04,37,31,57,0,2,6,Placed
+BCA_0537,BCA,Data Science,9.26,71.65,82,25,24,6,2,5,Not Placed
+BCA_0538,BCA,Web Development,9.59,98.35,45,59,97,3,4,4,Placed
+BCA_0539,BCA,Data Science,7.19,89.72,46,46,82,8,0,0,Placed
+BCA_0540,BCA,Cyber Security,7.75,58.16,99,23,81,1,0,6,Not Placed
+BCA_0541,BCA,Cyber Security,9.78,44.31,93,28,40,1,2,0,Not Placed
+BCA_0542,BCA,Data Science,8.29,69.22,69,84,12,3,1,4,Placed
+BCA_0543,BCA,Software Development,5.18,91.64,93,28,53,6,4,0,Placed
+BCA_0544,BCA,Cyber Security,8.02,59.55,95,28,19,8,1,2,Not Placed
+BCA_0545,BCA,Data Science,6.33,76.78,57,25,24,5,4,5,Not Placed
+BCA_0546,BCA,Cyber Security,6.15,66.43,66,71,33,0,0,5,Not Placed
+BCA_0547,BCA,Cyber Security,8.75,73.2,83,47,95,7,2,4,Placed
+BCA_0548,BCA,Data Science,8.78,80.9,63,34,60,4,1,3,Not Placed
+BCA_0549,BCA,Software Development,9.31,45.12,89,40,16,7,0,1,Placed
+BCA_0550,BCA,Data Science,4.02,41.66,56,37,29,1,2,5,Not Placed
+BCA_0551,BCA,Software Development,9.3,96.73,41,33,94,5,0,4,Not Placed
+BCA_0552,BCA,Cyber Security,4.39,66.62,44,34,47,6,3,1,Not Placed
+BCA_0553,BCA,Software Development,4.71,58.64,54,93,23,5,2,0,Not Placed
+BCA_0554,BCA,Cyber Security,4.2,99.39,77,51,18,6,1,2,Not Placed
+BCA_0555,BCA,Cyber Security,8.87,51.64,81,77,31,2,2,0,Not Placed
+BCA_0556,BCA,Data Science,5.3,90.8,49,32,30,8,0,5,Not Placed
+BCA_0557,BCA,Data Science,9.76,56.57,39,83,46,1,2,6,Placed
+BCA_0558,BCA,Web Development,6.6,55.32,53,84,64,4,0,7,Placed
+BCA_0559,BCA,Web Development,5.8,59.39,90,36,61,1,0,3,Not Placed
+BCA_0560,BCA,Cyber Security,6.2,52.46,95,82,10,8,1,5,Not Placed
+BCA_0561,BCA,Web Development,7.95,49.03,80,86,63,5,1,2,Not Placed
+BCA_0562,BCA,Data Science,5.48,74.64,67,45,72,3,0,1,Not Placed
+BCA_0563,BCA,Software Development,7.61,76.6,62,50,37,7,4,4,Placed
+BCA_0564,BCA,Cyber Security,9.67,46.03,50,66,43,1,1,2,Not Placed
+BCA_0565,BCA,Web Development,5.52,61.38,38,34,87,2,1,4,Not Placed
+BCA_0566,BCA,Data Science,5.16,61.37,96,79,54,7,1,0,Placed
+BCA_0567,BCA,Software Development,4.33,59.78,86,87,75,3,4,6,Not Placed
+BCA_0568,BCA,Software Development,6.32,94.54,90,64,86,0,0,5,Not Placed
+BCA_0569,BCA,Software Development,6.07,45.27,84,67,19,3,0,5,Not Placed
+BCA_0570,BCA,Data Science,9.59,48.81,85,98,82,0,3,1,Placed
+BCA_0571,BCA,Data Science,7.39,82.2,42,40,73,7,1,1,Not Placed
+BCA_0572,BCA,Cyber Security,9.63,40.26,91,32,74,5,2,6,Not Placed
+BCA_0573,BCA,Cyber Security,8.36,96.66,67,98,77,4,0,6,Placed
+BCA_0574,BCA,Web Development,9.49,48.42,75,26,60,0,4,7,Not Placed
+BCA_0575,BCA,Software Development,7.22,94.48,85,32,27,6,2,4,Placed
+BCA_0576,BCA,Web Development,5.73,63.25,54,38,64,4,3,5,Not Placed
+BCA_0577,BCA,Web Development,6.11,74.37,59,45,14,5,0,2,Not Placed
+BCA_0578,BCA,Web Development,9.03,61.83,83,63,79,0,0,7,Not Placed
+BCA_0579,BCA,Cyber Security,9.8,49.19,86,56,90,6,4,0,Placed
+BCA_0580,BCA,Data Science,7.03,94.99,71,49,64,3,1,2,Not Placed
+BCA_0581,BCA,Software Development,9.07,77.89,29,25,43,3,0,2,Not Placed
+BCA_0582,BCA,Web Development,8.7,93.83,47,43,28,0,3,7,Not Placed
+BCA_0583,BCA,Data Science,5.5,58.67,25,72,51,1,0,2,Not Placed
+BCA_0584,BCA,Software Development,5.63,63.05,95,68,82,2,0,1,Not Placed
+BCA_0585,BCA,Cyber Security,6.04,66.18,35,100,100,6,3,7,Not Placed
+BCA_0586,BCA,Data Science,9.22,93.79,34,69,65,3,0,7,Not Placed
+BCA_0587,BCA,Web Development,5.95,80.09,76,87,40,5,2,2,Not Placed
+BCA_0588,BCA,Software Development,4.83,65.12,22,42,84,1,3,3,Not Placed
+BCA_0589,BCA,Software Development,9.41,50.47,96,24,29,7,4,7,Placed
+BCA_0590,BCA,Web Development,7.2,46.85,97,77,81,0,1,4,Not Placed
+BCA_0591,BCA,Web Development,7.1,52.81,80,66,63,3,3,5,Not Placed
+BCA_0592,BCA,Cyber Security,8.48,46.92,84,81,99,7,2,1,Placed
+BCA_0593,BCA,Software Development,6.88,93.26,67,61,50,8,1,4,Not Placed
+BCA_0594,BCA,Web Development,6.96,57.76,69,91,88,6,2,7,Not Placed
+BCA_0595,BCA,Web Development,9.18,65.0,96,75,50,5,4,1,Placed
+BCA_0596,BCA,Web Development,8.94,73.3,68,99,91,1,4,2,Placed
+BCA_0597,BCA,Data Science,9.13,46.14,34,39,14,6,1,7,Not Placed
+BCA_0598,BCA,Web Development,6.29,61.37,21,87,86,7,4,7,Placed
+BCA_0599,BCA,Web Development,4.02,77.69,77,55,11,8,1,0,Not Placed
+BCA_0600,BCA,Software Development,5.08,88.79,46,56,58,1,1,7,Not Placed
+BCA_0601,BCA,Web Development,4.48,69.64,36,78,22,3,3,7,Not Placed
+BCA_0602,BCA,Web Development,4.38,59.82,83,52,21,2,0,1,Not Placed
+BCA_0603,BCA,Software Development,6.89,42.75,29,31,88,3,3,6,Placed
+BCA_0604,BCA,Web Development,7.89,92.97,63,70,94,3,4,0,Not Placed
+BCA_0605,BCA,Software Development,5.23,44.29,88,60,60,4,4,3,Not Placed
+BCA_0606,BCA,Data Science,9.22,87.81,32,21,99,8,1,5,Placed
+BCA_0607,BCA,Cyber Security,9.61,57.46,40,41,54,7,1,5,Not Placed
+BCA_0608,BCA,Data Science,8.38,52.42,89,81,41,7,4,1,Placed
+BCA_0609,BCA,Web Development,6.73,87.98,63,51,37,6,2,7,Not Placed
+BCA_0610,BCA,Web Development,4.12,46.73,39,59,17,2,2,4,Not Placed
+BCA_0611,BCA,Web Development,6.17,85.17,43,36,27,1,3,7,Not Placed
+BCA_0612,BCA,Cyber Security,4.93,75.76,44,93,33,0,4,4,Not Placed
+BCA_0613,BCA,Software Development,9.26,74.34,85,86,81,2,1,5,Placed
+BCA_0614,BCA,Cyber Security,5.29,56.77,38,83,92,8,4,1,Not Placed
+BCA_0615,BCA,Data Science,8.13,92.29,23,68,85,5,1,7,Placed
+BCA_0616,BCA,Web Development,5.47,70.34,87,51,75,1,1,5,Not Placed
+BCA_0617,BCA,Data Science,8.12,59.23,55,38,100,3,4,6,Placed
+BCA_0618,BCA,Web Development,9.63,97.98,47,83,77,2,1,5,Placed
+BCA_0619,BCA,Cyber Security,9.14,73.5,38,83,28,8,3,0,Not Placed
+BCA_0620,BCA,Data Science,5.12,91.89,40,69,15,1,1,2,Not Placed
+BCA_0621,BCA,Software Development,7.97,93.2,71,56,57,6,0,2,Not Placed
+BCA_0622,BCA,Software Development,7.23,88.68,98,41,36,6,4,7,Placed
+BCA_0623,BCA,Cyber Security,8.55,45.45,93,44,94,5,4,1,Placed
+BCA_0624,BCA,Software Development,5.36,67.35,39,57,84,2,2,2,Not Placed
+BCA_0625,BCA,Data Science,7.92,79.33,95,59,76,1,3,5,Not Placed
+BCA_0626,BCA,Data Science,6.54,86.44,97,21,74,3,1,0,Not Placed
+BCA_0627,BCA,Software Development,4.96,41.72,57,63,76,6,0,0,Not Placed
+BCA_0628,BCA,Data Science,5.46,43.13,70,57,10,7,0,5,Not Placed
+BCA_0629,BCA,Software Development,5.19,84.61,50,40,12,1,2,0,Not Placed
+BCA_0630,BCA,Data Science,5.96,48.01,31,52,93,7,0,4,Not Placed
+BCA_0631,BCA,Cyber Security,5.51,46.85,68,83,95,6,1,7,Placed
+BCA_0632,BCA,Cyber Security,7.46,82.3,24,30,38,5,2,3,Not Placed
+BCA_0633,BCA,Web Development,5.11,61.32,99,38,58,7,3,7,Placed
+BCA_0634,BCA,Cyber Security,7.34,83.4,77,67,32,6,0,5,Placed
+BCA_0635,BCA,Software Development,4.09,52.63,93,78,53,1,1,6,Not Placed
+BCA_0636,BCA,Software Development,4.98,41.56,22,97,26,1,3,5,Not Placed
+BCA_0637,BCA,Web Development,4.77,77.34,33,28,35,1,2,0,Not Placed
+BCA_0638,BCA,Web Development,5.81,57.1,48,91,35,8,0,3,Not Placed
+BCA_0639,BCA,Software Development,8.58,50.11,78,50,79,0,4,6,Placed
+BCA_0640,BCA,Data Science,8.27,84.5,62,89,32,7,1,6,Placed
+BCA_0641,BCA,Data Science,5.48,98.63,49,35,68,3,4,0,Not Placed
+BCA_0642,BCA,Cyber Security,5.28,94.35,77,68,41,4,4,5,Not Placed
+BCA_0643,BCA,Cyber Security,9.68,97.25,50,56,25,8,0,4,Not Placed
+BCA_0644,BCA,Software Development,8.34,51.16,87,94,56,7,1,2,Placed
+BCA_0645,BCA,Web Development,8.71,72.97,32,90,16,5,3,3,Placed
+BCA_0646,BCA,Cyber Security,5.95,74.64,20,62,51,1,3,0,Not Placed
+BCA_0647,BCA,Data Science,5.1,67.88,52,72,26,8,1,5,Not Placed
+BCA_0648,BCA,Web Development,8.55,51.44,32,23,59,2,3,0,Not Placed
+BCA_0649,BCA,Data Science,5.58,60.29,91,51,93,2,0,1,Not Placed
+BCA_0650,BCA,Web Development,5.57,53.35,46,20,94,0,1,6,Not Placed
+BCA_0651,BCA,Cyber Security,9.63,99.62,34,47,22,1,3,3,Placed
+BCA_0652,BCA,Cyber Security,9.8,68.41,28,50,87,4,2,5,Placed
+BCA_0653,BCA,Web Development,5.64,94.51,85,35,92,8,1,3,Not Placed
+BCA_0654,BCA,Web Development,4.73,50.53,28,55,38,4,1,3,Not Placed
+BCA_0655,BCA,Data Science,4.44,42.08,74,50,42,6,3,0,Not Placed
+BCA_0656,BCA,Software Development,8.53,53.26,22,79,85,2,0,1,Not Placed
+BCA_0657,BCA,Cyber Security,4.15,83.64,88,77,49,4,2,0,Not Placed
+BCA_0658,BCA,Data Science,5.71,92.17,52,59,43,3,2,2,Not Placed
+BCA_0659,BCA,Data Science,8.52,94.82,29,32,14,5,4,0,Not Placed
+BCA_0660,BCA,Software Development,4.4,70.96,77,59,95,2,3,2,Placed
+BCA_0661,BCA,Cyber Security,7.04,79.9,27,24,63,0,0,1,Not Placed
+BCA_0662,BCA,Software Development,9.04,57.53,99,55,89,0,2,6,Placed
+BCA_0663,BCA,Data Science,4.74,97.79,66,63,68,1,4,7,Not Placed
+BCA_0664,BCA,Cyber Security,7.13,70.98,38,59,11,2,0,5,Not Placed
+BCA_0665,BCA,Data Science,4.84,74.81,68,88,47,3,0,5,Not Placed
+BCA_0666,BCA,Data Science,5.04,42.87,34,29,62,4,3,3,Not Placed
+BCA_0667,BCA,Data Science,7.55,61.49,35,44,48,1,0,6,Not Placed
+BCA_0668,BCA,Cyber Security,8.58,65.76,96,78,100,1,2,0,Placed
+BCA_0669,BCA,Software Development,7.91,84.57,32,51,80,7,1,6,Placed
+BCA_0670,BCA,Data Science,8.52,98.25,72,91,42,8,2,4,Placed
+BCA_0671,BCA,Software Development,7.88,61.04,42,94,42,3,0,1,Not Placed
+BCA_0672,BCA,Data Science,6.03,84.65,37,45,95,0,4,2,Not Placed
+BCA_0673,BCA,Web Development,5.2,46.79,67,91,40,1,0,6,Not Placed
+BCA_0674,BCA,Data Science,5.61,44.35,86,83,77,4,1,1,Not Placed
+BCA_0675,BCA,Software Development,6.39,85.02,78,86,100,1,1,0,Not Placed
+BCA_0676,BCA,Data Science,8.35,88.0,37,40,10,5,0,1,Not Placed
+BCA_0677,BCA,Data Science,5.25,96.66,90,50,97,1,4,4,Not Placed
+BCA_0678,BCA,Cyber Security,6.96,70.81,65,49,76,0,1,2,Not Placed
+BCA_0679,BCA,Software Development,8.89,93.29,77,76,10,5,0,3,Placed
+BCA_0680,BCA,Web Development,4.81,41.56,48,44,63,8,2,6,Not Placed
+BCA_0681,BCA,Cyber Security,4.47,51.5,42,56,71,7,0,4,Not Placed
+BCA_0682,BCA,Data Science,5.34,90.83,34,40,98,0,1,6,Not Placed
+BCA_0683,BCA,Web Development,4.88,93.48,26,59,54,1,2,0,Not Placed
+BCA_0684,BCA,Cyber Security,7.27,50.79,21,98,30,7,1,0,Not Placed
+BCA_0685,BCA,Data Science,5.98,59.21,39,37,93,7,0,7,Not Placed
+BCA_0686,BCA,Web Development,8.49,56.9,36,24,97,0,1,6,Not Placed
+BCA_0687,BCA,Cyber Security,4.76,69.04,30,31,22,7,0,0,Not Placed
+BCA_0688,BCA,Cyber Security,8.96,49.38,93,22,77,5,4,1,Placed
+BCA_0689,BCA,Data Science,7.85,51.16,40,62,37,4,3,7,Not Placed
+BCA_0690,BCA,Data Science,8.5,44.29,30,80,47,1,0,2,Not Placed
+BCA_0691,BCA,Data Science,6.23,78.76,42,55,49,6,1,0,Not Placed
+BCA_0692,BCA,Cyber Security,8.54,71.27,97,97,26,7,1,1,Placed
+BCA_0693,BCA,Software Development,5.85,58.92,99,57,33,3,2,5,Not Placed
+BCA_0694,BCA,Software Development,6.82,70.68,99,62,62,7,0,7,Placed
+BCA_0695,BCA,Data Science,4.06,54.85,77,92,96,3,1,6,Not Placed
+BCA_0696,BCA,Web Development,9.16,40.92,82,75,30,1,2,0,Not Placed
+BCA_0697,BCA,Web Development,6.98,68.36,62,76,19,4,4,7,Placed
+BCA_0698,BCA,Cyber Security,5.3,48.45,72,75,16,8,3,3,Not Placed
+BCA_0699,BCA,Data Science,9.87,61.9,29,26,45,2,3,4,Not Placed
+BCA_0700,BCA,Cyber Security,8.88,45.93,95,52,87,0,4,4,Not Placed
+BCA_0701,BCA,Cyber Security,6.81,93.3,41,42,99,1,3,2,Not Placed
+BCA_0702,BCA,Data Science,4.82,73.91,39,44,84,7,0,4,Not Placed
+BCA_0703,BCA,Cyber Security,9.03,98.86,97,78,48,8,2,2,Placed
+BCA_0704,BCA,Web Development,4.59,46.09,60,50,36,4,1,5,Not Placed
+BCA_0705,BCA,Data Science,8.57,74.96,55,29,68,7,4,6,Placed
+BCA_0706,BCA,Cyber Security,9.29,54.66,91,90,77,2,1,0,Placed
+BCA_0707,BCA,Cyber Security,4.58,91.34,44,95,49,3,3,1,Not Placed
+BCA_0708,BCA,Data Science,7.24,83.13,26,96,60,0,1,0,Not Placed
+BCA_0709,BCA,Cyber Security,6.53,50.31,90,20,42,3,2,6,Not Placed
+BCA_0710,BCA,Software Development,5.39,97.0,58,20,50,7,1,1,Not Placed
+BCA_0711,BCA,Cyber Security,7.23,61.3,32,90,18,2,1,0,Not Placed
+BCA_0712,BCA,Web Development,7.2,81.74,69,77,62,2,0,5,Not Placed
+BCA_0713,BCA,Web Development,5.09,68.55,64,99,81,7,1,6,Not Placed
+BCA_0714,BCA,Software Development,7.38,71.51,30,81,93,2,3,3,Not Placed
+BCA_0715,BCA,Web Development,4.22,62.67,65,72,38,3,2,5,Not Placed
+BCA_0716,BCA,Cyber Security,5.95,75.59,20,98,76,5,0,3,Not Placed
+BCA_0717,BCA,Web Development,6.95,93.91,39,74,57,2,0,3,Not Placed
+BCA_0718,BCA,Cyber Security,8.18,86.28,66,51,52,2,0,2,Not Placed
+BCA_0719,BCA,Software Development,7.49,66.62,77,82,82,0,3,1,Not Placed
+BCA_0720,BCA,Cyber Security,8.54,86.51,72,51,71,4,2,7,Not Placed
+BCA_0721,BCA,Software Development,7.14,95.45,51,85,60,3,4,0,Placed
+BCA_0722,BCA,Cyber Security,5.79,48.95,67,26,20,8,0,5,Not Placed
+BCA_0723,BCA,Software Development,8.41,86.53,51,67,80,6,3,0,Placed
+BCA_0724,BCA,Data Science,4.31,42.29,84,81,90,1,3,1,Not Placed
+BCA_0725,BCA,Data Science,4.17,42.43,58,47,89,8,3,4,Not Placed
+BCA_0726,BCA,Data Science,7.27,44.97,41,29,16,8,0,5,Not Placed
+BCA_0727,BCA,Data Science,8.03,45.97,80,80,60,5,3,7,Placed
+BCA_0728,BCA,Data Science,6.14,63.5,87,70,22,3,1,4,Not Placed
+BCA_0729,BCA,Web Development,6.4,93.64,75,38,55,0,4,0,Not Placed
+BCA_0730,BCA,Data Science,7.19,64.66,24,28,29,1,4,6,Not Placed
+BCA_0731,BCA,Web Development,6.18,43.69,49,35,94,4,4,6,Not Placed
+BCA_0732,BCA,Cyber Security,4.52,91.74,77,22,43,1,1,6,Not Placed
+BCA_0733,BCA,Software Development,5.57,52.77,83,100,61,6,2,4,Not Placed
+BCA_0734,BCA,Software Development,4.63,54.37,65,79,28,8,4,4,Not Placed
+BCA_0735,BCA,Software Development,8.6,66.72,67,35,80,1,4,6,Not Placed
+BCA_0736,BCA,Software Development,6.81,93.12,26,27,28,0,2,6,Not Placed
+BCA_0737,BCA,Software Development,9.06,50.82,81,71,75,3,1,3,Not Placed
+BCA_0738,BCA,Software Development,9.63,40.75,56,30,53,5,0,4,Not Placed
+BCA_0739,BCA,Software Development,6.09,63.99,32,30,20,4,3,4,Not Placed
+BCA_0740,BCA,Software Development,7.53,53.76,56,49,50,4,1,7,Not Placed
+BCA_0741,BCA,Data Science,7.15,75.98,89,27,33,2,3,7,Not Placed
+BCA_0742,BCA,Data Science,9.9,74.24,63,67,96,5,0,7,Placed
+BCA_0743,BCA,Software Development,9.09,85.52,77,83,65,1,1,3,Not Placed
+BCA_0744,BCA,Software Development,6.47,51.03,79,87,38,5,3,7,Placed
+BCA_0745,BCA,Web Development,4.86,50.09,32,46,27,1,4,5,Not Placed
+BCA_0746,BCA,Web Development,9.94,92.75,70,33,66,5,1,0,Placed
+BCA_0747,BCA,Cyber Security,7.56,95.88,30,98,17,3,1,2,Not Placed
+BCA_0748,BCA,Data Science,5.76,65.44,67,42,79,6,1,5,Not Placed
+BCA_0749,BCA,Data Science,8.06,81.87,71,46,21,7,4,4,Placed
+BCA_0750,BCA,Software Development,9.33,67.86,52,91,71,8,0,2,Placed
+BCA_0751,BCA,Cyber Security,7.92,58.84,57,98,96,7,4,4,Placed
+BCA_0752,BCA,Data Science,9.18,58.83,33,36,33,4,1,6,Not Placed
+BCA_0753,BCA,Web Development,6.25,92.93,91,40,46,6,1,4,Not Placed
+BCA_0754,BCA,Cyber Security,9.7,46.92,83,63,49,4,2,3,Placed
+BCA_0755,BCA,Data Science,5.3,99.05,28,84,53,3,4,6,Not Placed
+BCA_0756,BCA,Data Science,5.22,95.1,50,85,27,3,4,0,Not Placed
+BCA_0757,BCA,Data Science,5.02,42.2,77,66,75,3,3,0,Not Placed
+BCA_0758,BCA,Web Development,8.1,58.45,93,33,87,6,2,5,Placed
+BCA_0759,BCA,Cyber Security,8.05,87.21,58,70,28,6,3,2,Placed
+BCA_0760,BCA,Web Development,4.79,62.98,69,65,81,8,4,0,Placed
+BCA_0761,BCA,Software Development,6.33,55.31,94,45,53,2,2,4,Not Placed
+BCA_0762,BCA,Web Development,7.2,48.06,100,51,84,1,4,6,Placed
+BCA_0763,BCA,Software Development,4.57,61.27,35,44,81,3,0,1,Not Placed
+BCA_0764,BCA,Web Development,9.82,47.52,48,28,75,8,4,7,Placed
+BCA_0765,BCA,Cyber Security,9.33,92.13,68,35,30,3,3,2,Not Placed
+BCA_0766,BCA,Data Science,9.71,90.53,70,28,39,7,0,7,Not Placed
+BCA_0767,BCA,Cyber Security,5.81,49.56,80,99,99,8,4,6,Placed
+BCA_0768,BCA,Web Development,4.1,64.31,58,32,87,1,3,6,Not Placed
+BCA_0769,BCA,Software Development,9.21,68.32,90,47,98,8,3,1,Placed
+BCA_0770,BCA,Cyber Security,9.76,98.14,56,43,81,2,1,0,Not Placed
+BCA_0771,BCA,Cyber Security,8.44,72.29,81,62,78,8,2,0,Placed
+BCA_0772,BCA,Data Science,5.13,72.45,40,62,82,6,1,6,Not Placed
+BCA_0773,BCA,Data Science,9.79,88.56,84,78,37,1,4,0,Placed
+BCA_0774,BCA,Software Development,6.06,80.55,33,30,92,6,1,3,Not Placed
+BCA_0775,BCA,Cyber Security,6.32,94.35,59,35,59,2,3,3,Not Placed
+BCA_0776,BCA,Cyber Security,5.27,68.93,41,92,78,0,0,1,Not Placed
+BCA_0777,BCA,Web Development,8.02,56.13,96,39,39,2,2,1,Not Placed
+BCA_0778,BCA,Software Development,7.88,54.78,24,73,70,4,2,2,Not Placed
+BCA_0779,BCA,Data Science,6.4,90.13,83,69,94,8,2,5,Not Placed
+BCA_0780,BCA,Data Science,7.53,90.54,54,59,31,4,4,1,Placed
+BCA_0781,BCA,Web Development,5.4,95.42,68,90,39,2,3,6,Not Placed
+BCA_0782,BCA,Software Development,4.69,93.03,59,48,29,3,1,5,Not Placed
+BCA_0783,BCA,Cyber Security,4.21,89.13,44,23,13,8,1,6,Not Placed
+BCA_0784,BCA,Cyber Security,8.11,68.07,63,49,25,1,1,4,Not Placed
+BCA_0785,BCA,Software Development,9.52,63.67,79,20,52,6,1,1,Placed
+BCA_0786,BCA,Web Development,7.31,46.88,98,90,80,1,4,6,Not Placed
+BCA_0787,BCA,Web Development,8.69,54.77,36,83,93,8,4,3,Placed
+BCA_0788,BCA,Software Development,4.39,54.94,87,40,70,5,3,7,Not Placed
+BCA_0789,BCA,Data Science,4.76,70.15,33,97,75,5,4,2,Not Placed
+BCA_0790,BCA,Cyber Security,5.45,53.34,83,84,25,5,3,7,Placed
+BCA_0791,BCA,Software Development,4.3,66.47,77,58,86,3,0,3,Not Placed
+BCA_0792,BCA,Software Development,9.23,59.95,95,97,59,7,2,3,Placed
+BCA_0793,BCA,Cyber Security,6.31,86.57,86,52,52,4,3,0,Not Placed
+BCA_0794,BCA,Cyber Security,4.98,42.54,32,32,47,8,4,5,Not Placed
+BCA_0795,BCA,Data Science,7.06,72.76,95,92,41,4,0,0,Not Placed
+BCA_0796,BCA,Data Science,5.19,72.81,54,93,85,5,1,7,Not Placed
+BCA_0797,BCA,Data Science,7.0,84.8,32,81,52,6,2,2,Not Placed
+BCA_0798,BCA,Software Development,8.62,76.24,55,89,24,3,0,7,Placed
+BCA_0799,BCA,Data Science,8.98,78.11,52,60,65,0,1,1,Not Placed
+BCA_0800,BCA,Software Development,5.83,79.26,51,29,78,8,4,4,Not Placed
+BCA_0801,BCA,Data Science,4.25,95.13,27,68,33,6,0,0,Not Placed
+BCA_0802,BCA,Data Science,8.16,40.53,22,54,94,8,1,0,Not Placed
+BCA_0803,BCA,Data Science,6.13,69.74,74,40,60,2,3,7,Not Placed
+BCA_0804,BCA,Data Science,9.19,49.05,77,20,16,7,4,4,Placed
+BCA_0805,BCA,Cyber Security,4.6,81.51,64,52,83,8,0,0,Not Placed
+BCA_0806,BCA,Cyber Security,6.11,53.49,55,53,97,1,0,4,Not Placed
+BCA_0807,BCA,Software Development,8.02,68.19,37,87,57,3,2,1,Placed
+BCA_0808,BCA,Data Science,7.84,67.42,80,34,100,4,2,6,Placed
+BCA_0809,BCA,Data Science,6.4,49.79,42,32,99,2,4,1,Not Placed
+BCA_0810,BCA,Software Development,4.88,85.93,53,100,76,1,4,3,Not Placed
+BCA_0811,BCA,Web Development,8.02,93.66,28,96,19,5,2,3,Not Placed
+BCA_0812,BCA,Data Science,5.64,78.42,54,52,81,6,0,7,Not Placed
+BCA_0813,BCA,Web Development,9.47,41.74,90,96,63,4,2,1,Placed
+BCA_0814,BCA,Cyber Security,8.57,96.3,56,89,50,0,4,1,Placed
+BCA_0815,BCA,Data Science,7.02,80.83,20,36,64,4,4,6,Not Placed
+BCA_0816,BCA,Cyber Security,6.96,57.92,64,38,86,2,3,2,Not Placed
+BCA_0817,BCA,Web Development,6.32,60.99,55,87,65,6,1,6,Not Placed
+BCA_0818,BCA,Software Development,7.14,44.75,44,64,28,6,3,1,Not Placed
+BCA_0819,BCA,Software Development,5.26,45.27,37,20,72,2,4,5,Not Placed
+BCA_0820,BCA,Data Science,5.49,62.72,49,64,45,6,3,1,Not Placed
+BCA_0821,BCA,Data Science,6.45,53.68,55,96,82,6,4,2,Placed
+BCA_0822,BCA,Data Science,9.27,56.98,33,83,89,7,1,6,Placed
+BCA_0823,BCA,Data Science,5.44,64.39,63,81,82,8,1,7,Not Placed
+BCA_0824,BCA,Data Science,7.72,95.04,27,61,86,8,4,4,Placed
+BCA_0825,BCA,Software Development,6.5,87.09,52,98,24,6,4,3,Not Placed
+BCA_0826,BCA,Data Science,7.1,51.8,72,65,100,1,0,1,Not Placed
+BCA_0827,BCA,Data Science,4.77,69.94,24,29,89,8,3,0,Not Placed
+BCA_0828,BCA,Cyber Security,8.77,64.56,39,98,20,5,1,0,Not Placed
+BCA_0829,BCA,Cyber Security,6.92,64.43,74,92,19,4,1,1,Placed
+BCA_0830,BCA,Software Development,8.43,64.1,83,92,65,0,4,5,Not Placed
+BCA_0831,BCA,Web Development,8.19,81.48,82,34,45,3,4,4,Placed
+BCA_0832,BCA,Cyber Security,6.87,53.7,84,88,29,4,3,4,Not Placed
+BCA_0833,BCA,Cyber Security,9.59,91.02,21,99,38,0,2,6,Not Placed
+BCA_0834,BCA,Cyber Security,9.03,41.3,52,97,33,8,3,6,Placed
+BCA_0835,BCA,Software Development,8.48,43.04,37,25,16,5,0,3,Not Placed
+BCA_0836,BCA,Web Development,7.83,51.44,92,25,71,1,0,2,Not Placed
+BCA_0837,BCA,Cyber Security,5.61,68.18,74,59,35,5,2,6,Not Placed
+BCA_0838,BCA,Software Development,9.0,63.7,91,61,60,2,1,6,Placed
+BCA_0839,BCA,Software Development,4.47,80.18,63,43,39,5,0,3,Not Placed
+BCA_0840,BCA,Web Development,7.2,68.69,55,76,10,7,2,5,Placed
+BCA_0841,BCA,Software Development,9.17,67.08,70,48,91,7,4,6,Placed
+BCA_0842,BCA,Data Science,8.32,89.8,23,94,42,8,0,2,Placed
+BCA_0843,BCA,Web Development,7.93,53.89,95,41,57,4,4,0,Not Placed
+BCA_0844,BCA,Cyber Security,8.85,95.22,32,46,71,8,4,2,Placed
+BCA_0845,BCA,Web Development,5.3,47.01,21,94,55,6,3,0,Not Placed
+BCA_0846,BCA,Data Science,5.91,58.6,26,20,83,4,2,2,Not Placed
+BCA_0847,BCA,Data Science,4.26,64.03,61,69,27,5,2,0,Not Placed
+BCA_0848,BCA,Cyber Security,7.71,49.82,63,23,45,1,0,0,Not Placed
+BCA_0849,BCA,Data Science,9.28,44.02,40,91,90,2,0,5,Not Placed
+BCA_0850,BCA,Cyber Security,8.16,89.76,60,78,76,3,1,2,Placed
+BCA_0851,BCA,Cyber Security,9.96,69.57,77,25,48,1,0,7,Not Placed
+BCA_0852,BCA,Software Development,6.26,94.55,76,66,22,6,1,0,Not Placed
+BCA_0853,BCA,Software Development,9.46,87.45,29,57,53,5,0,1,Not Placed
+BCA_0854,BCA,Cyber Security,9.72,50.99,69,76,59,8,0,5,Placed
+BCA_0855,BCA,Web Development,4.04,50.88,79,82,81,2,2,0,Not Placed
+BCA_0856,BCA,Cyber Security,6.44,63.4,27,64,62,0,0,5,Not Placed
+BCA_0857,BCA,Data Science,7.54,93.16,37,31,58,6,2,0,Placed
+BCA_0858,BCA,Cyber Security,6.79,45.19,27,93,98,3,4,1,Not Placed
+BCA_0859,BCA,Data Science,4.04,99.38,86,72,91,2,0,3,Not Placed
+BCA_0860,BCA,Data Science,7.16,70.87,66,90,57,8,3,4,Not Placed
+BCA_0861,BCA,Data Science,5.58,94.14,55,24,73,6,1,5,Not Placed
+BCA_0862,BCA,Cyber Security,8.47,84.77,48,28,18,5,1,7,Placed
+BCA_0863,BCA,Cyber Security,5.01,63.66,38,98,42,0,3,3,Not Placed
+BCA_0864,BCA,Software Development,9.52,94.46,24,79,15,1,4,6,Not Placed
+BCA_0865,BCA,Web Development,9.57,75.48,29,23,76,8,2,5,Placed
+BCA_0866,BCA,Data Science,9.37,66.62,32,53,97,0,3,7,Not Placed
+BCA_0867,BCA,Data Science,7.96,87.68,37,61,50,5,0,4,Placed
+BCA_0868,BCA,Data Science,5.73,52.47,75,36,19,6,3,2,Not Placed
+BCA_0869,BCA,Web Development,7.66,82.5,60,21,28,8,0,1,Not Placed
+BCA_0870,BCA,Web Development,8.82,46.75,99,32,57,1,1,6,Placed
+BCA_0871,BCA,Software Development,8.09,73.16,40,74,66,1,0,4,Not Placed
+BCA_0872,BCA,Data Science,6.73,67.73,93,70,66,3,1,1,Not Placed
+BCA_0873,BCA,Data Science,8.39,67.79,39,32,84,2,3,5,Not Placed
+BCA_0874,BCA,Software Development,4.68,69.22,33,63,92,0,3,7,Not Placed
+BCA_0875,BCA,Cyber Security,9.38,57.31,80,68,56,2,0,1,Not Placed
+BCA_0876,BCA,Software Development,4.16,54.22,27,58,52,1,2,0,Not Placed
+BCA_0877,BCA,Software Development,9.82,88.43,20,75,54,0,2,5,Not Placed
+BCA_0878,BCA,Cyber Security,9.24,71.02,99,85,90,6,2,1,Placed
+BCA_0879,BCA,Data Science,6.35,64.17,81,100,18,8,4,7,Placed
+BCA_0880,BCA,Cyber Security,8.92,40.57,50,30,15,5,4,2,Not Placed
+BCA_0881,BCA,Data Science,4.71,53.92,54,57,90,2,1,3,Not Placed
+BCA_0882,BCA,Cyber Security,7.12,91.14,46,73,64,7,0,4,Placed
+BCA_0883,BCA,Data Science,8.19,44.37,77,67,63,1,2,7,Not Placed
+BCA_0884,BCA,Data Science,6.77,96.28,71,92,56,4,3,5,Placed
+BCA_0885,BCA,Cyber Security,4.0,92.94,80,36,43,3,1,1,Not Placed
+BCA_0886,BCA,Data Science,8.61,44.28,82,90,56,3,0,2,Placed
+BCA_0887,BCA,Data Science,4.29,64.32,29,53,87,7,2,1,Not Placed
+BCA_0888,BCA,Web Development,4.23,85.04,21,64,71,3,4,2,Not Placed
+BCA_0889,BCA,Software Development,9.02,65.54,98,68,66,3,2,0,Placed
+BCA_0890,BCA,Software Development,9.02,79.9,55,30,60,6,0,5,Not Placed
+BCA_0891,BCA,Web Development,7.31,43.84,89,26,23,4,4,7,Not Placed
+BCA_0892,BCA,Data Science,4.29,83.07,49,43,96,8,2,1,Not Placed
+BCA_0893,BCA,Cyber Security,7.86,41.99,67,48,59,1,1,6,Placed
+BCA_0894,BCA,Cyber Security,5.95,87.35,99,45,90,6,1,6,Not Placed
+BCA_0895,BCA,Software Development,5.2,88.66,22,27,68,1,2,0,Not Placed
+BCA_0896,BCA,Web Development,8.93,50.69,50,81,21,8,2,7,Not Placed
+BCA_0897,BCA,Cyber Security,8.39,60.66,99,87,21,0,0,5,Not Placed
+BCA_0898,BCA,Software Development,4.39,51.54,97,44,43,7,3,5,Not Placed
+BCA_0899,BCA,Data Science,4.5,56.4,73,55,78,6,4,3,Not Placed
+BCA_0900,BCA,Software Development,5.48,81.32,86,50,100,0,4,6,Placed
+BCA_0901,BCA,Software Development,8.51,44.05,32,82,53,7,4,6,Placed
+BCA_0902,BCA,Software Development,7.97,49.48,50,87,92,4,0,7,Placed
+BCA_0903,BCA,Software Development,4.14,69.68,93,70,51,7,0,3,Not Placed
+BCA_0904,BCA,Cyber Security,6.05,59.55,97,31,71,5,1,3,Not Placed
+BCA_0905,BCA,Cyber Security,6.51,80.95,27,64,93,0,2,0,Not Placed
+BCA_0906,BCA,Cyber Security,8.5,52.27,82,52,38,4,2,5,Not Placed
+BCA_0907,BCA,Cyber Security,9.13,75.28,72,49,69,7,0,2,Not Placed
+BCA_0908,BCA,Cyber Security,7.75,69.41,51,68,57,1,0,3,Not Placed
+BCA_0909,BCA,Software Development,9.74,67.71,55,47,12,5,4,6,Placed
+BCA_0910,BCA,Software Development,7.72,42.27,70,64,72,4,4,7,Placed
+BCA_0911,BCA,Software Development,9.17,59.76,64,31,13,2,0,0,Not Placed
+BCA_0912,BCA,Web Development,9.27,66.16,35,40,86,2,1,5,Not Placed
+BCA_0913,BCA,Cyber Security,5.26,48.18,57,73,69,4,4,6,Not Placed
+BCA_0914,BCA,Cyber Security,4.91,88.62,73,59,75,3,1,3,Not Placed
+BCA_0915,BCA,Cyber Security,9.51,83.0,21,61,43,4,3,4,Not Placed
+BCA_0916,BCA,Web Development,6.29,83.13,35,39,35,5,4,3,Not Placed
+BCA_0917,BCA,Data Science,9.52,57.59,56,41,15,5,0,5,Not Placed
+BCA_0918,BCA,Software Development,7.86,71.53,82,26,31,4,4,5,Not Placed
+BCA_0919,BCA,Cyber Security,7.65,63.61,61,61,32,2,0,2,Not Placed
+BCA_0920,BCA,Cyber Security,4.03,40.02,50,85,87,4,4,6,Not Placed
+BCA_0921,BCA,Web Development,4.49,87.73,93,65,98,6,4,5,Placed
+BCA_0922,BCA,Software Development,9.0,77.33,96,58,75,7,0,2,Not Placed
+BCA_0923,BCA,Web Development,7.96,79.15,22,24,33,5,1,6,Not Placed
+BCA_0924,BCA,Cyber Security,8.5,72.88,99,26,27,5,1,3,Not Placed
+BCA_0925,BCA,Data Science,4.66,93.73,87,33,78,8,2,2,Not Placed
+BCA_0926,BCA,Cyber Security,9.98,87.83,99,20,74,0,2,4,Not Placed
+BCA_0927,BCA,Software Development,5.05,99.26,69,31,41,0,1,1,Not Placed
+BCA_0928,BCA,Software Development,7.77,96.09,50,42,85,5,2,3,Not Placed
+BCA_0929,BCA,Data Science,7.43,97.88,21,30,53,4,2,7,Not Placed
+BCA_0930,BCA,Data Science,9.42,61.77,31,29,68,4,0,4,Not Placed
+BCA_0931,BCA,Cyber Security,5.73,48.62,37,25,62,1,3,1,Not Placed
+BCA_0932,BCA,Web Development,6.36,92.78,76,46,68,3,2,7,Not Placed
+BCA_0933,BCA,Data Science,7.87,42.69,59,84,38,4,1,2,Placed
+BCA_0934,BCA,Web Development,5.38,60.27,75,55,98,3,4,5,Placed
+BCA_0935,BCA,Cyber Security,9.57,54.97,44,83,69,8,0,6,Placed
+BCA_0936,BCA,Cyber Security,8.24,73.18,73,20,99,1,1,6,Not Placed
+BCA_0937,BCA,Data Science,5.74,98.44,77,62,19,6,1,7,Not Placed
+BCA_0938,BCA,Web Development,5.15,93.65,77,98,17,5,1,7,Not Placed
+BCA_0939,BCA,Web Development,8.18,61.28,53,37,28,5,1,4,Not Placed
+BCA_0940,BCA,Data Science,6.36,43.38,96,75,98,3,3,6,Not Placed
+BCA_0941,BCA,Cyber Security,4.97,40.79,30,92,20,1,4,2,Not Placed
+BCA_0942,BCA,Cyber Security,4.3,79.2,20,77,22,8,3,5,Not Placed
+BCA_0943,BCA,Data Science,7.45,67.04,77,36,82,5,2,3,Not Placed
+BCA_0944,BCA,Software Development,5.87,94.57,66,60,73,8,4,2,Placed
+BCA_0945,BCA,Software Development,8.06,94.05,20,94,74,6,1,6,Placed
+BCA_0946,BCA,Data Science,4.45,96.19,70,54,50,4,3,0,Not Placed
+BCA_0947,BCA,Web Development,6.99,65.68,93,82,96,3,3,5,Placed
+BCA_0948,BCA,Software Development,5.08,65.96,96,36,87,1,1,2,Not Placed
+BCA_0949,BCA,Web Development,4.5,89.36,21,41,80,3,0,5,Not Placed
+BCA_0950,BCA,Cyber Security,4.99,82.38,55,45,37,4,2,1,Not Placed
+BCA_0951,BCA,Web Development,7.63,58.17,24,56,95,5,3,6,Placed
+BCA_0952,BCA,Data Science,7.59,63.39,40,61,90,4,1,0,Placed
+BCA_0953,BCA,Cyber Security,9.98,84.19,59,59,52,8,2,2,Placed
+BCA_0954,BCA,Cyber Security,7.95,76.2,77,54,39,4,2,7,Not Placed
+BCA_0955,BCA,Software Development,6.02,62.89,75,44,22,5,1,1,Not Placed
+BCA_0956,BCA,Cyber Security,7.31,76.98,63,88,11,7,4,5,Not Placed
+BCA_0957,BCA,Software Development,9.88,87.72,94,92,79,7,1,1,Placed
+BCA_0958,BCA,Cyber Security,5.55,59.54,52,62,18,1,2,5,Not Placed
+BCA_0959,BCA,Web Development,6.33,40.01,60,63,44,6,1,7,Not Placed
+BCA_0960,BCA,Software Development,7.77,94.87,81,81,94,7,4,1,Placed
+BCA_0961,BCA,Data Science,6.97,40.77,55,45,42,3,3,0,Not Placed
+BCA_0962,BCA,Web Development,5.19,40.39,40,41,18,1,2,0,Not Placed
+BCA_0963,BCA,Web Development,8.48,95.66,60,82,31,3,1,7,Not Placed
+BCA_0964,BCA,Cyber Security,4.01,83.91,83,87,72,1,0,6,Not Placed
+BCA_0965,BCA,Web Development,8.5,50.64,93,84,11,0,4,2,Not Placed
+BCA_0966,BCA,Cyber Security,9.5,64.41,69,90,69,0,3,0,Placed
+BCA_0967,BCA,Data Science,8.5,96.78,94,99,63,2,3,0,Placed
+BCA_0968,BCA,Web Development,9.67,52.36,56,49,20,4,0,4,Not Placed
+BCA_0969,BCA,Web Development,9.69,44.39,44,63,23,4,2,7,Not Placed
+BCA_0970,BCA,Cyber Security,5.47,61.23,93,25,24,5,4,5,Not Placed
+BCA_0971,BCA,Software Development,4.97,47.37,75,40,64,5,3,5,Not Placed
+BCA_0972,BCA,Data Science,9.21,71.75,96,37,31,7,0,5,Not Placed
+BCA_0973,BCA,Software Development,5.93,79.12,69,30,22,0,1,4,Not Placed
+BCA_0974,BCA,Cyber Security,8.37,60.7,50,25,98,0,3,1,Not Placed
+BCA_0975,BCA,Web Development,7.13,81.0,86,62,10,8,0,4,Placed
+BCA_0976,BCA,Cyber Security,7.55,72.03,93,61,31,6,3,5,Placed
+BCA_0977,BCA,Data Science,6.36,63.69,93,93,99,8,4,7,Placed
+BCA_0978,BCA,Data Science,6.45,90.8,21,74,24,3,4,6,Not Placed
+BCA_0979,BCA,Data Science,9.93,80.49,43,93,39,2,2,3,Placed
+BCA_0980,BCA,Cyber Security,8.18,53.47,30,91,81,2,3,6,Placed
+BCA_0981,BCA,Cyber Security,4.5,86.11,25,77,77,6,2,0,Not Placed
+BCA_0982,BCA,Web Development,9.56,61.24,57,30,61,3,1,1,Not Placed
+BCA_0983,BCA,Cyber Security,8.43,49.0,78,31,32,4,1,0,Not Placed
+BCA_0984,BCA,Web Development,6.6,60.29,76,91,23,6,1,6,Not Placed
+BCA_0985,BCA,Data Science,8.8,67.64,64,23,93,3,2,1,Not Placed
+BCA_0986,BCA,Cyber Security,9.28,66.42,37,66,40,2,0,1,Not Placed
+BCA_0987,BCA,Software Development,5.07,87.23,62,23,80,5,3,7,Not Placed
+BCA_0988,BCA,Data Science,9.3,45.88,60,54,19,0,2,1,Not Placed
+BCA_0989,BCA,Web Development,7.8,62.96,98,58,51,8,3,5,Placed
+BCA_0990,BCA,Web Development,4.33,69.46,60,58,66,8,1,4,Not Placed
+BCA_0991,BCA,Data Science,9.68,60.17,27,75,82,5,1,2,Placed
+BCA_0992,BCA,Data Science,7.65,99.79,21,80,41,5,0,5,Not Placed
+BCA_0993,BCA,Web Development,8.47,46.34,30,60,80,8,2,7,Placed
+BCA_0994,BCA,Web Development,5.34,76.31,78,97,45,8,0,4,Placed
+BCA_0995,BCA,Data Science,9.71,98.94,46,60,37,2,3,7,Placed
+BCA_0996,BCA,Software Development,5.75,43.47,82,89,31,2,2,7,Not Placed
+BCA_0997,BCA,Web Development,7.31,76.11,96,94,83,6,0,0,Not Placed
+BCA_0998,BCA,Software Development,7.43,81.84,30,71,34,4,4,6,Placed
+BCA_0999,BCA,Data Science,4.9,60.99,65,73,50,8,0,5,Not Placed
+BCA_1000,BCA,Software Development,5.37,61.68,29,80,72,3,3,5,Not Placed

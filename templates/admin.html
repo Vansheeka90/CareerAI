@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerAI | Admin Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg:#070b1a;
+    --panel:#0f1629;
+    --p2:#151d36;
+    --line:#1d2c4a;
+    --cyan:#00f5ff;
+    --violet:#8b5cf6;
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+}
+
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body {
+    min-height:100vh;
+    padding:30px;
+    background:#070b1a;
+    background-image:
+        radial-gradient(900px 480px at 85% -5%,rgba(139,92,246,.2),transparent 60%),
+        radial-gradient(800px 420px at 0 0,rgba(0,245,255,.12),transparent 60%);
+    background-repeat:no-repeat;
+    color:var(--text);
+    font-family:'DM Sans',Arial,sans-serif;
+}
+
+.container {
+    max-width:1250px;
+    margin:auto;
+}
+
+.header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-bottom:35px;
+}
+
+.header-actions {
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo {
+    font-family:'Sora',Arial,sans-serif;
+    font-size:30px;
+    font-weight:800;
+    color:var(--text);
+}
+
+.logo b {
+    color:var(--cyan);
+}
+
+.subtitle {
+    color:var(--muted);
+    margin-top:8px;
+}
+
+h2 {
+    font-family:'Sora',Arial,sans-serif;
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button {
+    padding:12px 20px;
+    border:1px solid var(--cyan);
+    border-radius:10px;
+    background:var(--cyan);
+    color:#041018;
+    font:700 14px 'DM Sans',Arial,sans-serif;
+    cursor:pointer;
+}
+
+button:hover {
+    transform:translateY(-1px);
+    box-shadow:0 8px 24px rgba(0,245,255,.2);
+}
+
+.logout-btn {
+    padding:10px 20px;
+    background:#151d36;
+    color:#00f5ff;
+    border:1px solid #00f5ff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.logout-btn:hover {
+    background:#00f5ff;
+    color:#070b1a;
+}
+
+.cards {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(200px,1fr));
+    gap:22px;
+    margin-bottom:30px;
+}
+
+.card,.table-box {
+    background:rgba(15,22,41,.96);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+.card h3 {
+    color:var(--muted);
+    font-size:15px;
+    font-weight:500;
+}
+
+.card p {
+    font-family:'Sora',Arial,sans-serif;
+    font-size:34px;
+    font-weight:800;
+    color:var(--cyan);
+    margin-top:12px;
+}
+
+.table-box {
+    margin-bottom:25px;
+    overflow:hidden;
+}
+
+.table-wrapper {
+    width:100%;
+    overflow-x:auto;
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    min-width:650px;
+}
+
+th,td {
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid var(--line);
+    font-size:14px;
+}
+
+th {
+    color:var(--cyan);
+    font-weight:700;
+    background:var(--p2);
+}
+
+td {
+    color:var(--text);
+}
+
+tr:hover td {
+    background:rgba(0,245,255,.035);
+}
+
+#message {
+    color:#fda4af;
+    text-align:center;
+    margin:15px;
+}
+
+@media(max-width:600px) {
+    body {
+        padding:18px;
+    }
+
+    .cards {
+        grid-template-columns:1fr;
+    }
+
+    .logo {
+        font-size:25px;
+    }
+
+    .card,.table-box {
+        padding:18px;
+    }
+
+    .header-actions {
+        width:100%;
+        justify-content:space-between;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+
+        <div>
+            <div class="logo">Career<b>AI</b></div>
+            <p class="subtitle">Admin Dashboard | Platform Overview</p>
+        </div>
+
+        <div class="header-actions">
+            <a href="/logout" class="logout-btn">Logout</a>
+
+            <button onclick="loadDashboard()">Refresh Data</button>
+        </div>
+
+    </div>
+
+    <!-- STATISTICS -->
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Registered Users</h3>
+            <p id="totalUsers">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Predictions</h3>
+            <p id="totalPredictions">0</p>
+        </div>
+
+    </div>
+
+    <!-- REGISTERED USERS -->
+    <div class="table-box">
+
+        <h2>Registered Users</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Joined</th>
+                        <th>Predictions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="usersTable"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- ALL PREDICTIONS -->
+    <div class="table-box">
+
+        <h2>All Prediction History</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr id="predictionHeaders"></tr>
+                </thead>
+
+                <tbody id="predictionsTable"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <p id="message"></p>
+
+</div>
+
+<script>
+
+async function loadDashboard() {
+
+    const message = document.getElementById("message");
+
+    try {
+
+        const response = await fetch("/api/admin/dashboard");
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.error || "Unable to load dashboard");
+        }
+
+        document.getElementById("totalUsers").textContent =
+            data.total_users;
+
+        document.getElementById("totalPredictions").textContent =
+            data.total_predictions;
+
+        // USERS TABLE
+
+        const usersTable = document.getElementById("usersTable");
+        usersTable.innerHTML = "";
+
+        data.users.forEach(user => {
+
+            const row = document.createElement("tr");
+
+            [
+                user.id,
+                user.name,
+                user.email,
+                user.joined,
+                user.predictions
+            ].forEach(value => {
+
+                const cell = document.createElement("td");
+                cell.textContent = value ?? "-";
+                row.appendChild(cell);
+
+            });
+
+            usersTable.appendChild(row);
+
+        });
+
+        // PREDICTION HISTORY
+
+        const headers = document.getElementById("predictionHeaders");
+        const table = document.getElementById("predictionsTable");
+
+        headers.innerHTML = "";
+        table.innerHTML = "";
+
+        if (data.predictions.length > 0) {
+
+            const columns = Object.keys(data.predictions[0]);
+
+            columns.forEach(column => {
+
+                const th = document.createElement("th");
+                th.textContent = column;
+                headers.appendChild(th);
+
+            });
+
+            data.predictions.forEach(prediction => {
+
+                const row = document.createElement("tr");
+
+                columns.forEach(column => {
+
+                    const td = document.createElement("td");
+                    td.textContent = prediction[column] ?? "-";
+                    row.appendChild(td);
+
+                });
+
+                table.appendChild(row);
+
+            });
+
+        } else {
+
+            const row = document.createElement("tr");
+            const cell = document.createElement("td");
+
+            cell.colSpan = 10;
+            cell.textContent = "No predictions available yet.";
+
+            row.appendChild(cell);
+            table.appendChild(row);
+
+        }
+
+        message.textContent = "";
+
+    } catch(error) {
+
+        message.textContent = error.message;
+
+    }
+
+}
+
+loadDashboard();
+
+</script>
+
+</body>
+</html>

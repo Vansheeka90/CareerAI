@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerAI | Login</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1a;--panel:#0f1629;--p2:#151d36;--line:#1d2c4a;--cyan:#00f5ff;--violet:#8b5cf6;--text:#e5e7eb;--muted:#94a3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:22px;background:#070b1a;background-image:radial-gradient(900px 480px at 85% -5%,rgba(139,92,246,.2),transparent 60%),radial-gradient(800px 420px at 0 0,rgba(0,245,255,.12),transparent 60%);background-repeat:no-repeat;color:var(--text);font-family:'DM Sans',Arial,sans-serif}
+.container{width:100%;max-width:440px;padding:36px;background:rgba(15,22,41,.96);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.28)}
+.logo{text-align:center;font-family:'Sora',Arial,sans-serif;font-size:30px;font-weight:800;letter-spacing:-1px;color:var(--text)}.logo b{color:var(--cyan)}
+h2{text-align:center;font-family:'Sora',Arial,sans-serif;font-size:25px;margin-top:18px;margin-bottom:8px}
+.subtitle{text-align:center;color:var(--muted);font-size:15px;margin-bottom:26px;line-height:1.5}
+label{display:block;margin:17px 0 7px;color:#cbd5e1;font-size:14px}
+input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--text);font:inherit;outline:none;transition:border-color .2s,box-shadow .2s}
+input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,245,255,.1)}input::placeholder{color:#71809a}
+button{width:100%;padding:13px 16px;margin-top:25px;border:1px solid var(--cyan);border-radius:11px;background:var(--cyan);color:#041018;font:700 16px 'DM Sans',Arial,sans-serif;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,245,255,.2)}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.footer{text-align:center;margin-top:22px;color:var(--muted);font-size:14px;line-height:1.6}
+#error{color:#fda4af;margin-top:13px;text-align:center;font-size:14px;min-height:20px}
+@media(max-width:480px){body{padding:15px}.container{padding:27px 21px;border-radius:17px}h2{font-size:23px}}
+</style>
+</head><body>
+<div class="container">
+  <div class="logo">Career<b>AI</b></div>
+  <h2>Welcome Back!</h2>
+  <p class="subtitle">Login to continue your career journey</p>
+  <form id="loginForm">
+    <label for="email">Email Address</label><input type="email" id="email" placeholder="Enter your email" autocomplete="email" required>
+    <label for="password">Password</label><input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" required>
+    <button type="submit">Login</button><div id="error" role="alert"></div>
+  </form>
+  <div class="footer">Don't have an account? <a href="/signup">Create Account</a></div>
+</div>
+<script>
+document.getElementById('loginForm').addEventListener('submit',async function(e){
+ e.preventDefault();const email=document.getElementById('email').value.trim();const password=document.getElementById('password').value;const error=document.getElementById('error');error.textContent='';
+ try{const response=await fetch('/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});const data=await response.json();if(response.ok){
+    window.location.href = data.redirect || '/';
+}else{error.textContent=data.error||'Invalid email or password.';}}
+ catch(err){error.textContent='Server connection failed. Please try again.';}
+});
+</script></body></html>

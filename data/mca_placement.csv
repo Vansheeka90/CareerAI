@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+MCA_0001,MCA,Data Science,8.24,89.2,83,69,28,1,2,5,Not Placed
+MCA_0002,MCA,Software Development,9.91,51.69,83,62,52,3,3,2,Placed
+MCA_0003,MCA,Software Development,4.53,69.27,88,26,87,7,1,5,Not Placed
+MCA_0004,MCA,AI & ML,6.0,59.14,43,32,24,8,0,2,Not Placed
+MCA_0005,MCA,Software Development,8.49,50.9,50,90,60,6,0,4,Placed
+MCA_0006,MCA,Data Science,6.21,64.92,29,58,67,2,2,4,Not Placed
+MCA_0007,MCA,AI & ML,8.45,42.4,77,41,49,4,0,3,Not Placed
+MCA_0008,MCA,AI & ML,5.02,58.07,57,77,49,7,3,4,Not Placed
+MCA_0009,MCA,Software Development,9.74,74.21,80,29,49,8,4,0,Placed
+MCA_0010,MCA,Software Development,5.63,80.24,61,64,85,4,4,2,Not Placed
+MCA_0011,MCA,Cloud Computing,8.07,54.76,28,22,62,2,2,7,Not Placed
+MCA_0012,MCA,Cloud Computing,8.82,45.17,47,69,48,1,4,3,Placed
+MCA_0013,MCA,Software Development,9.86,63.24,88,63,22,5,3,6,Placed
+MCA_0014,MCA,AI & ML,6.58,89.65,55,100,25,8,1,2,Not Placed
+MCA_0015,MCA,AI & ML,8.96,43.69,46,26,100,8,3,5,Placed
+MCA_0016,MCA,Software Development,6.57,85.44,79,21,86,2,4,5,Not Placed
+MCA_0017,MCA,Cloud Computing,7.91,81.55,32,64,28,7,2,4,Placed
+MCA_0018,MCA,Data Science,5.65,42.39,36,67,64,8,4,5,Placed
+MCA_0019,MCA,AI & ML,8.19,82.41,30,70,51,1,2,7,Not Placed
+MCA_0020,MCA,Cloud Computing,5.35,63.84,33,22,40,8,3,0,Not Placed
+MCA_0021,MCA,AI & ML,8.7,66.38,90,88,11,6,2,5,Not Placed
+MCA_0022,MCA,AI & ML,5.66,77.48,74,56,95,7,3,4,Placed
+MCA_0023,MCA,AI & ML,9.3,70.52,79,51,72,5,1,6,Placed
+MCA_0024,MCA,AI & ML,5.73,98.87,32,52,23,7,1,5,Not Placed
+MCA_0025,MCA,AI & ML,8.66,97.45,68,99,70,3,4,4,Placed
+MCA_0026,MCA,Cloud Computing,7.61,61.17,60,44,16,2,4,0,Not Placed
+MCA_0027,MCA,Software Development,9.53,77.7,72,33,80,3,4,3,Placed
+MCA_0028,MCA,Software Development,6.72,40.3,47,51,85,5,1,7,Not Placed
+MCA_0029,MCA,Software Development,5.55,83.7,87,52,55,8,2,5,Not Placed
+MCA_0030,MCA,Data Science,9.09,63.67,45,97,66,0,2,5,Placed
+MCA_0031,MCA,Cloud Computing,9.47,81.08,91,99,42,0,1,1,Placed
+MCA_0032,MCA,Data Science,5.52,73.83,96,94,92,4,0,7,Not Placed
+MCA_0033,MCA,Data Science,7.84,56.36,76,38,40,3,4,6,Not Placed
+MCA_0034,MCA,Data Science,6.11,99.18,65,63,75,5,2,6,Not Placed
+MCA_0035,MCA,Cloud Computing,4.78,60.47,43,75,59,4,2,6,Not Placed
+MCA_0036,MCA,AI & ML,9.71,75.41,97,67,62,4,3,5,Placed
+MCA_0037,MCA,Data Science,7.95,99.25,72,39,15,3,0,0,Not Placed
+MCA_0038,MCA,Cloud Computing,9.2,59.46,35,54,53,3,1,1,Placed
+MCA_0039,MCA,Software Development,6.07,61.13,84,24,14,1,0,4,Not Placed
+MCA_0040,MCA,AI & ML,7.61,78.07,33,24,40,8,1,1,Not Placed
+MCA_0041,MCA,Data Science,7.69,52.49,94,88,65,5,2,5,Placed
+MCA_0042,MCA,AI & ML,5.74,93.36,76,85,28,0,4,1,Placed
+MCA_0043,MCA,Data Science,4.27,83.1,25,30,36,7,4,6,Not Placed
+MCA_0044,MCA,Data Science,6.69,70.73,39,22,48,7,4,4,Not Placed
+MCA_0045,MCA,AI & ML,4.97,56.36,20,72,85,2,4,3,Not Placed
+MCA_0046,MCA,Data Science,4.75,56.67,37,76,81,8,0,2,Not Placed
+MCA_0047,MCA,Software Development,7.25,79.04,83,57,19,4,1,2,Placed
+MCA_0048,MCA,Software Development,8.24,48.16,95,31,44,1,2,4,Not Placed
+MCA_0049,MCA,AI & ML,5.78,91.71,66,94,75,4,2,5,Not Placed
+MCA_0050,MCA,AI & ML,9.38,83.35,99,64,76,2,3,2,Placed
+MCA_0051,MCA,Software Development,6.93,70.53,85,75,35,5,4,0,Not Placed
+MCA_0052,MCA,Cloud Computing,8.59,88.9,91,71,34,7,2,2,Placed
+MCA_0053,MCA,Cloud Computing,7.8,56.51,46,24,35,0,2,2,Not Placed
+MCA_0054,MCA,Data Science,6.83,54.58,55,68,99,5,4,4,Not Placed
+MCA_0055,MCA,AI & ML,7.84,50.95,40,54,55,5,2,7,Placed
+MCA_0056,MCA,Cloud Computing,8.56,78.48,37,60,44,7,3,7,Placed
+MCA_0057,MCA,Cloud Computing,5.02,40.86,98,29,99,7,4,4,Not Placed
+MCA_0058,MCA,AI & ML,5.68,90.98,28,93,13,4,3,5,Not Placed
+MCA_0059,MCA,Software Development,4.65,99.65,50,23,56,3,0,4,Not Placed
+MCA_0060,MCA,Data Science,6.59,42.17,60,88,34,7,0,1,Not Placed
+MCA_0061,MCA,Data Science,6.64,45.01,21,84,17,4,3,0,Not Placed
+MCA_0062,MCA,Data Science,4.2,98.44,38,100,72,1,2,6,Not Placed
+MCA_0063,MCA,AI & ML,4.91,47.2,66,97,57,7,0,6,Not Placed
+MCA_0064,MCA,Data Science,8.18,70.86,56,57,10,1,2,6,Not Placed
+MCA_0065,MCA,Cloud Computing,9.12,54.68,61,42,18,2,2,7,Not Placed
+MCA_0066,MCA,Cloud Computing,8.44,48.4,49,64,47,3,0,6,Not Placed
+MCA_0067,MCA,AI & ML,4.9,79.14,33,61,70,7,3,0,Not Placed
+MCA_0068,MCA,Software Development,4.91,44.19,73,42,77,3,3,6,Not Placed
+MCA_0069,MCA,Software Development,4.77,50.91,29,56,22,5,3,7,Not Placed
+MCA_0070,MCA,Data Science,9.53,82.74,30,29,57,4,1,3,Not Placed
+MCA_0071,MCA,AI & ML,8.32,69.89,34,56,79,3,3,4,Placed
+MCA_0072,MCA,Cloud Computing,7.55,59.69,52,79,30,6,4,6,Not Placed
+MCA_0073,MCA,Software Development,5.05,93.39,83,29,83,1,4,0,Not Placed
+MCA_0074,MCA,AI & ML,4.5,58.87,86,89,89,2,3,2,Not Placed
+MCA_0075,MCA,Cloud Computing,5.19,41.81,79,91,87,8,2,7,Placed
+MCA_0076,MCA,Data Science,4.55,52.38,80,96,21,6,4,5,Not Placed
+MCA_0077,MCA,AI & ML,6.64,94.21,95,24,11,2,1,0,Not Placed
+MCA_0078,MCA,AI & ML,9.73,77.19,31,61,58,2,0,7,Not Placed
+MCA_0079,MCA,Software Development,9.34,74.94,52,53,59,1,0,6,Placed
+MCA_0080,MCA,AI & ML,5.98,73.9,25,33,87,0,0,6,Not Placed
+MCA_0081,MCA,Software Development,5.65,94.17,40,83,38,8,4,3,Placed
+MCA_0082,MCA,Software Development,4.94,50.86,59,26,47,4,1,2,Not Placed
+MCA_0083,MCA,Cloud Computing,5.55,92.6,35,30,22,1,1,3,Not Placed
+MCA_0084,MCA,AI & ML,6.46,58.9,69,35,71,1,2,2,Not Placed
+MCA_0085,MCA,Data Science,9.34,76.67,46,83,90,8,3,7,Placed
+MCA_0086,MCA,Data Science,9.86,67.5,50,45,75,4,3,5,Placed
+MCA_0087,MCA,Software Development,4.64,94.52,73,33,23,3,2,1,Not Placed
+MCA_0088,MCA,Software Development,7.69,91.22,29,56,86,0,4,4,Not Placed
+MCA_0089,MCA,Software Development,9.77,41.0,34,98,62,6,0,1,Placed
+MCA_0090,MCA,Data Science,4.59,94.47,22,72,51,1,0,5,Not Placed
+MCA_0091,MCA,Software Development,6.02,56.38,81,50,72,4,3,0,Not Placed
+MCA_0092,MCA,Data Science,9.22,56.58,32,55,95,5,4,0,Not Placed
+MCA_0093,MCA,Data Science,6.03,56.67,43,26,95,4,0,3,Not Placed
+MCA_0094,MCA,Cloud Computing,8.13,54.48,36,55,44,7,0,1,Placed
+MCA_0095,MCA,AI & ML,9.25,73.65,99,80,37,1,1,1,Not Placed
+MCA_0096,MCA,Cloud Computing,8.92,79.15,68,40,64,8,2,3,Placed
+MCA_0097,MCA,Data Science,9.41,82.3,51,51,62,4,1,0,Placed
+MCA_0098,MCA,Cloud Computing,5.71,84.56,77,53,80,0,0,4,Not Placed
+MCA_0099,MCA,Data Science,9.58,83.1,45,43,63,4,0,1,Not Placed
+MCA_0100,MCA,AI & ML,6.5,71.41,63,26,25,3,4,2,Not Placed
+MCA_0101,MCA,Cloud Computing,8.5,98.5,81,93,75,5,2,6,Placed
+MCA_0102,MCA,Data Science,6.76,65.16,39,29,28,4,2,3,Not Placed
+MCA_0103,MCA,AI & ML,5.78,63.12,99,80,47,0,4,6,Not Placed
+MCA_0104,MCA,Data Science,4.42,51.84,70,24,21,6,3,0,Not Placed
+MCA_0105,MCA,AI & ML,8.27,71.85,97,28,100,2,1,0,Not Placed
+MCA_0106,MCA,Software Development,6.65,61.69,86,94,11,1,1,0,Not Placed
+MCA_0107,MCA,Cloud Computing,4.73,70.42,82,35,98,0,4,7,Not Placed
+MCA_0108,MCA,Software Development,6.71,69.65,32,37,77,4,0,1,Not Placed
+MCA_0109,MCA,Data Science,9.17,91.9,81,100,79,8,0,2,Placed
+MCA_0110,MCA,AI & ML,9.38,98.1,25,29,84,6,3,0,Not Placed
+MCA_0111,MCA,Cloud Computing,7.08,92.9,95,33,57,5,3,4,Not Placed
+MCA_0112,MCA,AI & ML,9.44,80.71,44,86,32,8,3,0,Placed
+MCA_0113,MCA,Data Science,7.28,69.33,59,99,32,0,2,7,Placed
+MCA_0114,MCA,Data Science,6.45,54.26,87,49,77,8,0,2,Not Placed
+MCA_0115,MCA,Data Science,8.94,63.2,76,45,70,2,0,1,Not Placed
+MCA_0116,MCA,Software Development,9.78,57.99,70,28,38,2,3,0,Placed
+MCA_0117,MCA,Cloud Computing,6.83,73.11,69,86,14,1,0,7,Not Placed
+MCA_0118,MCA,Cloud Computing,7.45,63.62,85,42,70,2,2,1,Not Placed
+MCA_0119,MCA,Cloud Computing,5.98,68.63,89,62,25,0,4,0,Not Placed
+MCA_0120,MCA,Cloud Computing,4.21,83.87,47,49,86,8,4,2,Not Placed
+MCA_0121,MCA,Data Science,8.93,51.08,42,33,83,1,1,7,Not Placed
+MCA_0122,MCA,Cloud Computing,6.1,40.35,40,24,40,2,2,3,Not Placed
+MCA_0123,MCA,Cloud Computing,4.02,94.78,57,26,68,4,0,5,Not Placed
+MCA_0124,MCA,AI & ML,7.87,93.45,68,35,82,3,3,0,Not Placed
+MCA_0125,MCA,Software Development,7.29,67.48,48,86,39,7,2,5,Placed
+MCA_0126,MCA,Data Science,6.7,46.16,89,37,30,5,0,3,Not Placed
+MCA_0127,MCA,Cloud Computing,9.35,88.37,65,56,23,6,2,3,Placed
+MCA_0128,MCA,Data Science,9.43,88.89,67,41,52,8,0,6,Placed
+MCA_0129,MCA,AI & ML,7.15,86.32,22,73,23,1,0,5,Not Placed
+MCA_0130,MCA,Data Science,4.04,79.71,22,34,68,3,0,7,Not Placed
+MCA_0131,MCA,Data Science,6.27,87.99,24,25,14,5,3,3,Not Placed
+MCA_0132,MCA,Data Science,5.46,83.31,62,79,42,4,4,4,Not Placed
+MCA_0133,MCA,Cloud Computing,6.88,88.36,52,89,85,5,4,1,Not Placed
+MCA_0134,MCA,Software Development,5.63,94.39,86,58,19,2,4,5,Not Placed
+MCA_0135,MCA,Data Science,8.67,52.01,67,44,42,2,2,7,Not Placed
+MCA_0136,MCA,Software Development,8.02,60.83,65,23,32,5,0,0,Placed
+MCA_0137,MCA,AI & ML,4.32,40.71,96,95,64,2,1,0,Not Placed
+MCA_0138,MCA,Software Development,5.23,60.8,91,23,74,7,4,3,Placed
+MCA_0139,MCA,Cloud Computing,5.29,99.17,69,35,50,8,1,5,Not Placed
+MCA_0140,MCA,Software Development,4.87,69.12,40,38,66,2,2,7,Not Placed
+MCA_0141,MCA,Data Science,7.6,92.58,67,79,54,3,3,6,Not Placed
+MCA_0142,MCA,Data Science,6.68,62.27,62,90,25,5,3,7,Not Placed
+MCA_0143,MCA,Data Science,6.53,49.83,26,57,57,4,2,5,Not Placed
+MCA_0144,MCA,AI & ML,6.71,79.39,30,88,83,6,0,7,Not Placed
+MCA_0145,MCA,Cloud Computing,5.85,85.14,36,45,62,2,2,2,Not Placed
+MCA_0146,MCA,Software Development,9.54,40.12,61,86,78,0,4,1,Placed
+MCA_0147,MCA,AI & ML,6.99,78.79,97,49,72,2,4,3,Placed
+MCA_0148,MCA,Software Development,9.43,46.95,65,99,40,2,4,2,Placed
+MCA_0149,MCA,Data Science,5.81,91.38,42,61,82,2,2,2,Not Placed
+MCA_0150,MCA,Software Development,5.52,97.28,90,98,30,5,3,6,Placed
+MCA_0151,MCA,Software Development,6.66,54.9,61,20,29,0,2,7,Not Placed
+MCA_0152,MCA,Cloud Computing,5.59,48.23,90,20,82,0,2,0,Not Placed
+MCA_0153,MCA,AI & ML,9.67,98.27,98,61,37,3,2,3,Placed
+MCA_0154,MCA,Cloud Computing,5.98,40.82,76,90,33,1,2,7,Not Placed
+MCA_0155,MCA,Data Science,8.74,88.38,21,60,96,7,0,1,Not Placed
+MCA_0156,MCA,Data Science,9.65,81.1,42,21,13,2,0,1,Not Placed
+MCA_0157,MCA,AI & ML,7.13,91.16,35,71,16,7,2,5,Not Placed
+MCA_0158,MCA,Software Development,6.42,41.95,30,23,67,7,0,1,Not Placed
+MCA_0159,MCA,Data Science,4.52,73.14,86,57,11,6,3,7,Not Placed
+MCA_0160,MCA,Data Science,6.23,84.96,50,84,85,1,3,5,Not Placed
+MCA_0161,MCA,Software Development,5.33,55.67,100,64,58,0,1,2,Not Placed
+MCA_0162,MCA,AI & ML,6.08,57.94,45,24,97,7,4,5,Not Placed
+MCA_0163,MCA,AI & ML,6.76,85.91,66,93,76,6,4,0,Placed
+MCA_0164,MCA,AI & ML,6.86,51.16,43,47,33,5,4,4,Not Placed
+MCA_0165,MCA,AI & ML,8.06,90.66,68,34,39,3,3,3,Not Placed
+MCA_0166,MCA,Data Science,7.18,88.91,80,82,11,5,3,3,Not Placed
+MCA_0167,MCA,Data Science,5.39,55.22,74,69,31,4,3,6,Not Placed
+MCA_0168,MCA,Data Science,8.45,85.58,28,98,41,8,3,3,Placed
+MCA_0169,MCA,Cloud Computing,4.49,74.38,56,51,94,6,0,4,Not Placed
+MCA_0170,MCA,Software Development,9.8,94.33,23,99,76,7,4,1,Placed
+MCA_0171,MCA,Software Development,9.24,50.85,59,21,41,0,0,1,Not Placed
+MCA_0172,MCA,Data Science,8.96,65.45,30,47,25,8,3,5,Not Placed
+MCA_0173,MCA,Software Development,7.64,80.37,85,50,65,1,2,0,Placed
+MCA_0174,MCA,Cloud Computing,4.91,79.71,31,80,89,7,2,4,Not Placed
+MCA_0175,MCA,AI & ML,4.66,40.25,52,23,39,3,2,0,Not Placed
+MCA_0176,MCA,Software Development,7.87,78.2,27,45,94,1,0,0,Not Placed
+MCA_0177,MCA,Software Development,9.99,61.5,94,54,47,5,1,1,Placed
+MCA_0178,MCA,AI & ML,6.31,71.49,83,100,21,8,4,0,Not Placed
+MCA_0179,MCA,AI & ML,9.23,98.93,62,91,22,7,0,7,Placed
+MCA_0180,MCA,Cloud Computing,7.33,75.17,47,86,60,7,3,6,Placed
+MCA_0181,MCA,Data Science,6.61,89.11,59,32,28,5,1,7,Not Placed
+MCA_0182,MCA,AI & ML,8.08,95.62,61,30,81,4,2,1,Not Placed
+MCA_0183,MCA,AI & ML,7.47,48.69,56,55,25,1,4,6,Not Placed
+MCA_0184,MCA,AI & ML,7.2,82.43,67,81,48,7,3,3,Not Placed
+MCA_0185,MCA,Data Science,9.68,63.98,79,63,39,0,1,3,Placed
+MCA_0186,MCA,AI & ML,8.81,54.5,31,79,92,3,2,4,Placed
+MCA_0187,MCA,Cloud Computing,9.6,96.5,77,24,83,8,0,4,Placed
+MCA_0188,MCA,AI & ML,5.73,84.42,47,37,96,8,0,1,Not Placed
+MCA_0189,MCA,Software Development,9.82,54.36,64,54,96,2,0,5,Not Placed
+MCA_0190,MCA,Data Science,6.49,67.79,27,22,78,2,1,5,Not Placed
+MCA_0191,MCA,AI & ML,5.16,76.46,24,80,95,5,0,6,Not Placed
+MCA_0192,MCA,Software Development,5.47,46.16,27,65,57,2,2,4,Not Placed
+MCA_0193,MCA,AI & ML,8.45,73.53,56,70,48,6,2,7,Placed
+MCA_0194,MCA,Software Development,9.56,98.02,49,57,20,5,3,1,Placed
+MCA_0195,MCA,Data Science,9.27,81.85,44,43,49,5,3,0,Placed
+MCA_0196,MCA,Data Science,4.06,99.06,50,84,24,2,1,0,Not Placed
+MCA_0197,MCA,Software Development,7.41,95.85,25,63,11,6,1,2,Not Placed
+MCA_0198,MCA,AI & ML,9.35,77.59,99,88,72,2,1,3,Placed
+MCA_0199,MCA,Data Science,7.85,49.29,47,90,54,1,1,0,Not Placed
+MCA_0200,MCA,Software Development,5.85,89.23,46,21,82,2,2,0,Not Placed
+MCA_0201,MCA,Data Science,9.55,82.13,77,84,21,6,1,1,Placed
+MCA_0202,MCA,Software Development,9.64,66.1,58,40,45,7,3,2,Placed
+MCA_0203,MCA,AI & ML,8.18,62.96,51,55,78,3,3,6,Placed
+MCA_0204,MCA,Cloud Computing,4.22,85.92,38,47,41,1,4,7,Not Placed
+MCA_0205,MCA,AI & ML,6.89,76.87,23,75,49,7,1,4,Not Placed
+MCA_0206,MCA,AI & ML,8.78,65.5,24,98,54,0,2,7,Not Placed
+MCA_0207,MCA,Cloud Computing,7.59,76.17,27,80,36,6,3,0,Not Placed
+MCA_0208,MCA,Cloud Computing,9.08,75.02,69,83,49,7,3,0,Placed
+MCA_0209,MCA,Software Development,4.44,68.57,84,62,72,4,0,1,Not Placed
+MCA_0210,MCA,AI & ML,4.15,80.58,65,44,76,2,2,7,Not Placed
+MCA_0211,MCA,Software Development,8.2,99.21,57,20,63,0,4,1,Not Placed
+MCA_0212,MCA,AI & ML,6.33,90.24,86,71,31,1,4,5,Not Placed
+MCA_0213,MCA,Data Science,5.11,52.97,26,26,26,7,1,6,Not Placed
+MCA_0214,MCA,Cloud Computing,8.48,81.78,86,39,95,3,0,4,Not Placed
+MCA_0215,MCA,Software Development,9.54,85.93,37,67,47,5,2,6,Placed
+MCA_0216,MCA,Software Development,4.06,46.23,48,25,65,7,3,2,Not Placed
+MCA_0217,MCA,Data Science,6.65,80.14,72,38,67,4,2,0,Not Placed
+MCA_0218,MCA,Software Development,9.67,54.69,75,44,78,1,1,1,Not Placed
+MCA_0219,MCA,Cloud Computing,9.51,97.06,61,40,14,1,1,4,Not Placed
+MCA_0220,MCA,Cloud Computing,9.0,79.72,39,43,18,7,3,4,Not Placed
+MCA_0221,MCA,AI & ML,6.08,65.6,83,65,87,1,2,3,Not Placed
+MCA_0222,MCA,Data Science,6.73,99.76,87,71,82,7,3,7,Placed
+MCA_0223,MCA,Software Development,4.33,80.4,85,92,73,5,4,1,Not Placed
+MCA_0224,MCA,Cloud Computing,4.33,60.32,29,53,54,8,3,0,Not Placed
+MCA_0225,MCA,AI & ML,6.48,74.64,66,69,45,0,3,7,Not Placed
+MCA_0226,MCA,Software Development,4.93,86.31,61,40,41,4,2,5,Not Placed
+MCA_0227,MCA,Cloud Computing,9.83,90.3,21,52,72,3,1,0,Not Placed
+MCA_0228,MCA,Cloud Computing,6.87,93.58,27,39,50,5,3,7,Not Placed
+MCA_0229,MCA,Software Development,4.28,93.08,41,50,50,4,1,2,Not Placed
+MCA_0230,MCA,Cloud Computing,5.22,59.58,35,21,24,8,0,1,Not Placed
+MCA_0231,MCA,AI & ML,4.26,71.36,89,79,74,7,2,3,Not Placed
+MCA_0232,MCA,Data Science,6.3,59.68,30,47,71,6,2,6,Placed
+MCA_0233,MCA,AI & ML,4.81,67.31,30,22,64,4,3,6,Not Placed
+MCA_0234,MCA,Cloud Computing,8.92,48.32,60,72,69,6,0,1,Not Placed
+MCA_0235,MCA,Cloud Computing,9.7,87.13,47,93,47,1,4,4,Placed
+MCA_0236,MCA,Cloud Computing,5.43,84.59,24,37,47,3,4,1,Not Placed
+MCA_0237,MCA,Cloud Computing,9.84,42.69,48,50,72,3,1,5,Not Placed
+MCA_0238,MCA,AI & ML,6.75,41.72,62,68,31,3,2,2,Not Placed
+MCA_0239,MCA,Cloud Computing,5.99,89.65,23,68,35,2,3,5,Not Placed
+MCA_0240,MCA,Data Science,5.69,60.67,99,65,64,1,3,6,Not Placed
+MCA_0241,MCA,AI & ML,4.81,60.36,30,84,100,0,2,6,Not Placed
+MCA_0242,MCA,AI & ML,4.04,55.68,34,28,91,6,3,5,Not Placed
+MCA_0243,MCA,AI & ML,6.96,66.47,59,89,52,6,4,5,Not Placed
+MCA_0244,MCA,Data Science,6.01,59.69,60,69,68,0,4,3,Not Placed
+MCA_0245,MCA,Software Development,5.75,92.2,31,20,79,0,3,7,Not Placed
+MCA_0246,MCA,Cloud Computing,9.12,42.76,71,22,88,5,4,2,Placed
+MCA_0247,MCA,Data Science,6.21,97.4,88,36,96,0,0,5,Not Placed
+MCA_0248,MCA,AI & ML,8.53,43.61,62,31,31,1,1,5,Not Placed
+MCA_0249,MCA,Software Development,5.32,45.75,92,41,90,8,2,1,Placed
+MCA_0250,MCA,Data Science,7.91,50.68,73,70,50,4,4,6,Placed
+MCA_0251,MCA,Data Science,9.93,69.4,85,86,13,4,4,1,Placed
+MCA_0252,MCA,Software Development,8.03,80.39,93,94,56,7,2,3,Placed
+MCA_0253,MCA,Cloud Computing,4.92,80.13,73,78,28,8,2,4,Not Placed
+MCA_0254,MCA,Software Development,7.87,56.59,95,68,32,4,4,4,Not Placed
+MCA_0255,MCA,Data Science,8.44,49.62,75,21,24,2,1,1,Not Placed
+MCA_0256,MCA,Software Development,4.74,78.52,34,52,20,2,1,1,Not Placed
+MCA_0257,MCA,AI & ML,4.22,97.45,41,71,53,8,1,5,Not Placed
+MCA_0258,MCA,Data Science,8.69,41.35,94,83,91,0,3,4,Placed
+MCA_0259,MCA,Software Development,7.61,99.95,29,46,65,6,0,4,Not Placed
+MCA_0260,MCA,Cloud Computing,8.64,85.21,28,79,61,8,2,2,Placed
+MCA_0261,MCA,Cloud Computing,6.83,72.29,22,91,62,4,4,0,Not Placed
+MCA_0262,MCA,AI & ML,5.84,50.86,93,59,11,0,2,7,Not Placed
+MCA_0263,MCA,Cloud Computing,6.8,70.26,68,95,43,7,1,6,Placed
+MCA_0264,MCA,Cloud Computing,9.57,50.69,68,64,85,7,1,3,Placed
+MCA_0265,MCA,AI & ML,9.41,45.15,74,77,56,2,3,2,Not Placed
+MCA_0266,MCA,Data Science,9.15,41.66,63,56,42,4,1,7,Placed
+MCA_0267,MCA,Software Development,6.14,82.28,57,48,62,3,4,3,Not Placed
+MCA_0268,MCA,Software Development,5.85,48.54,33,75,82,7,0,3,Not Placed
+MCA_0269,MCA,Data Science,7.32,73.65,46,87,44,2,1,6,Not Placed
+MCA_0270,MCA,Cloud Computing,4.04,99.1,96,83,50,3,1,4,Not Placed
+MCA_0271,MCA,AI & ML,5.02,75.78,94,61,10,1,4,1,Not Placed
+MCA_0272,MCA,Software Development,4.33,83.08,98,59,89,2,1,2,Not Placed
+MCA_0273,MCA,Software Development,5.13,43.39,89,26,70,7,1,5,Not Placed
+MCA_0274,MCA,AI & ML,8.1,76.17,24,64,84,7,3,3,Placed
+MCA_0275,MCA,Cloud Computing,9.11,69.68,29,44,91,0,3,6,Not Placed
+MCA_0276,MCA,AI & ML,8.24,64.93,44,67,64,7,3,1,Not Placed
+MCA_0277,MCA,Software Development,5.9,89.3,63,75,44,1,0,7,Not Placed
+MCA_0278,MCA,Data Science,9.75,91.84,80,59,99,6,2,4,Placed
+MCA_0279,MCA,Software Development,5.51,70.09,80,66,36,0,1,4,Not Placed
+MCA_0280,MCA,Cloud Computing,7.12,87.69,49,31,71,6,2,6,Not Placed
+MCA_0281,MCA,Cloud Computing,4.1,59.84,46,21,15,1,0,6,Not Placed
+MCA_0282,MCA,Cloud Computing,6.95,90.03,92,35,92,2,4,2,Placed
+MCA_0283,MCA,Data Science,7.07,45.58,70,33,57,1,4,3,Not Placed
+MCA_0284,MCA,Data Science,4.32,69.55,23,28,24,4,0,7,Not Placed
+MCA_0285,MCA,Cloud Computing,7.67,98.58,50,44,65,0,4,2,Not Placed
+MCA_0286,MCA,Cloud Computing,5.34,71.03,69,96,43,3,1,7,Not Placed
+MCA_0287,MCA,AI & ML,8.38,69.16,100,27,44,7,2,0,Not Placed
+MCA_0288,MCA,Software Development,9.1,63.21,56,94,21,4,3,5,Placed
+MCA_0289,MCA,Data Science,9.98,81.74,52,62,58,1,3,7,Placed
+MCA_0290,MCA,AI & ML,6.4,58.34,100,33,75,5,3,7,Placed
+MCA_0291,MCA,Software Development,9.38,62.92,87,82,86,5,0,4,Placed
+MCA_0292,MCA,Cloud Computing,7.58,61.24,85,29,58,6,2,1,Not Placed
+MCA_0293,MCA,Cloud Computing,9.64,88.11,58,92,74,1,1,7,Placed
+MCA_0294,MCA,AI & ML,5.28,75.19,74,63,59,5,0,7,Not Placed
+MCA_0295,MCA,Cloud Computing,8.3,46.11,42,32,74,6,4,7,Placed
+MCA_0296,MCA,Cloud Computing,7.5,95.26,38,79,86,1,2,3,Not Placed
+MCA_0297,MCA,AI & ML,7.03,57.18,70,38,45,4,2,5,Not Placed
+MCA_0298,MCA,Cloud Computing,5.33,86.41,48,38,26,1,3,3,Not Placed
+MCA_0299,MCA,Software Development,4.19,66.58,23,41,80,5,4,4,Not Placed
+MCA_0300,MCA,AI & ML,6.75,64.32,62,29,60,2,3,4,Not Placed
+MCA_0301,MCA,Data Science,8.55,60.99,44,82,79,3,1,1,Not Placed
+MCA_0302,MCA,Software Development,9.58,49.86,56,21,14,5,1,0,Not Placed
+MCA_0303,MCA,Cloud Computing,6.89,58.92,28,80,56,0,2,7,Not Placed
+MCA_0304,MCA,Data Science,4.51,99.45,53,92,19,8,4,2,Not Placed
+MCA_0305,MCA,Cloud Computing,4.36,90.06,68,35,11,8,2,3,Not Placed
+MCA_0306,MCA,Data Science,8.99,79.82,83,86,31,8,1,4,Placed
+MCA_0307,MCA,AI & ML,8.96,72.83,33,77,91,8,3,4,Placed
+MCA_0308,MCA,Software Development,6.25,70.97,92,41,30,2,0,3,Not Placed
+MCA_0309,MCA,Software Development,9.57,87.93,81,98,31,4,0,0,Placed
+MCA_0310,MCA,Data Science,7.12,90.18,31,37,76,3,0,0,Not Placed
+MCA_0311,MCA,Software Development,8.55,80.12,41,52,35,1,3,6,Not Placed
+MCA_0312,MCA,Software Development,5.17,53.06,70,46,49,3,0,7,Not Placed
+MCA_0313,MCA,Data Science,8.31,52.79,37,71,70,4,4,3,Placed
+MCA_0314,MCA,Software Development,5.82,63.81,95,68,48,0,0,0,Not Placed
+MCA_0315,MCA,AI & ML,6.11,55.66,35,34,49,6,4,7,Not Placed
+MCA_0316,MCA,AI & ML,5.98,95.87,24,37,20,6,3,2,Not Placed
+MCA_0317,MCA,Data Science,6.85,80.85,38,21,67,1,2,6,Not Placed
+MCA_0318,MCA,AI & ML,9.88,98.27,57,39,94,7,4,5,Placed
+MCA_0319,MCA,Cloud Computing,4.96,63.82,84,39,15,6,2,4,Not Placed
+MCA_0320,MCA,Data Science,5.0,49.46,100,65,80,6,4,5,Placed
+MCA_0321,MCA,AI & ML,9.61,47.04,58,41,95,5,3,4,Placed
+MCA_0322,MCA,Software Development,5.32,44.11,56,65,34,4,3,6,Not Placed
+MCA_0323,MCA,AI & ML,8.86,67.33,22,92,88,7,3,6,Placed
+MCA_0324,MCA,Cloud Computing,4.16,41.78,87,81,47,2,1,4,Not Placed
+MCA_0325,MCA,Software Development,7.6,40.11,98,51,95,2,0,4,Not Placed
+MCA_0326,MCA,Data Science,5.42,54.08,72,53,97,3,2,3,Not Placed
+MCA_0327,MCA,AI & ML,7.56,50.06,93,70,14,7,4,1,Placed
+MCA_0328,MCA,AI & ML,8.15,89.99,60,64,45,1,4,1,Placed
+MCA_0329,MCA,AI & ML,9.86,89.88,68,22,47,2,0,4,Not Placed
+MCA_0330,MCA,Cloud Computing,5.72,91.19,61,90,61,8,1,0,Not Placed
+MCA_0331,MCA,Cloud Computing,5.67,98.86,39,48,46,3,1,3,Not Placed
+MCA_0332,MCA,AI & ML,4.11,99.88,57,82,32,6,3,4,Not Placed
+MCA_0333,MCA,Data Science,4.92,40.35,33,89,14,7,4,4,Not Placed
+MCA_0334,MCA,AI & ML,7.0,92.54,86,96,72,6,2,1,Placed
+MCA_0335,MCA,Cloud Computing,7.6,53.96,91,53,66,4,4,0,Not Placed
+MCA_0336,MCA,Data Science,9.74,76.07,74,28,13,0,2,0,Placed
+MCA_0337,MCA,Cloud Computing,5.02,52.07,98,26,14,3,3,6,Not Placed
+MCA_0338,MCA,AI & ML,4.1,46.29,100,72,21,4,3,7,Not Placed
+MCA_0339,MCA,Cloud Computing,4.85,46.47,79,39,62,8,2,4,Not Placed
+MCA_0340,MCA,AI & ML,8.65,56.54,20,40,57,2,4,6,Not Placed
+MCA_0341,MCA,Cloud Computing,4.85,89.25,98,64,40,4,4,2,Not Placed
+MCA_0342,MCA,Cloud Computing,9.45,47.97,52,38,34,5,0,0,Not Placed
+MCA_0343,MCA,Data Science,8.72,94.54,95,96,91,5,0,2,Placed
+MCA_0344,MCA,Cloud Computing,4.2,59.0,79,48,21,3,0,1,Not Placed
+MCA_0345,MCA,AI & ML,9.53,97.85,67,98,56,0,2,1,Placed
+MCA_0346,MCA,Cloud Computing,9.04,81.77,82,98,48,7,1,5,Placed
+MCA_0347,MCA,Cloud Computing,7.3,92.78,40,47,95,5,2,6,Not Placed
+MCA_0348,MCA,Cloud Computing,7.78,81.13,28,40,33,7,1,3,Not Placed
+MCA_0349,MCA,Cloud Computing,7.75,87.15,92,20,23,3,4,3,Placed
+MCA_0350,MCA,Data Science,6.12,83.14,86,50,74,8,2,7,Not Placed
+MCA_0351,MCA,Cloud Computing,9.66,50.98,73,26,58,7,4,5,Placed
+MCA_0352,MCA,AI & ML,7.26,66.32,59,94,65,4,3,5,Not Placed
+MCA_0353,MCA,AI & ML,9.94,91.28,82,53,81,0,2,4,Placed
+MCA_0354,MCA,AI & ML,8.44,76.51,52,42,73,5,4,6,Placed
+MCA_0355,MCA,AI & ML,5.37,87.18,25,24,98,0,2,6,Not Placed
+MCA_0356,MCA,AI & ML,9.29,43.55,45,67,50,8,0,0,Not Placed
+MCA_0357,MCA,Cloud Computing,4.56,71.42,86,60,35,3,1,2,Not Placed
+MCA_0358,MCA,Cloud Computing,5.6,51.33,47,41,39,3,2,5,Not Placed
+MCA_0359,MCA,Software Development,6.11,43.99,98,75,33,1,0,2,Not Placed
+MCA_0360,MCA,Cloud Computing,9.42,47.11,90,52,64,2,1,0,Placed
+MCA_0361,MCA,AI & ML,4.9,80.05,62,42,96,8,1,7,Not Placed
+MCA_0362,MCA,AI & ML,5.24,92.3,25,39,28,0,2,3,Not Placed
+MCA_0363,MCA,Cloud Computing,7.97,56.84,90,65,61,6,2,1,Placed
+MCA_0364,MCA,AI & ML,5.88,71.43,95,92,58,7,0,7,Placed
+MCA_0365,MCA,Data Science,4.32,63.36,82,47,84,6,3,1,Not Placed
+MCA_0366,MCA,AI & ML,9.24,63.91,85,68,96,8,2,2,Placed
+MCA_0367,MCA,AI & ML,5.82,93.83,95,43,65,6,2,3,Placed
+MCA_0368,MCA,Software Development,9.15,66.33,64,41,24,0,2,3,Not Placed
+MCA_0369,MCA,Cloud Computing,5.44,47.9,80,64,12,8,3,6,Not Placed
+MCA_0370,MCA,Cloud Computing,6.19,46.06,40,46,92,3,3,2,Not Placed
+MCA_0371,MCA,Cloud Computing,6.79,95.88,83,32,39,8,3,5,Placed
+MCA_0372,MCA,AI & ML,7.27,85.87,76,21,48,1,2,4,Not Placed
+MCA_0373,MCA,Data Science,9.56,75.54,39,53,45,4,2,0,Placed
+MCA_0374,MCA,Data Science,8.39,76.16,37,27,75,3,4,0,Not Placed
+MCA_0375,MCA,AI & ML,8.67,59.07,21,61,73,2,4,1,Placed
+MCA_0376,MCA,AI & ML,8.5,73.11,58,27,76,0,1,0,Not Placed
+MCA_0377,MCA,Software Development,8.71,80.0,44,76,47,4,1,7,Not Placed
+MCA_0378,MCA,Software Development,6.75,40.29,70,20,14,2,1,4,Not Placed
+MCA_0379,MCA,AI & ML,9.43,41.23,85,100,73,7,0,5,Placed
+MCA_0380,MCA,Software Development,5.66,61.91,49,54,75,3,4,7,Not Placed
+MCA_0381,MCA,AI & ML,5.72,56.28,64,87,37,4,2,3,Not Placed
+MCA_0382,MCA,Data Science,4.93,46.41,84,99,96,3,0,3,Not Placed
+MCA_0383,MCA,Data Science,6.63,68.42,92,56,52,7,1,1,Not Placed
+MCA_0384,MCA,Software Development,8.16,49.1,57,89,35,0,0,6,Not Placed
+MCA_0385,MCA,AI & ML,4.13,41.12,46,86,65,3,2,7,Not Placed
+MCA_0386,MCA,Data Science,7.51,79.6,52,80,29,3,4,5,Placed
+MCA_0387,MCA,Cloud Computing,7.08,47.91,72,24,97,1,3,0,Not Placed
+MCA_0388,MCA,Software Development,9.55,72.8,62,68,53,7,0,1,Placed
+MCA_0389,MCA,AI & ML,9.72,44.6,26,86,52,7,3,1,Placed
+MCA_0390,MCA,Data Science,9.68,97.66,96,95,18,7,0,7,Placed
+MCA_0391,MCA,Software Development,8.15,87.51,89,57,84,5,0,7,Not Placed
+MCA_0392,MCA,Data Science,4.68,68.71,51,87,12,1,3,2,Not Placed
+MCA_0393,MCA,Data Science,6.49,64.84,28,63,84,4,2,1,Not Placed
+MCA_0394,MCA,Data Science,5.07,76.16,42,89,23,0,0,1,Not Placed
+MCA_0395,MCA,Software Development,5.69,73.94,86,68,11,1,2,4,Not Placed
+MCA_0396,MCA,Cloud Computing,4.34,43.6,46,38,39,4,3,1,Not Placed
+MCA_0397,MCA,Data Science,7.33,98.5,57,98,41,5,3,0,Placed
+MCA_0398,MCA,Data Science,4.65,69.63,65,74,45,3,0,2,Not Placed
+MCA_0399,MCA,Data Science,4.08,96.36,74,74,87,7,1,2,Not Placed
+MCA_0400,MCA,Cloud Computing,4.13,41.67,27,88,67,8,3,0,Not Placed
+MCA_0401,MCA,Cloud Computing,5.11,93.56,82,75,46,8,2,4,Not Placed
+MCA_0402,MCA,Cloud Computing,4.77,84.33,42,27,83,6,4,7,Not Placed
+MCA_0403,MCA,Software Development,7.34,61.95,36,39,21,8,3,1,Not Placed
+MCA_0404,MCA,AI & ML,7.3,88.07,25,39,64,7,0,4,Not Placed
+MCA_0405,MCA,Software Development,9.68,86.31,52,41,59,5,2,7,Placed
+MCA_0406,MCA,AI & ML,8.96,42.03,45,82,58,4,0,6,Placed
+MCA_0407,MCA,Cloud Computing,6.5,85.53,74,60,15,0,4,4,Not Placed
+MCA_0408,MCA,Software Development,7.38,41.35,82,31,15,7,4,2,Not Placed
+MCA_0409,MCA,Software Development,9.8,75.59,44,33,62,7,4,6,Placed
+MCA_0410,MCA,AI & ML,8.81,77.15,78,52,41,1,0,7,Placed
+MCA_0411,MCA,AI & ML,9.67,65.53,83,38,98,1,1,2,Placed
+MCA_0412,MCA,Software Development,9.34,60.16,97,85,20,7,2,6,Placed
+MCA_0413,MCA,Software Development,7.36,64.81,52,21,43,6,1,0,Not Placed
+MCA_0414,MCA,AI & ML,7.84,57.04,96,40,64,3,3,1,Placed
+MCA_0415,MCA,Data Science,6.4,49.69,39,37,98,5,0,5,Not Placed
+MCA_0416,MCA,Cloud Computing,5.6,81.33,91,62,22,0,4,5,Not Placed
+MCA_0417,MCA,Software Development,7.83,46.01,27,47,92,6,1,2,Not Placed
+MCA_0418,MCA,Software Development,8.84,83.09,46,82,43,3,2,5,Not Placed
+MCA_0419,MCA,AI & ML,8.23,65.27,41,48,54,2,4,3,Placed
+MCA_0420,MCA,Software Development,8.21,96.07,90,64,67,5,0,1,Not Placed
+MCA_0421,MCA,Software Development,4.55,54.72,51,93,58,0,3,5,Not Placed
+MCA_0422,MCA,Software Development,4.35,83.28,77,27,79,1,0,7,Not Placed
+MCA_0423,MCA,AI & ML,5.25,85.59,91,74,52,0,3,4,Not Placed
+MCA_0424,MCA,Software Development,7.46,82.86,44,87,24,4,3,1,Not Placed
+MCA_0425,MCA,Software Development,7.36,89.36,36,24,22,4,4,3,Not Placed
+MCA_0426,MCA,Software Development,5.64,87.28,74,21,74,2,2,3,Not Placed
+MCA_0427,MCA,Software Development,9.77,44.89,37,28,31,4,1,6,Not Placed
+MCA_0428,MCA,AI & ML,5.55,78.26,32,78,97,0,4,4,Not Placed
+MCA_0429,MCA,Data Science,5.16,83.11,81,24,75,3,0,4,Not Placed
+MCA_0430,MCA,Data Science,5.37,90.91,32,99,99,2,0,7,Not Placed
+MCA_0431,MCA,Cloud Computing,4.06,61.99,28,35,15,7,0,7,Not Placed
+MCA_0432,MCA,Cloud Computing,9.02,88.59,62,93,66,5,2,2,Placed
+MCA_0433,MCA,Data Science,7.01,60.98,46,97,63,1,0,6,Not Placed
+MCA_0434,MCA,Cloud Computing,6.69,52.25,86,27,35,7,4,4,Placed
+MCA_0435,MCA,Data Science,4.16,46.34,27,93,43,7,1,3,Not Placed
+MCA_0436,MCA,Data Science,4.66,85.3,60,93,28,0,0,2,Not Placed
+MCA_0437,MCA,Data Science,7.6,45.15,92,30,87,7,3,0,Not Placed
+MCA_0438,MCA,AI & ML,8.02,91.29,86,53,98,2,1,2,Placed
+MCA_0439,MCA,Software Development,9.29,49.93,88,46,83,1,1,5,Placed
+MCA_0440,MCA,Software Development,6.39,45.16,32,61,37,3,2,2,Not Placed
+MCA_0441,MCA,Software Development,6.42,71.5,88,57,75,2,2,0,Not Placed
+MCA_0442,MCA,Data Science,4.19,94.62,40,60,12,8,3,6,Not Placed
+MCA_0443,MCA,Cloud Computing,8.07,47.09,25,28,24,7,1,5,Not Placed
+MCA_0444,MCA,AI & ML,8.58,57.14,78,44,21,4,1,1,Not Placed
+MCA_0445,MCA,Cloud Computing,5.55,61.92,84,64,83,2,3,0,Not Placed
+MCA_0446,MCA,Cloud Computing,7.15,80.51,74,91,52,3,3,0,Placed
+MCA_0447,MCA,Cloud Computing,7.72,78.32,33,47,39,5,2,4,Not Placed
+MCA_0448,MCA,Data Science,7.7,82.83,34,23,53,6,0,5,Not Placed
+MCA_0449,MCA,AI & ML,8.15,64.45,47,23,19,3,3,4,Not Placed
+MCA_0450,MCA,Data Science,9.11,96.04,38,73,43,3,0,3,Not Placed
+MCA_0451,MCA,Software Development,6.22,83.45,93,25,85,0,1,3,Not Placed
+MCA_0452,MCA,Software Development,6.29,97.0,48,90,57,7,2,4,Not Placed
+MCA_0453,MCA,Software Development,6.42,56.84,79,97,27,0,2,1,Not Placed
+MCA_0454,MCA,Software Development,5.69,70.51,20,33,10,4,1,0,Not Placed
+MCA_0455,MCA,Software Development,9.63,48.69,61,78,34,3,2,3,Placed
+MCA_0456,MCA,Cloud Computing,7.61,53.06,21,43,76,8,2,1,Not Placed
+MCA_0457,MCA,AI & ML,7.68,43.87,64,35,23,4,1,1,Placed
+MCA_0458,MCA,AI & ML,6.17,82.37,43,66,20,8,2,3,Not Placed
+MCA_0459,MCA,AI & ML,6.36,50.84,43,39,77,4,4,3,Not Placed
+MCA_0460,MCA,AI & ML,7.55,74.21,64,80,22,8,0,2,Not Placed
+MCA_0461,MCA,AI & ML,6.49,44.07,35,32,27,5,1,2,Not Placed
+MCA_0462,MCA,AI & ML,6.09,90.07,69,90,75,5,0,5,Not Placed
+MCA_0463,MCA,Cloud Computing,8.63,40.53,56,91,87,3,0,2,Not Placed
+MCA_0464,MCA,Cloud Computing,4.82,58.15,83,99,32,6,0,4,Not Placed
+MCA_0465,MCA,Cloud Computing,6.67,81.73,65,58,56,4,0,3,Not Placed
+MCA_0466,MCA,AI & ML,9.97,46.31,79,24,57,6,0,1,Placed
+MCA_0467,MCA,Software Development,9.39,94.05,64,98,61,6,0,4,Placed
+MCA_0468,MCA,Cloud Computing,8.05,75.44,82,26,69,7,3,2,Placed
+MCA_0469,MCA,Data Science,9.9,65.65,58,62,65,7,2,0,Placed
+MCA_0470,MCA,AI & ML,9.79,73.95,49,77,79,0,1,3,Not Placed
+MCA_0471,MCA,Software Development,8.43,41.36,56,95,38,1,1,5,Placed
+MCA_0472,MCA,Software Development,6.17,46.49,47,80,49,5,2,5,Not Placed
+MCA_0473,MCA,Software Development,8.42,70.94,30,94,47,8,2,3,Not Placed
+MCA_0474,MCA,AI & ML,5.47,46.25,86,49,35,7,4,1,Not Placed
+MCA_0475,MCA,AI & ML,4.68,68.55,96,43,44,3,1,1,Not Placed
+MCA_0476,MCA,Cloud Computing,6.34,67.85,68,28,55,1,2,1,Not Placed
+MCA_0477,MCA,AI & ML,4.75,61.49,29,72,53,5,4,6,Not Placed
+MCA_0478,MCA,Cloud Computing,5.67,88.85,27,70,35,2,0,1,Not Placed
+MCA_0479,MCA,AI & ML,6.71,99.49,38,67,89,2,1,7,Not Placed
+MCA_0480,MCA,Data Science,5.36,88.55,41,70,99,3,3,1,Not Placed
+MCA_0481,MCA,Data Science,5.87,78.67,80,68,32,3,3,0,Not Placed
+MCA_0482,MCA,Data Science,5.65,73.68,35,32,88,3,4,6,Not Placed
+MCA_0483,MCA,AI & ML,5.74,64.55,47,37,16,4,0,6,Not Placed
+MCA_0484,MCA,Data Science,7.5,69.71,57,62,11,5,4,4,Not Placed
+MCA_0485,MCA,Cloud Computing,4.92,59.75,56,26,59,5,1,7,Not Placed
+MCA_0486,MCA,Software Development,5.84,55.49,35,44,38,7,3,3,Not Placed
+MCA_0487,MCA,Data Science,7.46,62.13,96,45,34,8,0,1,Placed
+MCA_0488,MCA,Software Development,9.79,69.45,33,42,11,2,2,4,Not Placed
+MCA_0489,MCA,Software Development,8.77,96.37,87,44,80,6,0,2,Placed
+MCA_0490,MCA,Software Development,9.09,83.82,75,75,10,6,4,1,Not Placed
+MCA_0491,MCA,Cloud Computing,4.41,69.9,41,30,99,7,0,4,Not Placed
+MCA_0492,MCA,Software Development,4.35,67.23,28,95,17,8,1,7,Not Placed
+MCA_0493,MCA,AI & ML,6.41,86.62,48,74,62,2,3,2,Not Placed
+MCA_0494,MCA,AI & ML,6.55,73.23,56,56,17,4,0,3,Not Placed
+MCA_0495,MCA,Software Development,5.67,88.05,55,87,26,6,3,0,Not Placed
+MCA_0496,MCA,Data Science,5.77,87.13,40,38,20,2,4,1,Not Placed
+MCA_0497,MCA,Software Development,6.31,95.18,37,99,85,7,0,5,Not Placed
+MCA_0498,MCA,Software Development,5.31,70.3,74,48,63,6,2,2,Not Placed
+MCA_0499,MCA,Cloud Computing,4.57,97.21,69,23,45,4,0,6,Not Placed
+MCA_0500,MCA,Cloud Computing,7.68,93.45,82,74,41,3,4,4,Placed
+MCA_0501,MCA,Data Science,9.55,80.81,76,63,43,2,4,3,Placed
+MCA_0502,MCA,Cloud Computing,8.13,47.66,59,84,86,5,2,6,Placed
+MCA_0503,MCA,Cloud Computing,8.03,86.0,97,49,50,4,4,0,Placed
+MCA_0504,MCA,Software Development,5.23,68.51,36,83,36,3,1,2,Not Placed
+MCA_0505,MCA,Cloud Computing,9.65,79.43,84,39,71,8,3,0,Placed
+MCA_0506,MCA,AI & ML,5.03,42.72,66,62,17,6,1,7,Not Placed
+MCA_0507,MCA,Software Development,9.59,53.64,60,99,81,7,2,6,Placed
+MCA_0508,MCA,AI & ML,7.35,85.91,25,90,84,1,3,7,Not Placed
+MCA_0509,MCA,AI & ML,8.42,63.58,86,24,38,1,3,4,Not Placed
+MCA_0510,MCA,Data Science,8.35,97.64,81,37,44,5,2,1,Placed
+MCA_0511,MCA,Cloud Computing,8.79,66.81,52,41,68,4,1,2,Not Placed
+MCA_0512,MCA,Software Development,4.07,68.63,23,53,43,2,3,0,Not Placed
+MCA_0513,MCA,Software Development,5.79,57.53,54,60,68,0,3,7,Not Placed
+MCA_0514,MCA,Data Science,6.28,59.64,46,96,71,3,3,1,Not Placed
+MCA_0515,MCA,Software Development,8.86,77.72,91,99,78,1,2,3,Placed
+MCA_0516,MCA,Data Science,5.51,55.93,69,89,35,7,0,0,Not Placed
+MCA_0517,MCA,Data Science,9.68,47.23,46,32,32,2,2,5,Not Placed
+MCA_0518,MCA,AI & ML,4.12,45.08,95,21,63,7,0,5,Not Placed
+MCA_0519,MCA,AI & ML,6.61,51.95,82,96,97,0,4,3,Not Placed
+MCA_0520,MCA,Software Development,9.94,74.65,60,97,43,4,3,0,Placed
+MCA_0521,MCA,Cloud Computing,5.87,49.85,63,95,93,4,3,1,Not Placed
+MCA_0522,MCA,Data Science,6.2,77.73,27,22,84,8,2,2,Not Placed
+MCA_0523,MCA,AI & ML,5.73,82.26,23,49,47,2,3,6,Not Placed
+MCA_0524,MCA,Cloud Computing,4.35,90.9,92,47,34,1,1,3,Not Placed
+MCA_0525,MCA,Cloud Computing,6.72,50.37,29,69,94,5,2,3,Not Placed
+MCA_0526,MCA,Software Development,5.44,43.03,86,40,14,3,2,0,Not Placed
+MCA_0527,MCA,Data Science,4.08,59.02,87,38,33,5,0,4,Not Placed
+MCA_0528,MCA,AI & ML,5.59,91.48,95,99,89,6,4,4,Placed
+MCA_0529,MCA,Software Development,6.54,84.43,97,86,100,5,3,0,Placed
+MCA_0530,MCA,AI & ML,5.27,48.85,72,99,65,6,2,0,Not Placed
+MCA_0531,MCA,Data Science,9.44,66.14,42,25,94,4,4,7,Placed
+MCA_0532,MCA,Software Development,8.19,64.68,83,65,65,6,4,0,Placed
+MCA_0533,MCA,Data Science,8.98,56.13,68,84,44,6,2,2,Placed
+MCA_0534,MCA,Cloud Computing,5.89,86.29,26,28,31,3,3,0,Not Placed
+MCA_0535,MCA,AI & ML,9.24,68.16,74,66,71,2,0,2,Not Placed
+MCA_0536,MCA,Software Development,6.04,40.7,61,24,55,3,4,2,Not Placed
+MCA_0537,MCA,Cloud Computing,4.76,95.08,31,40,88,7,4,7,Not Placed
+MCA_0538,MCA,Software Development,4.78,53.49,57,37,18,5,4,6,Not Placed
+MCA_0539,MCA,Cloud Computing,9.3,45.16,86,46,72,6,1,1,Placed
+MCA_0540,MCA,Software Development,5.72,96.43,53,83,26,2,0,0,Not Placed
+MCA_0541,MCA,Cloud Computing,5.72,75.03,81,75,20,4,3,4,Not Placed
+MCA_0542,MCA,Software Development,9.03,89.1,87,60,23,3,1,1,Placed
+MCA_0543,MCA,Software Development,5.36,55.04,39,20,90,0,0,4,Not Placed
+MCA_0544,MCA,Software Development,9.66,57.61,69,96,49,6,2,1,Placed
+MCA_0545,MCA,Cloud Computing,6.87,47.84,36,96,10,6,0,6,Not Placed
+MCA_0546,MCA,AI & ML,4.31,80.01,60,74,37,6,1,3,Not Placed
+MCA_0547,MCA,Data Science,5.59,71.35,95,77,56,7,1,5,Not Placed
+MCA_0548,MCA,Cloud Computing,6.32,81.09,30,46,68,0,2,0,Not Placed
+MCA_0549,MCA,Data Science,7.25,40.15,68,59,88,5,3,5,Not Placed
+MCA_0550,MCA,AI & ML,4.5,83.57,79,49,37,3,0,0,Not Placed
+MCA_0551,MCA,Software Development,9.43,81.44,32,64,99,5,2,2,Placed
+MCA_0552,MCA,Software Development,4.16,80.82,43,80,78,3,3,6,Not Placed
+MCA_0553,MCA,Data Science,5.61,75.74,57,63,14,5,0,7,Not Placed
+MCA_0554,MCA,Data Science,8.42,82.36,31,88,81,0,1,6,Not Placed
+MCA_0555,MCA,AI & ML,5.82,48.03,60,63,78,0,2,6,Not Placed
+MCA_0556,MCA,Data Science,9.4,86.08,20,55,15,7,1,7,Placed
+MCA_0557,MCA,Data Science,8.74,79.93,54,53,59,3,3,0,Not Placed
+MCA_0558,MCA,Cloud Computing,4.3,65.06,86,57,38,2,2,5,Not Placed
+MCA_0559,MCA,AI & ML,6.49,88.05,76,38,36,6,4,3,Placed
+MCA_0560,MCA,Data Science,9.96,93.55,32,46,97,6,3,3,Placed
+MCA_0561,MCA,Software Development,8.72,70.36,36,83,96,0,2,5,Not Placed
+MCA_0562,MCA,Cloud Computing,4.7,63.07,68,35,91,2,3,6,Not Placed
+MCA_0563,MCA,Cloud Computing,4.69,87.87,74,58,66,0,0,6,Not Placed
+MCA_0564,MCA,Data Science,7.08,48.72,48,50,69,6,0,7,Not Placed
+MCA_0565,MCA,Data Science,8.14,89.41,73,90,52,0,1,5,Placed
+MCA_0566,MCA,Software Development,6.37,93.19,78,97,90,6,1,2,Not Placed
+MCA_0567,MCA,Data Science,8.07,91.01,97,38,62,1,1,0,Not Placed
+MCA_0568,MCA,Data Science,7.87,70.37,28,99,24,4,3,5,Not Placed
+MCA_0569,MCA,Software Development,8.16,40.62,56,78,76,7,4,2,Placed
+MCA_0570,MCA,Cloud Computing,5.58,82.9,87,54,54,8,4,4,Placed
+MCA_0571,MCA,Cloud Computing,4.41,91.7,86,78,11,5,0,7,Not Placed
+MCA_0572,MCA,AI & ML,4.03,42.44,99,23,37,1,1,1,Not Placed
+MCA_0573,MCA,Cloud Computing,4.01,84.27,58,32,80,5,4,7,Not Placed
+MCA_0574,MCA,Cloud Computing,8.73,57.1,93,24,45,2,0,7,Not Placed
+MCA_0575,MCA,Cloud Computing,4.73,61.56,84,28,21,6,3,1,Not Placed
+MCA_0576,MCA,Software Development,5.59,54.78,69,23,98,7,3,0,Not Placed
+MCA_0577,MCA,AI & ML,8.74,86.93,40,32,53,7,0,4,Placed
+MCA_0578,MCA,AI & ML,4.85,96.44,74,90,52,5,4,4,Not Placed
+MCA_0579,MCA,AI & ML,7.21,43.54,53,40,54,0,1,1,Not Placed
+MCA_0580,MCA,AI & ML,9.39,60.43,87,93,40,1,0,7,Placed
+MCA_0581,MCA,Data Science,5.42,42.15,30,55,41,6,3,5,Not Placed
+MCA_0582,MCA,Software Development,8.94,76.49,48,69,28,7,1,4,Placed
+MCA_0583,MCA,Software Development,5.57,91.09,99,60,22,3,4,2,Not Placed
+MCA_0584,MCA,Software Development,7.66,50.94,22,49,27,1,2,0,Not Placed
+MCA_0585,MCA,AI & ML,8.91,76.87,38,35,35,1,3,6,Not Placed
+MCA_0586,MCA,Software Development,7.75,45.78,61,56,50,5,3,7,Placed
+MCA_0587,MCA,AI & ML,6.18,77.47,54,35,14,4,0,2,Not Placed
+MCA_0588,MCA,AI & ML,4.49,75.86,83,21,73,4,2,3,Not Placed
+MCA_0589,MCA,AI & ML,6.03,63.0,50,54,53,6,4,4,Not Placed
+MCA_0590,MCA,Software Development,8.15,44.15,22,58,21,1,0,2,Not Placed
+MCA_0591,MCA,Software Development,7.25,88.97,88,71,15,7,0,0,Not Placed
+MCA_0592,MCA,Software Development,5.19,98.58,97,27,28,5,3,5,Not Placed
+MCA_0593,MCA,Cloud Computing,5.99,55.45,62,54,20,7,4,7,Not Placed
+MCA_0594,MCA,Software Development,8.57,45.92,58,73,34,7,4,4,Placed
+MCA_0595,MCA,Software Development,5.78,82.32,86,31,67,2,3,1,Not Placed
+MCA_0596,MCA,Software Development,4.93,40.86,98,98,35,5,0,1,Not Placed
+MCA_0597,MCA,Data Science,4.02,63.77,81,89,50,8,0,4,Not Placed
+MCA_0598,MCA,AI & ML,7.51,86.56,38,93,64,2,0,7,Not Placed
+MCA_0599,MCA,Cloud Computing,6.43,98.82,26,65,31,0,3,4,Not Placed
+MCA_0600,MCA,Data Science,8.66,64.17,63,66,21,6,1,6,Placed
+MCA_0601,MCA,Software Development,5.55,77.0,75,88,46,3,0,5,Not Placed
+MCA_0602,MCA,AI & ML,9.28,64.89,74,57,65,6,1,1,Placed
+MCA_0603,MCA,Cloud Computing,4.73,72.98,53,82,11,6,2,6,Not Placed
+MCA_0604,MCA,Cloud Computing,6.35,45.01,61,79,89,8,1,5,Placed
+MCA_0605,MCA,AI & ML,9.34,48.84,75,72,16,6,0,3,Not Placed
+MCA_0606,MCA,Software Development,9.45,58.18,80,22,10,5,3,6,Placed
+MCA_0607,MCA,Data Science,9.92,73.48,34,26,16,0,0,0,Not Placed
+MCA_0608,MCA,Data Science,6.68,57.96,79,22,84,3,0,2,Not Placed
+MCA_0609,MCA,Cloud Computing,9.11,73.68,46,24,98,1,2,3,Placed
+MCA_0610,MCA,Software Development,7.03,98.48,80,38,92,8,3,5,Placed
+MCA_0611,MCA,AI & ML,5.61,50.4,100,84,59,8,2,0,Not Placed
+MCA_0612,MCA,Software Development,4.74,93.08,65,78,80,8,0,3,Not Placed
+MCA_0613,MCA,Software Development,4.45,51.36,46,28,77,0,4,0,Not Placed
+MCA_0614,MCA,AI & ML,4.83,53.81,73,54,40,1,1,2,Not Placed
+MCA_0615,MCA,AI & ML,7.38,95.58,72,41,67,8,2,3,Placed
+MCA_0616,MCA,Cloud Computing,6.01,56.11,66,53,77,8,0,0,Not Placed
+MCA_0617,MCA,Data Science,7.84,53.39,95,97,16,5,2,2,Placed
+MCA_0618,MCA,Data Science,8.87,48.68,55,44,65,4,1,5,Not Placed
+MCA_0619,MCA,Software Development,6.5,57.52,68,68,43,1,4,5,Not Placed
+MCA_0620,MCA,AI & ML,7.29,95.43,30,99,59,6,3,5,Placed
+MCA_0621,MCA,Cloud Computing,4.12,96.05,81,75,74,0,3,0,Not Placed
+MCA_0622,MCA,Software Development,5.91,90.38,68,77,94,1,3,0,Placed
+MCA_0623,MCA,Software Development,7.43,99.47,50,80,96,2,2,4,Placed
+MCA_0624,MCA,Software Development,6.14,62.02,47,23,30,5,4,4,Not Placed
+MCA_0625,MCA,AI & ML,4.54,93.12,72,81,40,3,0,4,Not Placed
+MCA_0626,MCA,Software Development,7.47,86.87,70,91,87,0,1,3,Placed
+MCA_0627,MCA,Data Science,5.01,65.3,22,25,49,6,3,4,Not Placed
+MCA_0628,MCA,Cloud Computing,4.33,71.42,61,75,81,6,4,4,Not Placed
+MCA_0629,MCA,Software Development,6.4,43.06,46,76,25,1,2,3,Not Placed
+MCA_0630,MCA,Data Science,4.32,72.25,81,38,45,4,4,3,Not Placed
+MCA_0631,MCA,AI & ML,8.63,41.05,58,61,51,2,0,7,Not Placed
+MCA_0632,MCA,Cloud Computing,9.2,43.96,98,82,31,0,1,4,Not Placed
+MCA_0633,MCA,Data Science,7.94,69.29,58,36,25,0,2,1,Not Placed
+MCA_0634,MCA,Data Science,6.31,55.78,43,47,27,8,4,5,Not Placed
+MCA_0635,MCA,Software Development,9.32,95.06,77,47,81,4,1,0,Placed
+MCA_0636,MCA,Cloud Computing,9.56,89.39,25,26,22,0,1,2,Not Placed
+MCA_0637,MCA,AI & ML,5.76,95.45,37,30,19,4,4,5,Not Placed
+MCA_0638,MCA,Cloud Computing,4.74,78.49,65,96,64,5,1,2,Not Placed
+MCA_0639,MCA,Software Development,5.29,94.2,96,63,22,6,0,0,Not Placed
+MCA_0640,MCA,AI & ML,5.41,56.04,76,50,32,3,2,0,Not Placed
+MCA_0641,MCA,Data Science,4.38,78.43,75,27,31,5,2,6,Not Placed
+MCA_0642,MCA,AI & ML,8.54,89.38,36,22,28,5,2,0,Not Placed
+MCA_0643,MCA,Cloud Computing,7.44,42.83,73,30,74,0,2,1,Not Placed
+MCA_0644,MCA,AI & ML,8.88,54.19,79,41,33,4,3,6,Placed
+MCA_0645,MCA,Software Development,7.15,95.44,72,32,87,7,0,7,Placed
+MCA_0646,MCA,Software Development,8.41,45.44,59,51,67,3,4,7,Placed
+MCA_0647,MCA,AI & ML,5.53,97.59,58,97,16,5,3,1,Placed
+MCA_0648,MCA,Data Science,7.36,75.27,68,78,22,6,2,4,Not Placed
+MCA_0649,MCA,Software Development,6.7,55.81,30,65,39,4,2,1,Not Placed
+MCA_0650,MCA,Data Science,5.14,53.69,49,20,72,6,0,4,Not Placed
+MCA_0651,MCA,Cloud Computing,7.78,51.59,55,56,55,6,4,2,Placed
+MCA_0652,MCA,AI & ML,4.12,81.62,53,98,60,3,4,1,Not Placed
+MCA_0653,MCA,AI & ML,8.68,56.65,31,72,70,2,0,0,Not Placed
+MCA_0654,MCA,Data Science,7.6,46.44,67,74,72,5,2,7,Not Placed
+MCA_0655,MCA,AI & ML,4.29,78.72,37,50,61,7,2,6,Not Placed
+MCA_0656,MCA,Software Development,6.05,92.13,60,58,46,8,4,1,Not Placed
+MCA_0657,MCA,Cloud Computing,5.01,74.34,57,98,17,0,1,2,Not Placed
+MCA_0658,MCA,Software Development,9.63,68.23,90,27,90,0,3,1,Placed
+MCA_0659,MCA,Software Development,6.38,80.35,69,83,90,0,1,6,Not Placed
+MCA_0660,MCA,Cloud Computing,5.84,96.8,79,89,40,4,0,1,Not Placed
+MCA_0661,MCA,Data Science,8.36,94.13,27,53,26,0,1,4,Not Placed
+MCA_0662,MCA,Software Development,4.77,55.38,46,66,37,5,0,2,Not Placed
+MCA_0663,MCA,Data Science,7.44,53.91,24,30,95,7,3,1,Not Placed
+MCA_0664,MCA,Cloud Computing,6.2,64.01,68,95,18,3,2,7,Not Placed
+MCA_0665,MCA,Data Science,7.46,57.08,89,25,95,8,3,1,Not Placed
+MCA_0666,MCA,Data Science,6.44,57.53,53,71,11,3,2,5,Not Placed
+MCA_0667,MCA,Software Development,8.91,94.48,36,35,41,6,3,0,Not Placed
+MCA_0668,MCA,Software Development,4.89,40.54,75,99,89,5,3,1,Placed
+MCA_0669,MCA,Cloud Computing,6.07,61.02,98,64,19,1,0,1,Not Placed
+MCA_0670,MCA,Software Development,5.94,65.24,31,67,68,5,4,1,Not Placed
+MCA_0671,MCA,Cloud Computing,4.44,99.76,88,78,42,3,1,4,Not Placed
+MCA_0672,MCA,AI & ML,8.33,97.35,45,48,19,1,4,1,Not Placed
+MCA_0673,MCA,AI & ML,7.89,70.9,24,92,53,7,0,0,Not Placed
+MCA_0674,MCA,Cloud Computing,8.37,43.41,38,83,52,8,0,6,Placed
+MCA_0675,MCA,Software Development,4.68,45.67,85,35,62,6,1,1,Not Placed
+MCA_0676,MCA,Software Development,4.24,64.42,53,48,73,6,3,3,Not Placed
+MCA_0677,MCA,Data Science,4.67,65.62,20,31,34,6,0,6,Not Placed
+MCA_0678,MCA,Software Development,8.74,53.75,60,57,96,7,3,3,Placed
+MCA_0679,MCA,Cloud Computing,8.42,70.86,81,34,71,1,4,6,Placed
+MCA_0680,MCA,Data Science,9.99,81.48,69,80,76,0,2,4,Placed
+MCA_0681,MCA,Software Development,4.71,81.09,47,79,79,5,0,4,Not Placed
+MCA_0682,MCA,Software Development,4.34,83.29,95,92,22,6,0,0,Not Placed
+MCA_0683,MCA,Data Science,6.03,68.75,75,38,13,3,4,1,Not Placed
+MCA_0684,MCA,Data Science,6.78,68.71,73,64,26,0,2,3,Not Placed
+MCA_0685,MCA,Data Science,4.82,97.52,86,100,83,8,4,7,Placed
+MCA_0686,MCA,Software Development,9.16,61.79,78,54,14,1,3,6,Placed
+MCA_0687,MCA,Data Science,5.49,75.89,43,40,11,2,4,3,Not Placed
+MCA_0688,MCA,Data Science,7.27,95.86,80,25,74,1,2,7,Not Placed
+MCA_0689,MCA,Data Science,7.53,81.87,32,29,99,6,1,2,Not Placed
+MCA_0690,MCA,Data Science,8.83,89.03,32,53,74,4,2,1,Placed
+MCA_0691,MCA,AI & ML,5.28,71.57,55,23,30,5,3,6,Not Placed
+MCA_0692,MCA,AI & ML,6.05,84.69,22,42,13,5,0,4,Not Placed
+MCA_0693,MCA,Data Science,7.86,60.14,71,29,69,5,3,7,Not Placed
+MCA_0694,MCA,Software Development,5.07,75.98,40,94,95,3,4,6,Not Placed
+MCA_0695,MCA,Data Science,5.28,79.25,39,34,51,3,4,6,Not Placed
+MCA_0696,MCA,Data Science,8.85,85.74,56,96,16,7,2,6,Placed
+MCA_0697,MCA,Cloud Computing,8.31,72.29,84,25,40,0,3,3,Not Placed
+MCA_0698,MCA,Data Science,9.44,92.31,93,74,48,1,3,6,Placed
+MCA_0699,MCA,Software Development,9.05,83.01,30,23,12,7,3,2,Placed
+MCA_0700,MCA,Cloud Computing,7.76,91.56,41,61,85,7,2,5,Placed
+MCA_0701,MCA,Software Development,5.21,95.03,50,37,21,7,1,4,Not Placed
+MCA_0702,MCA,Data Science,8.74,42.81,64,65,93,2,0,1,Not Placed
+MCA_0703,MCA,Software Development,5.91,54.19,25,63,88,4,4,4,Not Placed
+MCA_0704,MCA,AI & ML,4.95,83.12,47,73,41,8,4,6,Not Placed
+MCA_0705,MCA,Cloud Computing,9.99,93.32,31,28,76,4,1,3,Not Placed
+MCA_0706,MCA,Software Development,7.66,91.45,44,71,99,0,4,3,Not Placed
+MCA_0707,MCA,Software Development,7.34,78.89,43,46,36,7,0,3,Not Placed
+MCA_0708,MCA,AI & ML,8.16,76.22,36,88,75,3,1,7,Placed
+MCA_0709,MCA,AI & ML,5.78,87.65,55,24,88,8,0,1,Not Placed
+MCA_0710,MCA,Software Development,7.21,99.02,27,23,45,0,0,1,Not Placed
+MCA_0711,MCA,Cloud Computing,9.79,94.4,65,86,25,3,3,1,Placed
+MCA_0712,MCA,AI & ML,7.8,48.46,20,56,32,0,4,1,Not Placed
+MCA_0713,MCA,AI & ML,7.65,99.8,70,46,18,4,4,4,Placed
+MCA_0714,MCA,Software Development,4.03,99.48,54,36,53,7,0,3,Not Placed
+MCA_0715,MCA,Data Science,5.68,57.15,63,57,50,8,0,3,Not Placed
+MCA_0716,MCA,Software Development,8.35,93.2,55,34,46,8,1,2,Placed
+MCA_0717,MCA,AI & ML,7.81,52.14,44,54,89,2,4,6,Placed
+MCA_0718,MCA,Data Science,7.02,41.16,78,92,46,8,2,5,Placed
+MCA_0719,MCA,Software Development,4.34,94.18,24,45,100,3,4,7,Not Placed
+MCA_0720,MCA,AI & ML,9.08,59.57,42,40,21,3,4,2,Not Placed
+MCA_0721,MCA,AI & ML,6.21,63.58,46,81,59,8,1,5,Placed
+MCA_0722,MCA,Software Development,5.97,81.82,88,65,87,2,0,7,Not Placed
+MCA_0723,MCA,Cloud Computing,5.92,79.43,43,54,56,4,2,1,Not Placed
+MCA_0724,MCA,Data Science,7.91,92.41,50,100,94,3,2,0,Placed
+MCA_0725,MCA,Data Science,8.01,80.05,69,97,73,3,2,0,Placed
+MCA_0726,MCA,Software Development,7.69,76.72,49,53,95,4,0,7,Not Placed
+MCA_0727,MCA,Software Development,9.13,41.16,52,97,45,1,2,0,Not Placed
+MCA_0728,MCA,Cloud Computing,9.95,84.22,74,74,86,5,2,4,Placed
+MCA_0729,MCA,AI & ML,5.13,42.77,38,26,100,1,2,5,Not Placed
+MCA_0730,MCA,Software Development,6.32,71.95,46,51,98,1,1,6,Not Placed
+MCA_0731,MCA,Software Development,5.42,66.29,53,53,55,1,4,0,Not Placed
+MCA_0732,MCA,AI & ML,9.01,69.58,64,45,100,2,0,0,Not Placed
+MCA_0733,MCA,Data Science,7.1,84.52,53,35,68,0,0,3,Not Placed
+MCA_0734,MCA,Data Science,6.27,81.04,94,30,79,1,1,3,Not Placed
+MCA_0735,MCA,AI & ML,6.02,42.06,51,74,87,3,3,0,Not Placed
+MCA_0736,MCA,Data Science,7.33,75.13,66,89,60,1,1,2,Not Placed
+MCA_0737,MCA,Software Development,6.53,46.82,66,79,31,3,3,0,Not Placed
+MCA_0738,MCA,Software Development,9.64,41.84,65,27,24,8,0,0,Not Placed
+MCA_0739,MCA,AI & ML,7.41,40.24,82,30,44,8,1,7,Placed
+MCA_0740,MCA,Software Development,8.15,91.68,97,76,42,4,3,6,Placed
+MCA_0741,MCA,Data Science,8.65,84.56,64,52,70,7,4,1,Placed
+MCA_0742,MCA,AI & ML,7.29,68.02,87,26,75,8,3,3,Placed
+MCA_0743,MCA,Data Science,7.52,63.7,96,58,79,8,1,6,Placed
+MCA_0744,MCA,Data Science,5.76,97.02,89,21,29,0,0,0,Not Placed
+MCA_0745,MCA,Software Development,7.03,57.41,59,74,22,5,0,1,Not Placed
+MCA_0746,MCA,AI & ML,4.4,60.27,81,87,30,4,2,4,Not Placed
+MCA_0747,MCA,Data Science,7.16,81.72,28,85,11,4,4,4,Not Placed
+MCA_0748,MCA,Software Development,8.25,62.21,76,94,64,2,1,2,Placed
+MCA_0749,MCA,AI & ML,5.01,90.15,61,24,54,1,3,2,Not Placed
+MCA_0750,MCA,Cloud Computing,5.31,44.18,25,41,98,6,4,3,Not Placed
+MCA_0751,MCA,AI & ML,8.04,43.3,49,63,58,1,0,5,Not Placed
+MCA_0752,MCA,Software Development,8.26,64.22,27,92,30,2,0,3,Not Placed
+MCA_0753,MCA,AI & ML,8.8,55.77,81,95,11,1,4,3,Placed
+MCA_0754,MCA,Cloud Computing,4.77,56.62,43,49,26,0,3,3,Not Placed
+MCA_0755,MCA,Data Science,4.68,56.83,84,95,38,7,3,3,Not Placed
+MCA_0756,MCA,Data Science,6.67,41.19,22,93,21,0,0,4,Not Placed
+MCA_0757,MCA,AI & ML,6.02,70.88,98,84,64,7,1,3,Placed
+MCA_0758,MCA,Cloud Computing,5.22,77.4,48,38,37,2,2,6,Not Placed
+MCA_0759,MCA,Data Science,8.45,48.89,69,78,79,6,0,0,Not Placed
+MCA_0760,MCA,Cloud Computing,9.84,51.45,99,81,90,2,0,4,Placed
+MCA_0761,MCA,Software Development,9.9,74.69,86,99,66,3,4,5,Placed
+MCA_0762,MCA,AI & ML,4.15,83.79,34,95,71,4,3,0,Not Placed
+MCA_0763,MCA,Software Development,7.97,72.61,92,58,36,1,2,6,Not Placed
+MCA_0764,MCA,Data Science,5.48,64.73,75,54,37,4,2,6,Not Placed
+MCA_0765,MCA,Cloud Computing,4.97,57.17,68,87,31,1,1,6,Not Placed
+MCA_0766,MCA,AI & ML,6.97,60.85,99,40,74,8,1,7,Placed
+MCA_0767,MCA,Data Science,4.98,43.15,49,69,25,8,2,1,Not Placed
+MCA_0768,MCA,AI & ML,6.2,98.15,43,21,79,7,1,0,Not Placed
+MCA_0769,MCA,Software Development,6.4,94.67,40,35,15,1,2,2,Not Placed
+MCA_0770,MCA,Cloud Computing,6.15,62.48,96,39,37,8,3,4,Not Placed
+MCA_0771,MCA,Cloud Computing,9.77,56.91,49,57,69,1,2,0,Placed
+MCA_0772,MCA,Cloud Computing,5.41,98.4,72,20,95,4,3,0,Not Placed
+MCA_0773,MCA,Data Science,9.32,87.18,57,43,32,6,4,6,Placed
+MCA_0774,MCA,Data Science,6.5,84.76,67,85,63,2,3,7,Not Placed
+MCA_0775,MCA,Data Science,5.86,75.61,54,43,44,4,2,4,Not Placed
+MCA_0776,MCA,Software Development,5.15,53.33,97,43,45,2,4,3,Not Placed
+MCA_0777,MCA,Cloud Computing,5.31,52.86,98,76,94,2,1,3,Not Placed
+MCA_0778,MCA,Data Science,4.34,90.14,33,89,85,8,0,4,Not Placed
+MCA_0779,MCA,AI & ML,4.57,83.6,47,25,39,6,3,3,Not Placed
+MCA_0780,MCA,Data Science,7.12,47.35,54,32,64,6,2,0,Not Placed
+MCA_0781,MCA,Cloud Computing,6.74,51.72,22,36,89,6,1,4,Not Placed
+MCA_0782,MCA,Cloud Computing,7.89,56.78,37,25,13,4,0,4,Not Placed
+MCA_0783,MCA,Data Science,9.75,81.69,22,64,94,6,4,7,Placed
+MCA_0784,MCA,Software Development,8.6,72.39,90,67,19,8,0,5,Placed
+MCA_0785,MCA,Data Science,8.82,69.76,93,69,30,6,2,0,Placed
+MCA_0786,MCA,AI & ML,4.48,85.58,80,36,58,2,1,5,Not Placed
+MCA_0787,MCA,Cloud Computing,7.27,81.94,53,48,69,6,3,0,Not Placed
+MCA_0788,MCA,Cloud Computing,8.07,91.12,89,92,54,5,4,3,Placed
+MCA_0789,MCA,AI & ML,5.01,92.85,30,51,23,0,4,0,Not Placed
+MCA_0790,MCA,Software Development,5.54,69.16,20,23,21,4,3,2,Not Placed
+MCA_0791,MCA,AI & ML,4.45,76.89,73,86,79,7,4,0,Not Placed
+MCA_0792,MCA,Cloud Computing,7.58,65.12,69,96,69,3,4,1,Not Placed
+MCA_0793,MCA,Cloud Computing,9.33,40.92,43,47,32,5,4,1,Not Placed
+MCA_0794,MCA,Data Science,4.36,46.87,44,77,47,0,3,3,Not Placed
+MCA_0795,MCA,Data Science,5.49,58.87,44,91,93,0,3,3,Not Placed
+MCA_0796,MCA,Data Science,4.59,62.92,46,20,49,1,2,0,Not Placed
+MCA_0797,MCA,Data Science,6.42,68.27,94,22,86,3,3,3,Placed
+MCA_0798,MCA,AI & ML,6.83,76.01,85,56,25,7,4,2,Placed
+MCA_0799,MCA,Software Development,8.93,53.92,99,35,97,4,1,1,Placed
+MCA_0800,MCA,Data Science,7.84,76.28,37,55,48,7,0,0,Not Placed
+MCA_0801,MCA,Software Development,7.13,95.72,61,43,74,1,1,5,Not Placed
+MCA_0802,MCA,Cloud Computing,9.51,66.5,92,55,31,1,1,7,Placed
+MCA_0803,MCA,AI & ML,8.34,63.69,67,88,60,8,0,7,Placed
+MCA_0804,MCA,Data Science,8.03,40.01,100,68,96,0,3,6,Placed
+MCA_0805,MCA,AI & ML,4.8,94.58,61,78,84,5,4,1,Not Placed
+MCA_0806,MCA,Data Science,8.52,70.24,50,28,36,3,4,0,Not Placed
+MCA_0807,MCA,Data Science,5.0,55.74,59,81,67,6,2,6,Not Placed
+MCA_0808,MCA,Software Development,8.59,73.64,52,56,66,8,2,3,Not Placed
+MCA_0809,MCA,AI & ML,6.88,75.37,23,96,92,6,3,7,Placed
+MCA_0810,MCA,Data Science,9.51,68.37,54,46,52,2,4,7,Not Placed
+MCA_0811,MCA,Software Development,7.18,50.59,52,91,61,4,2,3,Not Placed
+MCA_0812,MCA,AI & ML,8.2,55.29,98,53,61,3,3,2,Placed
+MCA_0813,MCA,Cloud Computing,4.65,75.2,84,32,49,2,1,3,Not Placed
+MCA_0814,MCA,Software Development,7.36,94.31,73,85,13,5,1,3,Placed
+MCA_0815,MCA,Data Science,6.23,69.92,93,90,82,6,2,7,Placed
+MCA_0816,MCA,Software Development,4.75,46.69,39,72,92,1,2,6,Not Placed
+MCA_0817,MCA,Cloud Computing,8.47,49.92,34,26,100,1,4,0,Not Placed
+MCA_0818,MCA,Software Development,9.37,96.7,83,25,72,8,2,7,Placed
+MCA_0819,MCA,Software Development,4.18,51.84,47,72,80,6,3,5,Not Placed
+MCA_0820,MCA,AI & ML,9.51,58.27,46,100,77,0,3,5,Placed
+MCA_0821,MCA,AI & ML,6.09,70.45,95,92,97,1,2,2,Not Placed
+MCA_0822,MCA,Software Development,8.2,86.28,32,45,43,4,3,7,Not Placed
+MCA_0823,MCA,Data Science,6.89,74.46,83,42,100,8,1,2,Placed
+MCA_0824,MCA,Cloud Computing,6.4,48.85,28,71,12,5,3,6,Not Placed
+MCA_0825,MCA,Data Science,9.76,83.92,86,32,26,1,2,0,Not Placed
+MCA_0826,MCA,Software Development,8.84,76.62,69,48,90,8,4,7,Placed
+MCA_0827,MCA,AI & ML,9.05,73.96,41,87,25,4,3,5,Placed
+MCA_0828,MCA,Cloud Computing,6.74,67.58,41,85,52,4,0,0,Placed
+MCA_0829,MCA,Software Development,7.02,65.68,23,25,59,4,4,5,Not Placed
+MCA_0830,MCA,AI & ML,4.53,80.77,91,49,97,4,3,2,Not Placed
+MCA_0831,MCA,AI & ML,7.34,52.24,50,73,70,1,3,3,Not Placed
+MCA_0832,MCA,Cloud Computing,9.25,68.57,65,37,79,0,1,1,Not Placed
+MCA_0833,MCA,Data Science,4.75,68.71,91,30,55,0,2,7,Not Placed
+MCA_0834,MCA,Software Development,4.0,63.3,99,93,63,5,3,7,Not Placed
+MCA_0835,MCA,AI & ML,9.2,47.73,63,68,72,0,4,7,Placed
+MCA_0836,MCA,Data Science,9.97,94.97,90,49,14,7,4,0,Placed
+MCA_0837,MCA,Cloud Computing,5.74,88.7,31,47,28,2,3,3,Not Placed
+MCA_0838,MCA,Data Science,7.79,97.29,60,69,19,0,1,5,Not Placed
+MCA_0839,MCA,AI & ML,5.77,66.03,73,89,92,8,2,1,Placed
+MCA_0840,MCA,Software Development,9.68,55.72,68,30,40,1,1,4,Not Placed
+MCA_0841,MCA,Software Development,4.25,93.7,93,39,30,4,4,5,Not Placed
+MCA_0842,MCA,AI & ML,8.44,78.74,66,57,89,2,3,4,Not Placed
+MCA_0843,MCA,Data Science,5.69,95.67,36,24,81,1,2,3,Not Placed
+MCA_0844,MCA,Data Science,4.68,89.19,63,50,25,6,4,6,Not Placed
+MCA_0845,MCA,Software Development,9.44,66.22,92,21,91,7,1,2,Placed
+MCA_0846,MCA,Cloud Computing,4.84,80.31,95,30,91,1,0,0,Not Placed
+MCA_0847,MCA,Cloud Computing,8.12,52.76,30,37,90,1,4,1,Not Placed
+MCA_0848,MCA,AI & ML,5.51,63.37,36,96,55,8,4,5,Not Placed
+MCA_0849,MCA,AI & ML,8.97,67.34,69,67,36,5,1,4,Placed
+MCA_0850,MCA,Software Development,8.06,54.74,87,60,64,4,0,7,Placed
+MCA_0851,MCA,Software Development,9.69,70.34,53,21,68,3,0,0,Not Placed
+MCA_0852,MCA,Data Science,8.46,83.03,41,58,74,4,2,6,Not Placed
+MCA_0853,MCA,AI & ML,5.95,97.82,60,31,26,1,1,0,Not Placed
+MCA_0854,MCA,AI & ML,5.28,73.67,27,45,85,2,0,6,Not Placed
+MCA_0855,MCA,Software Development,9.47,44.68,36,44,70,4,3,4,Placed
+MCA_0856,MCA,Software Development,4.94,79.58,94,44,51,3,0,3,Not Placed
+MCA_0857,MCA,Cloud Computing,7.89,64.39,24,30,17,4,4,1,Not Placed
+MCA_0858,MCA,AI & ML,5.82,70.62,31,50,20,1,2,4,Not Placed
+MCA_0859,MCA,Cloud Computing,7.63,42.25,66,44,86,8,2,6,Placed
+MCA_0860,MCA,Cloud Computing,7.8,42.77,36,24,66,3,0,0,Not Placed
+MCA_0861,MCA,Cloud Computing,7.75,64.15,69,74,23,4,3,4,Placed
+MCA_0862,MCA,Data Science,6.36,44.05,74,62,50,1,3,2,Not Placed
+MCA_0863,MCA,Cloud Computing,4.61,76.39,94,63,91,7,4,6,Placed
+MCA_0864,MCA,AI & ML,4.87,86.6,94,99,79,0,3,6,Not Placed
+MCA_0865,MCA,Cloud Computing,8.06,82.02,22,70,70,7,1,2,Not Placed
+MCA_0866,MCA,AI & ML,5.56,88.23,59,46,88,3,4,5,Not Placed
+MCA_0867,MCA,Software Development,5.51,42.76,58,94,84,3,3,1,Not Placed
+MCA_0868,MCA,Data Science,9.35,91.19,25,51,84,0,4,5,Placed
+MCA_0869,MCA,Cloud Computing,5.77,64.61,47,90,25,4,0,2,Not Placed
+MCA_0870,MCA,Data Science,7.39,73.83,86,50,62,8,1,2,Not Placed
+MCA_0871,MCA,Data Science,7.69,54.42,37,75,45,2,4,2,Placed
+MCA_0872,MCA,Software Development,6.66,99.88,67,33,37,4,0,2,Not Placed
+MCA_0873,MCA,AI & ML,8.76,44.53,38,21,15,1,2,2,Not Placed
+MCA_0874,MCA,Software Development,6.15,41.22,35,35,21,8,0,2,Not Placed
+MCA_0875,MCA,AI & ML,6.62,91.5,62,49,69,2,4,0,Not Placed
+MCA_0876,MCA,Data Science,7.55,84.21,45,90,39,1,3,5,Placed
+MCA_0877,MCA,AI & ML,5.23,55.17,44,89,14,4,4,5,Not Placed
+MCA_0878,MCA,Cloud Computing,8.18,74.46,44,49,11,3,3,4,Not Placed
+MCA_0879,MCA,AI & ML,8.42,82.33,78,23,100,2,4,2,Not Placed
+MCA_0880,MCA,Cloud Computing,4.7,73.88,42,97,53,0,2,7,Not Placed
+MCA_0881,MCA,AI & ML,6.56,45.8,25,27,30,6,4,4,Not Placed
+MCA_0882,MCA,Data Science,8.68,95.26,29,44,89,2,1,6,Not Placed
+MCA_0883,MCA,AI & ML,4.3,76.53,98,26,12,6,2,4,Not Placed
+MCA_0884,MCA,Cloud Computing,5.79,46.45,90,48,99,5,0,3,Not Placed
+MCA_0885,MCA,Software Development,8.45,82.63,46,71,79,0,0,4,Not Placed
+MCA_0886,MCA,Data Science,6.98,46.51,70,81,27,1,3,0,Not Placed
+MCA_0887,MCA,Software Development,8.91,40.8,49,94,57,6,2,7,Placed
+MCA_0888,MCA,AI & ML,8.0,68.3,42,67,32,1,4,5,Not Placed
+MCA_0889,MCA,Software Development,8.63,82.07,64,41,70,1,3,5,Placed
+MCA_0890,MCA,Software Development,9.57,50.3,21,33,30,1,4,6,Not Placed
+MCA_0891,MCA,Cloud Computing,6.66,85.31,26,88,96,4,3,1,Not Placed
+MCA_0892,MCA,AI & ML,6.12,46.1,51,31,28,5,0,1,Not Placed
+MCA_0893,MCA,AI & ML,8.79,81.18,90,93,52,5,2,7,Placed
+MCA_0894,MCA,AI & ML,4.52,98.33,73,65,67,5,0,4,Not Placed
+MCA_0895,MCA,AI & ML,5.55,96.39,78,86,33,1,1,7,Not Placed
+MCA_0896,MCA,AI & ML,4.21,79.92,26,68,10,0,1,0,Not Placed
+MCA_0897,MCA,Data Science,5.38,85.09,51,35,35,7,1,4,Not Placed
+MCA_0898,MCA,Software Development,9.45,65.61,31,99,57,7,0,4,Not Placed
+MCA_0899,MCA,Software Development,7.54,49.32,54,56,25,7,0,4,Not Placed
+MCA_0900,MCA,Data Science,7.78,46.59,40,36,36,3,3,0,Not Placed
+MCA_0901,MCA,Software Development,6.13,62.75,69,84,25,1,4,3,Not Placed
+MCA_0902,MCA,AI & ML,9.55,42.11,44,62,37,7,1,2,Placed
+MCA_0903,MCA,Data Science,9.62,81.46,54,83,99,7,4,3,Placed
+MCA_0904,MCA,AI & ML,8.6,74.91,40,91,61,2,3,3,Not Placed
+MCA_0905,MCA,AI & ML,8.85,40.24,77,93,50,2,0,5,Placed
+MCA_0906,MCA,Cloud Computing,7.96,46.24,71,59,95,5,0,2,Placed
+MCA_0907,MCA,Data Science,7.71,95.66,72,89,10,8,3,7,Placed
+MCA_0908,MCA,Data Science,5.23,94.67,76,75,76,3,0,2,Not Placed
+MCA_0909,MCA,Data Science,8.21,47.17,50,55,23,4,4,3,Not Placed
+MCA_0910,MCA,AI & ML,4.56,79.31,98,20,28,8,1,6,Not Placed
+MCA_0911,MCA,AI & ML,7.25,80.06,83,37,72,3,1,3,Not Placed
+MCA_0912,MCA,AI & ML,7.87,87.55,94,50,60,0,0,2,Placed
+MCA_0913,MCA,Software Development,6.48,81.31,69,79,12,7,1,7,Placed
+MCA_0914,MCA,Software Development,4.24,91.77,78,30,33,2,1,5,Not Placed
+MCA_0915,MCA,Software Development,5.18,76.12,90,99,52,4,1,0,Not Placed
+MCA_0916,MCA,Data Science,7.3,92.08,72,39,55,5,4,6,Placed
+MCA_0917,MCA,Software Development,5.77,44.27,41,76,66,7,1,0,Not Placed
+MCA_0918,MCA,Cloud Computing,5.09,54.88,55,64,26,2,1,6,Not Placed
+MCA_0919,MCA,Cloud Computing,5.75,92.41,65,68,24,0,4,2,Not Placed
+MCA_0920,MCA,Data Science,8.25,79.96,58,93,60,4,0,0,Not Placed
+MCA_0921,MCA,Cloud Computing,5.07,45.76,36,82,23,5,0,3,Not Placed
+MCA_0922,MCA,Cloud Computing,8.09,61.49,97,54,45,5,3,4,Not Placed
+MCA_0923,MCA,AI & ML,6.42,96.15,20,87,20,7,2,5,Not Placed
+MCA_0924,MCA,AI & ML,7.78,56.43,31,97,73,1,1,0,Not Placed
+MCA_0925,MCA,AI & ML,5.65,95.21,30,49,73,2,1,5,Not Placed
+MCA_0926,MCA,Data Science,6.63,61.92,50,44,65,8,0,5,Not Placed
+MCA_0927,MCA,Software Development,4.24,73.55,63,26,60,8,3,3,Not Placed
+MCA_0928,MCA,Cloud Computing,8.65,82.48,91,96,55,4,2,5,Placed
+MCA_0929,MCA,Cloud Computing,8.17,70.5,69,40,57,1,0,3,Not Placed
+MCA_0930,MCA,Cloud Computing,4.54,87.74,97,64,78,2,3,5,Not Placed
+MCA_0931,MCA,AI & ML,9.42,53.07,22,48,96,0,1,5,Not Placed
+MCA_0932,MCA,Cloud Computing,5.06,42.22,98,42,28,0,1,4,Not Placed
+MCA_0933,MCA,Data Science,6.09,82.48,24,86,69,6,3,0,Not Placed
+MCA_0934,MCA,Data Science,6.07,87.2,47,49,17,8,4,0,Not Placed
+MCA_0935,MCA,Data Science,7.94,75.68,65,57,42,4,3,5,Placed
+MCA_0936,MCA,Software Development,6.36,74.03,29,47,46,8,0,4,Not Placed
+MCA_0937,MCA,Data Science,6.71,44.68,80,52,28,3,3,2,Not Placed
+MCA_0938,MCA,Software Development,8.55,55.03,58,50,33,2,3,5,Not Placed
+MCA_0939,MCA,Software Development,7.22,43.92,84,36,46,1,1,4,Not Placed
+MCA_0940,MCA,Data Science,9.57,76.92,96,77,53,5,4,5,Placed
+MCA_0941,MCA,Cloud Computing,4.4,46.15,82,46,21,5,3,7,Not Placed
+MCA_0942,MCA,Software Development,9.61,93.74,45,55,25,1,0,7,Not Placed
+MCA_0943,MCA,Cloud Computing,9.28,79.67,48,50,72,2,2,1,Not Placed
+MCA_0944,MCA,Cloud Computing,8.09,82.04,20,38,10,7,0,3,Not Placed
+MCA_0945,MCA,Cloud Computing,6.96,77.36,64,43,53,1,0,3,Not Placed
+MCA_0946,MCA,Data Science,6.86,53.75,50,78,80,0,4,5,Placed
+MCA_0947,MCA,AI & ML,6.18,97.32,35,28,40,6,0,2,Not Placed
+MCA_0948,MCA,Software Development,7.51,44.84,39,60,67,2,2,5,Not Placed
+MCA_0949,MCA,Software Development,7.09,94.02,96,41,81,7,4,3,Placed
+MCA_0950,MCA,Cloud Computing,7.63,53.86,26,70,30,6,3,2,Not Placed
+MCA_0951,MCA,Software Development,5.19,56.51,48,65,77,2,0,4,Not Placed
+MCA_0952,MCA,Software Development,6.82,86.21,60,48,75,3,4,5,Not Placed
+MCA_0953,MCA,AI & ML,6.39,70.63,97,67,77,2,2,3,Not Placed
+MCA_0954,MCA,Data Science,5.89,61.47,26,87,10,8,4,0,Placed
+MCA_0955,MCA,AI & ML,4.51,77.2,57,95,22,0,1,0,Not Placed
+MCA_0956,MCA,AI & ML,9.17,77.73,54,68,54,8,4,4,Placed
+MCA_0957,MCA,Data Science,5.64,70.75,66,55,98,1,1,0,Not Placed
+MCA_0958,MCA,Data Science,9.08,92.91,22,51,29,7,2,7,Placed
+MCA_0959,MCA,AI & ML,4.82,51.54,43,60,13,2,0,5,Not Placed
+MCA_0960,MCA,AI & ML,7.93,62.93,95,79,37,4,2,0,Placed
+MCA_0961,MCA,Cloud Computing,9.31,43.81,59,90,92,5,1,6,Not Placed
+MCA_0962,MCA,Software Development,9.47,57.71,62,83,16,1,0,2,Not Placed
+MCA_0963,MCA,Cloud Computing,7.37,91.24,30,95,19,3,2,0,Not Placed
+MCA_0964,MCA,Cloud Computing,8.24,55.36,63,97,28,7,3,1,Placed
+MCA_0965,MCA,Software Development,9.19,89.33,33,91,38,8,2,3,Placed
+MCA_0966,MCA,Cloud Computing,9.72,43.95,72,54,36,2,4,5,Placed
+MCA_0967,MCA,Data Science,5.72,99.25,34,35,78,6,4,0,Not Placed
+MCA_0968,MCA,Data Science,8.53,74.92,43,55,58,5,0,4,Not Placed
+MCA_0969,MCA,Software Development,6.41,80.61,56,71,27,4,1,0,Not Placed
+MCA_0970,MCA,Software Development,9.08,70.11,79,88,68,5,2,2,Placed
+MCA_0971,MCA,AI & ML,8.53,78.05,57,21,34,1,2,1,Not Placed
+MCA_0972,MCA,Cloud Computing,5.83,98.8,40,46,64,4,2,7,Not Placed
+MCA_0973,MCA,Software Development,6.06,83.99,55,93,43,3,4,5,Not Placed
+MCA_0974,MCA,Software Development,5.38,81.28,98,100,70,8,4,3,Not Placed
+MCA_0975,MCA,Cloud Computing,6.07,82.17,49,79,27,7,3,4,Not Placed
+MCA_0976,MCA,AI & ML,7.01,53.94,83,38,96,3,2,3,Not Placed
+MCA_0977,MCA,Cloud Computing,8.84,62.27,74,95,100,0,2,0,Placed
+MCA_0978,MCA,Software Development,5.03,46.69,58,40,96,6,3,7,Not Placed
+MCA_0979,MCA,AI & ML,6.56,75.42,95,50,77,7,2,0,Not Placed
+MCA_0980,MCA,Cloud Computing,9.88,95.05,79,98,69,8,4,7,Placed
+MCA_0981,MCA,Software Development,8.71,74.32,44,60,35,1,3,3,Not Placed
+MCA_0982,MCA,Data Science,5.96,71.97,65,75,59,5,3,1,Not Placed
+MCA_0983,MCA,AI & ML,7.01,78.17,46,99,58,7,4,4,Not Placed
+MCA_0984,MCA,Software Development,9.4,53.46,83,83,97,8,0,6,Placed
+MCA_0985,MCA,Software Development,4.93,76.4,90,47,61,2,1,1,Not Placed
+MCA_0986,MCA,Software Development,9.53,77.67,41,48,78,7,4,2,Placed
+MCA_0987,MCA,AI & ML,9.01,48.66,61,75,18,6,1,0,Placed
+MCA_0988,MCA,Software Development,8.34,45.91,100,51,76,8,1,3,Not Placed
+MCA_0989,MCA,Data Science,6.92,59.31,68,68,36,0,0,3,Not Placed
+MCA_0990,MCA,Software Development,6.99,75.54,45,92,39,8,0,7,Not Placed
+MCA_0991,MCA,Cloud Computing,7.38,65.07,32,33,19,0,0,6,Not Placed
+MCA_0992,MCA,Data Science,9.0,52.84,74,22,87,7,0,7,Placed
+MCA_0993,MCA,Cloud Computing,8.37,50.72,41,88,58,4,1,6,Not Placed
+MCA_0994,MCA,AI & ML,4.74,60.82,93,88,48,4,0,0,Not Placed
+MCA_0995,MCA,AI & ML,6.37,41.31,77,66,32,6,0,7,Not Placed
+MCA_0996,MCA,Data Science,6.67,92.46,34,97,94,6,0,1,Placed
+MCA_0997,MCA,AI & ML,4.21,46.55,29,36,41,2,3,0,Not Placed
+MCA_0998,MCA,Software Development,5.89,41.4,69,93,41,8,1,4,Not Placed
+MCA_0999,MCA,Cloud Computing,4.47,67.99,49,28,42,6,4,7,Not Placed
+MCA_1000,MCA,Data Science,7.84,63.53,86,35,10,5,1,3,Placed

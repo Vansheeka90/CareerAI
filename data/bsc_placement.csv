@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+B.Sc_0001,B.Sc,Physics,6.98,87.74,48,24,44,0,3,2,Not Placed
+B.Sc_0002,B.Sc,Computer Science,4.24,87.89,97,94,47,5,1,3,Not Placed
+B.Sc_0003,B.Sc,Physics,6.26,72.44,48,89,27,4,1,6,Not Placed
+B.Sc_0004,B.Sc,Physics,9.57,80.37,65,63,33,8,3,3,Placed
+B.Sc_0005,B.Sc,Biotechnology,5.57,74.8,41,36,42,8,4,7,Not Placed
+B.Sc_0006,B.Sc,Chemistry,5.27,57.14,67,27,15,5,3,1,Not Placed
+B.Sc_0007,B.Sc,Mathematics,9.11,52.32,25,89,22,0,4,7,Placed
+B.Sc_0008,B.Sc,Biotechnology,7.11,52.39,99,31,42,6,4,7,Not Placed
+B.Sc_0009,B.Sc,Computer Science,9.68,80.63,91,93,83,7,3,6,Placed
+B.Sc_0010,B.Sc,Physics,4.74,54.74,48,75,14,2,4,4,Not Placed
+B.Sc_0011,B.Sc,Computer Science,8.92,48.16,99,54,27,2,0,6,Not Placed
+B.Sc_0012,B.Sc,Biotechnology,4.62,70.8,46,92,44,6,0,1,Not Placed
+B.Sc_0013,B.Sc,Computer Science,4.39,45.46,20,46,54,7,4,7,Not Placed
+B.Sc_0014,B.Sc,Physics,9.75,93.99,68,94,72,6,2,2,Placed
+B.Sc_0015,B.Sc,Physics,6.28,90.3,40,66,12,7,2,5,Not Placed
+B.Sc_0016,B.Sc,Computer Science,8.05,89.67,82,96,97,5,2,4,Placed
+B.Sc_0017,B.Sc,Computer Science,5.32,67.98,91,34,80,7,0,7,Not Placed
+B.Sc_0018,B.Sc,Computer Science,5.77,78.68,22,20,40,7,3,7,Not Placed
+B.Sc_0019,B.Sc,Physics,9.91,88.0,42,98,22,4,4,2,Not Placed
+B.Sc_0020,B.Sc,Mathematics,6.9,81.83,21,77,27,7,1,7,Not Placed
+B.Sc_0021,B.Sc,Biotechnology,7.43,97.21,41,79,19,3,0,5,Not Placed
+B.Sc_0022,B.Sc,Chemistry,6.16,71.24,98,48,80,1,1,7,Not Placed
+B.Sc_0023,B.Sc,Chemistry,8.9,63.25,38,39,42,0,3,5,Not Placed
+B.Sc_0024,B.Sc,Physics,4.24,43.32,61,93,11,8,4,4,Not Placed
+B.Sc_0025,B.Sc,Physics,9.12,96.77,88,58,16,3,4,1,Not Placed
+B.Sc_0026,B.Sc,Physics,9.3,95.68,39,77,89,6,2,3,Placed
+B.Sc_0027,B.Sc,Computer Science,8.54,80.95,63,62,52,5,4,2,Placed
+B.Sc_0028,B.Sc,Mathematics,8.28,99.58,96,37,34,0,3,1,Not Placed
+B.Sc_0029,B.Sc,Chemistry,6.78,78.56,82,98,38,1,2,4,Not Placed
+B.Sc_0030,B.Sc,Chemistry,8.83,45.36,50,79,77,7,4,6,Placed
+B.Sc_0031,B.Sc,Computer Science,5.91,46.83,46,49,65,8,3,0,Placed
+B.Sc_0032,B.Sc,Physics,4.77,92.81,79,96,56,8,3,0,Not Placed
+B.Sc_0033,B.Sc,Physics,5.65,88.02,30,29,90,5,4,7,Not Placed
+B.Sc_0034,B.Sc,Biotechnology,5.85,84.69,51,46,77,8,1,3,Not Placed
+B.Sc_0035,B.Sc,Mathematics,5.11,97.49,57,82,51,6,0,0,Not Placed
+B.Sc_0036,B.Sc,Biotechnology,5.28,76.35,94,24,93,3,1,4,Not Placed
+B.Sc_0037,B.Sc,Mathematics,6.03,42.61,38,23,68,1,2,4,Not Placed
+B.Sc_0038,B.Sc,Biotechnology,9.52,85.56,25,48,35,6,1,7,Not Placed
+B.Sc_0039,B.Sc,Biotechnology,9.36,46.64,76,66,95,6,2,3,Placed
+B.Sc_0040,B.Sc,Biotechnology,5.91,59.16,89,90,79,0,3,5,Not Placed
+B.Sc_0041,B.Sc,Physics,6.21,84.12,82,68,75,7,4,6,Not Placed
+B.Sc_0042,B.Sc,Chemistry,4.71,80.19,25,75,38,0,4,0,Not Placed
+B.Sc_0043,B.Sc,Mathematics,4.54,64.44,51,97,70,8,2,7,Placed
+B.Sc_0044,B.Sc,Biotechnology,4.17,49.14,40,63,10,3,4,2,Not Placed
+B.Sc_0045,B.Sc,Physics,8.36,86.42,69,94,50,0,0,3,Not Placed
+B.Sc_0046,B.Sc,Chemistry,4.65,47.58,95,65,14,1,3,1,Not Placed
+B.Sc_0047,B.Sc,Biotechnology,5.16,48.79,90,35,73,0,0,5,Not Placed
+B.Sc_0048,B.Sc,Computer Science,6.66,65.43,59,46,61,2,3,0,Not Placed
+B.Sc_0049,B.Sc,Mathematics,4.84,45.09,79,43,16,2,3,2,Not Placed
+B.Sc_0050,B.Sc,Chemistry,8.05,98.28,64,87,40,5,0,5,Placed
+B.Sc_0051,B.Sc,Computer Science,5.87,72.42,25,48,43,6,1,4,Not Placed
+B.Sc_0052,B.Sc,Physics,7.02,68.0,85,30,59,6,2,5,Not Placed
+B.Sc_0053,B.Sc,Computer Science,5.38,42.91,78,92,36,1,1,7,Not Placed
+B.Sc_0054,B.Sc,Chemistry,9.13,69.9,80,42,15,2,2,6,Placed
+B.Sc_0055,B.Sc,Mathematics,9.79,40.98,73,40,52,2,1,2,Not Placed
+B.Sc_0056,B.Sc,Mathematics,6.01,61.02,82,29,12,1,2,4,Not Placed
+B.Sc_0057,B.Sc,Computer Science,4.3,51.79,70,93,100,0,4,4,Not Placed
+B.Sc_0058,B.Sc,Computer Science,7.79,59.88,40,86,77,2,3,2,Not Placed
+B.Sc_0059,B.Sc,Chemistry,5.83,76.56,79,84,60,1,1,3,Not Placed
+B.Sc_0060,B.Sc,Biotechnology,8.79,98.39,63,89,71,5,1,5,Placed
+B.Sc_0061,B.Sc,Chemistry,9.52,53.95,59,73,22,2,1,0,Placed
+B.Sc_0062,B.Sc,Computer Science,6.66,89.59,57,97,89,1,0,1,Not Placed
+B.Sc_0063,B.Sc,Chemistry,5.23,93.85,71,55,100,6,0,0,Not Placed
+B.Sc_0064,B.Sc,Biotechnology,7.44,62.38,49,76,42,6,1,0,Placed
+B.Sc_0065,B.Sc,Biotechnology,4.1,89.45,96,79,80,0,2,2,Not Placed
+B.Sc_0066,B.Sc,Biotechnology,8.24,59.66,72,92,39,5,0,3,Placed
+B.Sc_0067,B.Sc,Computer Science,4.89,75.56,87,74,80,8,1,7,Placed
+B.Sc_0068,B.Sc,Biotechnology,8.26,48.86,48,89,12,8,1,6,Not Placed
+B.Sc_0069,B.Sc,Chemistry,5.32,85.18,68,43,36,3,2,0,Not Placed
+B.Sc_0070,B.Sc,Computer Science,4.4,85.51,23,69,100,4,3,5,Not Placed
+B.Sc_0071,B.Sc,Computer Science,8.6,76.01,32,32,34,4,4,3,Placed
+B.Sc_0072,B.Sc,Chemistry,8.92,88.79,58,35,69,2,4,4,Not Placed
+B.Sc_0073,B.Sc,Biotechnology,9.41,47.46,22,58,74,2,4,2,Placed
+B.Sc_0074,B.Sc,Mathematics,9.86,89.59,62,93,43,5,3,1,Placed
+B.Sc_0075,B.Sc,Biotechnology,7.65,76.56,78,98,81,3,3,3,Placed
+B.Sc_0076,B.Sc,Physics,4.75,65.12,28,42,61,7,3,6,Not Placed
+B.Sc_0077,B.Sc,Computer Science,4.19,93.44,97,77,74,3,4,4,Not Placed
+B.Sc_0078,B.Sc,Mathematics,4.07,78.47,34,72,80,4,2,4,Not Placed
+B.Sc_0079,B.Sc,Computer Science,6.26,82.46,55,67,76,5,0,2,Not Placed
+B.Sc_0080,B.Sc,Mathematics,9.46,54.05,27,58,27,8,2,1,Not Placed
+B.Sc_0081,B.Sc,Biotechnology,6.12,50.79,71,31,47,4,0,4,Not Placed
+B.Sc_0082,B.Sc,Biotechnology,7.73,72.35,89,67,80,6,3,6,Placed
+B.Sc_0083,B.Sc,Computer Science,6.42,88.87,67,48,57,2,2,6,Placed
+B.Sc_0084,B.Sc,Computer Science,7.44,74.49,95,68,24,3,0,2,Not Placed
+B.Sc_0085,B.Sc,Mathematics,5.46,42.9,50,26,22,5,4,3,Not Placed
+B.Sc_0086,B.Sc,Computer Science,8.45,62.69,46,53,71,4,0,6,Not Placed
+B.Sc_0087,B.Sc,Biotechnology,9.99,71.05,71,84,53,6,3,2,Placed
+B.Sc_0088,B.Sc,Chemistry,8.68,95.2,75,73,18,0,0,2,Not Placed
+B.Sc_0089,B.Sc,Biotechnology,6.75,82.79,91,63,100,3,1,3,Placed
+B.Sc_0090,B.Sc,Biotechnology,6.65,96.82,69,96,61,3,0,6,Not Placed
+B.Sc_0091,B.Sc,Physics,8.69,40.88,57,22,25,1,1,5,Not Placed
+B.Sc_0092,B.Sc,Computer Science,6.6,98.85,99,49,91,7,4,4,Placed
+B.Sc_0093,B.Sc,Biotechnology,9.49,70.44,95,29,42,1,2,6,Not Placed
+B.Sc_0094,B.Sc,Mathematics,7.16,45.39,44,29,88,7,0,5,Not Placed
+B.Sc_0095,B.Sc,Mathematics,5.52,70.59,33,20,77,0,1,2,Not Placed
+B.Sc_0096,B.Sc,Computer Science,4.84,97.79,66,39,42,4,4,0,Placed
+B.Sc_0097,B.Sc,Biotechnology,8.85,82.31,20,26,71,6,4,1,Placed
+B.Sc_0098,B.Sc,Physics,7.23,62.04,77,51,77,0,1,6,Not Placed
+B.Sc_0099,B.Sc,Physics,4.6,66.36,48,48,42,2,1,1,Not Placed
+B.Sc_0100,B.Sc,Biotechnology,7.21,64.94,67,46,81,7,0,6,Not Placed
+B.Sc_0101,B.Sc,Chemistry,7.07,73.33,87,42,70,8,4,2,Not Placed
+B.Sc_0102,B.Sc,Mathematics,9.12,69.88,43,29,88,5,3,4,Placed
+B.Sc_0103,B.Sc,Physics,8.27,89.6,67,58,92,4,3,2,Placed
+B.Sc_0104,B.Sc,Mathematics,7.86,88.81,31,46,42,4,3,0,Not Placed
+B.Sc_0105,B.Sc,Computer Science,9.52,86.2,84,87,12,7,0,3,Placed
+B.Sc_0106,B.Sc,Mathematics,7.88,75.98,46,82,84,0,1,2,Not Placed
+B.Sc_0107,B.Sc,Chemistry,9.62,54.23,26,56,80,5,3,7,Placed
+B.Sc_0108,B.Sc,Physics,5.0,50.38,25,31,96,6,3,2,Not Placed
+B.Sc_0109,B.Sc,Mathematics,6.15,81.42,96,82,92,7,1,6,Placed
+B.Sc_0110,B.Sc,Physics,8.77,40.98,23,45,33,6,2,5,Not Placed
+B.Sc_0111,B.Sc,Chemistry,5.15,73.78,80,86,31,0,2,6,Not Placed
+B.Sc_0112,B.Sc,Physics,9.69,82.39,31,32,67,8,1,0,Placed
+B.Sc_0113,B.Sc,Mathematics,8.39,48.93,80,55,87,4,0,2,Not Placed
+B.Sc_0114,B.Sc,Computer Science,8.87,96.12,95,45,16,0,1,2,Not Placed
+B.Sc_0115,B.Sc,Computer Science,4.64,96.06,61,20,72,6,3,1,Not Placed
+B.Sc_0116,B.Sc,Chemistry,6.99,82.15,61,81,21,7,1,0,Not Placed
+B.Sc_0117,B.Sc,Mathematics,9.37,80.63,100,45,66,6,0,2,Placed
+B.Sc_0118,B.Sc,Mathematics,6.96,47.69,65,99,44,8,2,6,Not Placed
+B.Sc_0119,B.Sc,Chemistry,4.25,80.41,62,69,22,6,4,6,Not Placed
+B.Sc_0120,B.Sc,Computer Science,8.61,92.04,46,74,13,3,0,2,Placed
+B.Sc_0121,B.Sc,Chemistry,9.76,87.46,46,26,32,3,0,2,Not Placed
+B.Sc_0122,B.Sc,Mathematics,8.33,97.18,56,53,45,5,0,1,Not Placed
+B.Sc_0123,B.Sc,Chemistry,5.68,93.7,75,77,61,0,2,5,Not Placed
+B.Sc_0124,B.Sc,Biotechnology,5.46,58.54,28,90,73,7,4,2,Placed
+B.Sc_0125,B.Sc,Biotechnology,8.26,58.06,94,87,68,1,0,3,Placed
+B.Sc_0126,B.Sc,Chemistry,5.48,70.43,44,79,46,3,4,1,Not Placed
+B.Sc_0127,B.Sc,Biotechnology,7.56,84.41,26,60,83,4,2,4,Not Placed
+B.Sc_0128,B.Sc,Biotechnology,5.29,81.65,76,44,22,4,1,3,Not Placed
+B.Sc_0129,B.Sc,Physics,4.67,54.38,81,43,69,0,1,3,Not Placed
+B.Sc_0130,B.Sc,Biotechnology,8.99,70.23,28,75,94,3,0,6,Not Placed
+B.Sc_0131,B.Sc,Computer Science,6.34,77.9,54,93,10,4,3,5,Not Placed
+B.Sc_0132,B.Sc,Computer Science,8.95,82.16,40,51,47,6,0,7,Not Placed
+B.Sc_0133,B.Sc,Mathematics,4.48,59.55,45,21,52,8,1,2,Not Placed
+B.Sc_0134,B.Sc,Mathematics,8.64,53.97,70,78,73,8,4,5,Placed
+B.Sc_0135,B.Sc,Chemistry,4.15,43.93,60,98,74,1,2,0,Not Placed
+B.Sc_0136,B.Sc,Mathematics,6.66,69.9,66,38,66,6,4,0,Placed
+B.Sc_0137,B.Sc,Mathematics,9.78,74.1,63,48,11,5,0,6,Placed
+B.Sc_0138,B.Sc,Mathematics,5.94,53.97,91,59,94,6,2,5,Not Placed
+B.Sc_0139,B.Sc,Biotechnology,6.69,87.53,74,51,23,0,2,7,Not Placed
+B.Sc_0140,B.Sc,Biotechnology,9.26,76.47,66,40,41,7,0,4,Placed
+B.Sc_0141,B.Sc,Computer Science,4.55,59.86,30,37,20,5,0,5,Not Placed
+B.Sc_0142,B.Sc,Biotechnology,5.17,96.03,24,34,66,4,3,5,Not Placed
+B.Sc_0143,B.Sc,Biotechnology,8.01,46.66,53,59,78,3,0,5,Not Placed
+B.Sc_0144,B.Sc,Mathematics,5.74,56.25,31,98,61,8,1,0,Not Placed
+B.Sc_0145,B.Sc,Computer Science,8.51,48.79,87,31,59,4,1,4,Placed
+B.Sc_0146,B.Sc,Mathematics,6.86,49.75,49,92,23,3,0,5,Not Placed
+B.Sc_0147,B.Sc,Chemistry,7.58,92.05,51,95,64,8,1,6,Placed
+B.Sc_0148,B.Sc,Computer Science,7.89,62.94,24,64,55,3,0,0,Not Placed
+B.Sc_0149,B.Sc,Computer Science,9.79,82.07,85,64,13,1,2,1,Placed
+B.Sc_0150,B.Sc,Physics,4.78,78.07,78,89,12,8,0,2,Not Placed
+B.Sc_0151,B.Sc,Physics,9.44,49.09,54,42,81,6,1,1,Placed
+B.Sc_0152,B.Sc,Physics,6.29,95.93,28,48,88,1,1,5,Not Placed
+B.Sc_0153,B.Sc,Biotechnology,9.18,73.01,80,24,78,7,3,6,Placed
+B.Sc_0154,B.Sc,Physics,8.41,41.3,24,94,18,4,0,0,Not Placed
+B.Sc_0155,B.Sc,Chemistry,6.74,88.51,35,75,77,6,3,7,Not Placed
+B.Sc_0156,B.Sc,Computer Science,5.08,94.85,88,61,15,4,1,1,Not Placed
+B.Sc_0157,B.Sc,Computer Science,4.93,56.17,96,67,75,2,3,1,Not Placed
+B.Sc_0158,B.Sc,Chemistry,5.32,69.51,35,35,60,2,3,4,Not Placed
+B.Sc_0159,B.Sc,Computer Science,6.76,97.86,43,72,73,5,4,3,Placed
+B.Sc_0160,B.Sc,Biotechnology,5.68,90.79,92,43,19,5,2,0,Not Placed
+B.Sc_0161,B.Sc,Biotechnology,7.66,90.83,33,23,33,6,4,1,Not Placed
+B.Sc_0162,B.Sc,Chemistry,5.0,46.51,66,22,10,0,1,3,Not Placed
+B.Sc_0163,B.Sc,Mathematics,7.95,40.34,36,97,26,8,4,6,Placed
+B.Sc_0164,B.Sc,Chemistry,9.74,88.64,63,78,38,0,1,7,Placed
+B.Sc_0165,B.Sc,Chemistry,8.03,68.41,22,22,47,2,0,2,Not Placed
+B.Sc_0166,B.Sc,Computer Science,9.26,72.87,59,26,81,3,0,5,Placed
+B.Sc_0167,B.Sc,Biotechnology,8.45,99.13,68,44,75,8,4,5,Not Placed
+B.Sc_0168,B.Sc,Biotechnology,4.57,74.08,39,71,15,6,1,7,Not Placed
+B.Sc_0169,B.Sc,Computer Science,9.96,43.12,36,94,36,3,0,0,Not Placed
+B.Sc_0170,B.Sc,Computer Science,4.47,41.54,89,33,64,8,0,6,Not Placed
+B.Sc_0171,B.Sc,Chemistry,7.47,83.65,31,97,86,2,2,3,Placed
+B.Sc_0172,B.Sc,Biotechnology,8.53,48.45,21,30,34,5,2,0,Not Placed
+B.Sc_0173,B.Sc,Physics,7.75,63.92,27,66,15,6,3,0,Not Placed
+B.Sc_0174,B.Sc,Chemistry,4.24,56.79,100,69,55,7,2,1,Placed
+B.Sc_0175,B.Sc,Biotechnology,6.22,95.5,22,49,27,5,3,2,Not Placed
+B.Sc_0176,B.Sc,Physics,8.68,67.05,48,90,77,8,0,5,Placed
+B.Sc_0177,B.Sc,Mathematics,7.04,86.84,58,44,92,3,1,7,Not Placed
+B.Sc_0178,B.Sc,Chemistry,4.99,40.05,61,30,18,2,4,6,Not Placed
+B.Sc_0179,B.Sc,Physics,7.91,49.51,45,70,47,2,4,2,Not Placed
+B.Sc_0180,B.Sc,Mathematics,7.15,83.14,86,63,82,3,0,3,Not Placed
+B.Sc_0181,B.Sc,Chemistry,6.84,93.73,95,59,69,7,0,5,Placed
+B.Sc_0182,B.Sc,Chemistry,9.96,49.92,58,49,63,1,1,3,Not Placed
+B.Sc_0183,B.Sc,Mathematics,9.24,97.45,36,24,79,1,3,4,Placed
+B.Sc_0184,B.Sc,Computer Science,7.94,44.73,86,79,56,0,0,1,Not Placed
+B.Sc_0185,B.Sc,Mathematics,5.38,48.51,69,59,46,4,0,5,Not Placed
+B.Sc_0186,B.Sc,Computer Science,7.79,86.75,86,57,50,5,2,4,Placed
+B.Sc_0187,B.Sc,Chemistry,8.41,42.79,64,91,29,6,0,3,Not Placed
+B.Sc_0188,B.Sc,Chemistry,7.99,52.59,50,45,92,5,4,4,Not Placed
+B.Sc_0189,B.Sc,Physics,6.96,83.18,33,44,88,3,2,4,Not Placed
+B.Sc_0190,B.Sc,Chemistry,8.83,48.35,42,51,22,0,0,1,Not Placed
+B.Sc_0191,B.Sc,Mathematics,7.58,78.59,33,31,78,4,3,6,Not Placed
+B.Sc_0192,B.Sc,Computer Science,4.11,78.08,42,87,29,0,3,5,Not Placed
+B.Sc_0193,B.Sc,Chemistry,6.99,58.11,53,73,97,1,2,0,Not Placed
+B.Sc_0194,B.Sc,Chemistry,5.37,84.84,62,85,77,1,0,6,Not Placed
+B.Sc_0195,B.Sc,Chemistry,5.91,86.73,38,47,44,2,2,3,Not Placed
+B.Sc_0196,B.Sc,Mathematics,7.34,87.14,60,100,71,8,4,5,Placed
+B.Sc_0197,B.Sc,Chemistry,8.92,51.43,74,31,92,3,4,0,Not Placed
+B.Sc_0198,B.Sc,Chemistry,8.81,63.86,65,78,75,2,3,2,Placed
+B.Sc_0199,B.Sc,Biotechnology,9.87,50.5,87,27,69,0,3,6,Not Placed
+B.Sc_0200,B.Sc,Chemistry,4.81,87.85,69,58,44,8,4,5,Placed
+B.Sc_0201,B.Sc,Computer Science,4.27,46.4,100,93,52,6,3,6,Not Placed
+B.Sc_0202,B.Sc,Chemistry,4.19,40.58,36,76,76,3,3,1,Not Placed
+B.Sc_0203,B.Sc,Chemistry,7.76,74.81,99,75,60,4,0,4,Placed
+B.Sc_0204,B.Sc,Biotechnology,7.14,82.36,49,75,88,8,4,7,Placed
+B.Sc_0205,B.Sc,Chemistry,4.6,90.74,72,67,79,3,1,6,Not Placed
+B.Sc_0206,B.Sc,Biotechnology,7.74,75.82,83,54,21,6,4,2,Placed
+B.Sc_0207,B.Sc,Mathematics,5.83,70.49,28,48,12,6,1,7,Not Placed
+B.Sc_0208,B.Sc,Biotechnology,8.58,64.03,44,85,39,7,2,6,Placed
+B.Sc_0209,B.Sc,Biotechnology,9.54,82.18,43,84,10,5,1,1,Placed
+B.Sc_0210,B.Sc,Biotechnology,5.16,60.65,81,52,17,8,1,1,Not Placed
+B.Sc_0211,B.Sc,Physics,5.8,98.03,92,97,14,1,0,6,Not Placed
+B.Sc_0212,B.Sc,Computer Science,9.43,76.13,95,90,54,6,0,0,Placed
+B.Sc_0213,B.Sc,Biotechnology,8.82,87.77,51,49,74,8,3,4,Not Placed
+B.Sc_0214,B.Sc,Mathematics,9.7,83.88,86,50,75,5,1,5,Placed
+B.Sc_0215,B.Sc,Mathematics,9.55,89.81,36,64,58,6,1,2,Placed
+B.Sc_0216,B.Sc,Biotechnology,9.8,92.62,40,25,80,4,3,4,Placed
+B.Sc_0217,B.Sc,Physics,8.62,83.1,94,90,39,2,1,6,Placed
+B.Sc_0218,B.Sc,Physics,4.36,56.5,39,61,94,7,1,1,Not Placed
+B.Sc_0219,B.Sc,Mathematics,8.87,79.28,27,91,28,0,3,2,Not Placed
+B.Sc_0220,B.Sc,Physics,9.94,64.55,70,52,34,1,1,5,Not Placed
+B.Sc_0221,B.Sc,Computer Science,7.39,76.23,83,99,97,0,0,0,Not Placed
+B.Sc_0222,B.Sc,Physics,7.82,54.8,65,97,13,1,1,6,Not Placed
+B.Sc_0223,B.Sc,Biotechnology,6.73,67.32,36,80,39,6,0,5,Placed
+B.Sc_0224,B.Sc,Computer Science,4.8,74.78,68,76,36,4,3,6,Not Placed
+B.Sc_0225,B.Sc,Physics,5.6,88.82,94,47,64,4,3,7,Placed
+B.Sc_0226,B.Sc,Computer Science,6.52,51.8,80,53,96,8,4,0,Not Placed
+B.Sc_0227,B.Sc,Biotechnology,4.51,84.16,90,32,87,4,0,5,Not Placed
+B.Sc_0228,B.Sc,Chemistry,7.24,56.65,92,89,70,5,1,2,Not Placed
+B.Sc_0229,B.Sc,Mathematics,5.21,74.71,73,89,20,2,2,4,Not Placed
+B.Sc_0230,B.Sc,Chemistry,8.21,56.52,40,92,86,8,1,4,Not Placed
+B.Sc_0231,B.Sc,Computer Science,8.65,52.51,57,30,54,5,0,0,Not Placed
+B.Sc_0232,B.Sc,Physics,4.83,42.61,27,62,27,3,0,4,Not Placed
+B.Sc_0233,B.Sc,Computer Science,7.61,45.0,51,55,64,1,4,6,Not Placed
+B.Sc_0234,B.Sc,Chemistry,9.4,44.9,26,57,80,6,2,5,Placed
+B.Sc_0235,B.Sc,Mathematics,4.83,65.44,51,20,83,3,4,6,Not Placed
+B.Sc_0236,B.Sc,Chemistry,7.53,60.77,65,45,73,8,2,1,Not Placed
+B.Sc_0237,B.Sc,Physics,4.65,92.95,26,53,67,6,0,4,Not Placed
+B.Sc_0238,B.Sc,Computer Science,5.92,79.48,30,59,96,8,2,1,Placed
+B.Sc_0239,B.Sc,Physics,8.87,70.8,95,20,25,7,1,0,Not Placed
+B.Sc_0240,B.Sc,Biotechnology,8.35,56.7,45,63,29,3,4,0,Not Placed
+B.Sc_0241,B.Sc,Mathematics,4.52,46.51,64,66,43,5,4,3,Not Placed
+B.Sc_0242,B.Sc,Computer Science,9.46,93.9,99,33,62,1,0,7,Not Placed
+B.Sc_0243,B.Sc,Computer Science,4.81,41.41,84,28,30,1,2,7,Not Placed
+B.Sc_0244,B.Sc,Chemistry,9.78,98.93,26,77,13,4,3,2,Not Placed
+B.Sc_0245,B.Sc,Physics,5.43,97.23,33,41,57,3,0,1,Not Placed
+B.Sc_0246,B.Sc,Computer Science,6.92,95.28,35,24,33,0,1,2,Not Placed
+B.Sc_0247,B.Sc,Chemistry,7.2,56.81,98,30,18,1,3,3,Not Placed
+B.Sc_0248,B.Sc,Biotechnology,8.49,83.51,94,52,61,0,2,1,Not Placed
+B.Sc_0249,B.Sc,Physics,8.92,62.95,57,28,46,4,1,5,Placed
+B.Sc_0250,B.Sc,Physics,6.33,90.58,82,81,94,5,0,7,Placed
+B.Sc_0251,B.Sc,Mathematics,9.53,43.25,31,51,29,2,3,0,Not Placed
+B.Sc_0252,B.Sc,Biotechnology,5.85,63.23,61,95,54,4,3,4,Not Placed
+B.Sc_0253,B.Sc,Computer Science,6.5,91.92,47,25,28,8,4,0,Not Placed
+B.Sc_0254,B.Sc,Chemistry,8.49,56.52,20,22,74,1,3,2,Not Placed
+B.Sc_0255,B.Sc,Biotechnology,7.89,52.18,56,40,32,8,2,1,Placed
+B.Sc_0256,B.Sc,Chemistry,7.81,86.17,83,54,84,1,1,2,Not Placed
+B.Sc_0257,B.Sc,Computer Science,8.07,43.54,24,77,91,8,0,1,Placed
+B.Sc_0258,B.Sc,Physics,5.9,49.94,89,85,62,8,4,7,Placed
+B.Sc_0259,B.Sc,Biotechnology,9.67,76.94,24,88,61,0,0,1,Not Placed
+B.Sc_0260,B.Sc,Physics,5.27,44.68,25,77,35,2,0,4,Not Placed
+B.Sc_0261,B.Sc,Chemistry,7.97,80.58,30,87,43,8,1,6,Not Placed
+B.Sc_0262,B.Sc,Biotechnology,5.31,40.69,99,81,69,5,4,0,Not Placed
+B.Sc_0263,B.Sc,Mathematics,8.8,71.73,61,41,48,2,2,3,Not Placed
+B.Sc_0264,B.Sc,Physics,5.98,50.99,41,87,20,1,4,0,Not Placed
+B.Sc_0265,B.Sc,Mathematics,7.75,77.44,49,36,42,6,2,7,Not Placed
+B.Sc_0266,B.Sc,Physics,6.67,55.88,49,85,27,4,0,6,Not Placed
+B.Sc_0267,B.Sc,Chemistry,5.29,78.69,51,33,22,1,3,1,Not Placed
+B.Sc_0268,B.Sc,Biotechnology,5.28,76.24,20,79,40,2,3,2,Not Placed
+B.Sc_0269,B.Sc,Biotechnology,8.32,75.99,50,94,96,8,1,0,Placed
+B.Sc_0270,B.Sc,Mathematics,6.08,73.52,89,56,15,8,4,5,Placed
+B.Sc_0271,B.Sc,Physics,8.62,41.18,60,61,18,1,3,1,Placed
+B.Sc_0272,B.Sc,Computer Science,9.08,62.87,40,95,51,8,1,0,Placed
+B.Sc_0273,B.Sc,Mathematics,6.41,96.4,80,40,69,8,4,7,Not Placed
+B.Sc_0274,B.Sc,Physics,5.91,71.95,59,95,82,5,0,3,Not Placed
+B.Sc_0275,B.Sc,Chemistry,5.9,81.53,30,40,35,1,3,3,Not Placed
+B.Sc_0276,B.Sc,Computer Science,7.21,44.44,49,63,71,7,2,2,Not Placed
+B.Sc_0277,B.Sc,Mathematics,8.2,94.7,30,39,40,1,3,7,Not Placed
+B.Sc_0278,B.Sc,Chemistry,9.38,87.5,78,84,61,2,4,6,Placed
+B.Sc_0279,B.Sc,Chemistry,6.96,78.79,99,36,52,0,4,0,Placed
+B.Sc_0280,B.Sc,Computer Science,5.66,48.54,98,50,29,1,1,3,Not Placed
+B.Sc_0281,B.Sc,Mathematics,7.95,53.44,100,87,62,4,0,2,Not Placed
+B.Sc_0282,B.Sc,Physics,8.44,70.82,78,66,58,1,2,1,Not Placed
+B.Sc_0283,B.Sc,Chemistry,8.99,59.71,37,71,52,2,0,6,Not Placed
+B.Sc_0284,B.Sc,Mathematics,7.73,93.88,56,47,41,8,0,5,Placed
+B.Sc_0285,B.Sc,Mathematics,8.1,89.55,60,89,33,1,1,7,Not Placed
+B.Sc_0286,B.Sc,Mathematics,6.02,57.36,58,51,59,4,4,0,Not Placed
+B.Sc_0287,B.Sc,Chemistry,9.4,61.03,53,46,24,8,4,6,Not Placed
+B.Sc_0288,B.Sc,Physics,5.4,56.61,67,92,25,1,1,0,Not Placed
+B.Sc_0289,B.Sc,Chemistry,5.03,83.21,64,43,12,2,1,5,Not Placed
+B.Sc_0290,B.Sc,Chemistry,9.73,89.04,34,71,79,5,3,1,Placed
+B.Sc_0291,B.Sc,Mathematics,5.14,99.28,62,71,55,1,1,0,Not Placed
+B.Sc_0292,B.Sc,Mathematics,4.08,61.2,79,80,79,2,0,1,Not Placed
+B.Sc_0293,B.Sc,Biotechnology,9.54,82.01,77,76,19,8,3,2,Placed
+B.Sc_0294,B.Sc,Chemistry,4.87,89.85,42,67,23,6,3,2,Not Placed
+B.Sc_0295,B.Sc,Physics,5.2,40.67,79,49,79,4,0,2,Not Placed
+B.Sc_0296,B.Sc,Biotechnology,8.88,69.77,63,73,87,6,1,7,Placed
+B.Sc_0297,B.Sc,Biotechnology,7.09,99.52,72,100,34,4,4,4,Placed
+B.Sc_0298,B.Sc,Mathematics,7.34,80.92,22,54,64,0,4,4,Not Placed
+B.Sc_0299,B.Sc,Mathematics,4.34,73.62,37,96,75,3,0,3,Not Placed
+B.Sc_0300,B.Sc,Chemistry,7.85,89.99,61,85,35,6,4,7,Placed
+B.Sc_0301,B.Sc,Chemistry,5.42,63.68,31,21,52,5,1,0,Not Placed
+B.Sc_0302,B.Sc,Biotechnology,9.23,50.19,85,56,99,4,1,4,Placed
+B.Sc_0303,B.Sc,Physics,4.94,91.19,34,91,74,5,0,7,Not Placed
+B.Sc_0304,B.Sc,Computer Science,7.77,47.61,66,94,100,5,0,5,Placed
+B.Sc_0305,B.Sc,Chemistry,4.95,64.99,39,66,63,8,2,1,Not Placed
+B.Sc_0306,B.Sc,Biotechnology,7.64,44.25,48,50,11,7,3,4,Placed
+B.Sc_0307,B.Sc,Biotechnology,4.72,49.93,90,56,45,5,4,5,Not Placed
+B.Sc_0308,B.Sc,Chemistry,4.65,71.13,28,42,80,4,0,5,Not Placed
+B.Sc_0309,B.Sc,Chemistry,9.94,98.01,63,24,48,1,0,4,Not Placed
+B.Sc_0310,B.Sc,Biotechnology,8.25,85.07,78,30,37,0,1,7,Not Placed
+B.Sc_0311,B.Sc,Chemistry,5.8,78.07,26,54,75,5,1,5,Not Placed
+B.Sc_0312,B.Sc,Computer Science,8.99,46.14,95,48,82,7,3,1,Placed
+B.Sc_0313,B.Sc,Chemistry,7.74,89.36,82,71,63,7,1,4,Placed
+B.Sc_0314,B.Sc,Biotechnology,7.49,87.62,77,58,36,5,0,4,Not Placed
+B.Sc_0315,B.Sc,Mathematics,9.58,57.12,27,54,27,6,3,4,Placed
+B.Sc_0316,B.Sc,Computer Science,9.47,44.38,97,60,82,3,3,1,Placed
+B.Sc_0317,B.Sc,Biotechnology,4.24,94.52,84,72,49,8,1,4,Not Placed
+B.Sc_0318,B.Sc,Physics,7.72,52.79,75,50,33,2,0,6,Not Placed
+B.Sc_0319,B.Sc,Physics,6.83,50.99,87,83,39,3,1,2,Not Placed
+B.Sc_0320,B.Sc,Physics,7.77,62.84,61,36,51,4,1,5,Not Placed
+B.Sc_0321,B.Sc,Computer Science,5.4,85.23,21,87,61,7,1,2,Not Placed
+B.Sc_0322,B.Sc,Computer Science,9.48,75.87,51,38,13,6,2,1,Placed
+B.Sc_0323,B.Sc,Chemistry,7.92,81.95,51,63,35,7,2,2,Not Placed
+B.Sc_0324,B.Sc,Biotechnology,4.81,93.54,50,80,57,7,4,4,Not Placed
+B.Sc_0325,B.Sc,Computer Science,8.79,65.78,95,100,71,2,0,5,Placed
+B.Sc_0326,B.Sc,Mathematics,6.86,49.73,63,84,100,8,4,4,Not Placed
+B.Sc_0327,B.Sc,Chemistry,6.2,50.98,90,76,41,1,4,2,Not Placed
+B.Sc_0328,B.Sc,Mathematics,7.2,55.96,80,47,44,7,1,4,Placed
+B.Sc_0329,B.Sc,Chemistry,7.48,83.23,61,26,13,0,3,5,Not Placed
+B.Sc_0330,B.Sc,Biotechnology,5.36,89.28,46,63,39,0,2,6,Not Placed
+B.Sc_0331,B.Sc,Mathematics,9.43,70.64,87,72,92,4,3,5,Placed
+B.Sc_0332,B.Sc,Chemistry,7.92,74.3,76,62,92,6,3,3,Placed
+B.Sc_0333,B.Sc,Computer Science,4.66,93.71,87,91,99,1,0,1,Not Placed
+B.Sc_0334,B.Sc,Chemistry,7.26,56.45,78,78,76,6,2,7,Placed
+B.Sc_0335,B.Sc,Physics,4.05,74.15,62,79,35,1,0,1,Not Placed
+B.Sc_0336,B.Sc,Chemistry,8.09,79.92,97,55,83,7,1,4,Placed
+B.Sc_0337,B.Sc,Physics,7.04,51.16,99,80,84,4,2,2,Placed
+B.Sc_0338,B.Sc,Biotechnology,9.98,64.5,96,71,26,3,3,5,Placed
+B.Sc_0339,B.Sc,Computer Science,4.3,41.37,35,26,75,7,0,1,Not Placed
+B.Sc_0340,B.Sc,Physics,8.37,69.14,70,66,49,7,2,7,Placed
+B.Sc_0341,B.Sc,Physics,7.0,88.17,66,93,30,0,3,3,Not Placed
+B.Sc_0342,B.Sc,Computer Science,5.78,82.94,68,72,48,8,3,3,Not Placed
+B.Sc_0343,B.Sc,Biotechnology,9.12,59.69,24,26,24,2,1,5,Not Placed
+B.Sc_0344,B.Sc,Computer Science,8.05,92.37,81,78,11,8,0,2,Not Placed
+B.Sc_0345,B.Sc,Physics,8.52,93.55,29,46,99,0,3,3,Not Placed
+B.Sc_0346,B.Sc,Mathematics,9.28,93.1,34,76,83,5,2,0,Placed
+B.Sc_0347,B.Sc,Physics,8.27,78.56,29,73,67,0,1,4,Not Placed
+B.Sc_0348,B.Sc,Mathematics,6.58,75.88,100,77,79,0,0,5,Not Placed
+B.Sc_0349,B.Sc,Chemistry,4.97,46.14,65,69,69,7,3,0,Not Placed
+B.Sc_0350,B.Sc,Computer Science,8.92,67.97,93,74,79,8,2,2,Placed
+B.Sc_0351,B.Sc,Computer Science,4.45,62.48,29,57,86,5,3,5,Not Placed
+B.Sc_0352,B.Sc,Computer Science,5.55,97.47,88,62,69,4,4,5,Placed
+B.Sc_0353,B.Sc,Chemistry,6.73,49.99,91,40,46,3,1,4,Not Placed
+B.Sc_0354,B.Sc,Biotechnology,5.9,98.28,98,52,64,4,3,2,Placed
+B.Sc_0355,B.Sc,Computer Science,5.19,64.1,24,25,51,6,3,0,Not Placed
+B.Sc_0356,B.Sc,Computer Science,4.55,97.46,33,46,24,4,3,2,Not Placed
+B.Sc_0357,B.Sc,Mathematics,9.92,93.35,67,80,91,3,1,4,Placed
+B.Sc_0358,B.Sc,Chemistry,8.02,83.55,24,97,67,3,4,2,Not Placed
+B.Sc_0359,B.Sc,Chemistry,7.82,58.52,37,70,70,6,3,5,Placed
+B.Sc_0360,B.Sc,Computer Science,8.39,91.8,88,47,99,4,4,2,Placed
+B.Sc_0361,B.Sc,Chemistry,4.62,60.52,84,99,14,1,0,1,Not Placed
+B.Sc_0362,B.Sc,Computer Science,8.55,61.48,96,61,55,8,2,2,Not Placed
+B.Sc_0363,B.Sc,Computer Science,6.67,84.37,28,43,32,4,4,6,Not Placed
+B.Sc_0364,B.Sc,Computer Science,7.2,52.21,46,36,99,8,3,2,Placed
+B.Sc_0365,B.Sc,Mathematics,7.06,56.92,26,55,92,3,3,4,Not Placed
+B.Sc_0366,B.Sc,Chemistry,4.37,67.27,94,54,84,1,0,6,Not Placed
+B.Sc_0367,B.Sc,Physics,5.85,98.73,94,36,60,3,1,7,Not Placed
+B.Sc_0368,B.Sc,Chemistry,8.34,41.87,41,71,62,6,1,6,Placed
+B.Sc_0369,B.Sc,Computer Science,9.86,97.31,28,65,92,7,2,1,Placed
+B.Sc_0370,B.Sc,Chemistry,4.25,54.07,77,22,16,3,1,5,Not Placed
+B.Sc_0371,B.Sc,Chemistry,7.91,78.56,72,93,50,4,2,1,Placed
+B.Sc_0372,B.Sc,Biotechnology,6.96,60.4,40,91,64,8,4,3,Placed
+B.Sc_0373,B.Sc,Biotechnology,8.14,79.23,74,45,19,7,2,7,Not Placed
+B.Sc_0374,B.Sc,Physics,8.87,90.49,61,61,38,2,3,3,Not Placed
+B.Sc_0375,B.Sc,Computer Science,6.08,75.63,61,76,37,3,4,3,Placed
+B.Sc_0376,B.Sc,Physics,5.52,82.09,38,64,63,1,4,5,Not Placed
+B.Sc_0377,B.Sc,Physics,5.31,65.56,33,61,85,7,0,7,Not Placed
+B.Sc_0378,B.Sc,Physics,6.74,50.56,89,23,42,6,1,0,Not Placed
+B.Sc_0379,B.Sc,Computer Science,4.19,56.41,50,23,93,7,2,3,Not Placed
+B.Sc_0380,B.Sc,Physics,7.67,64.26,20,39,54,7,3,3,Not Placed
+B.Sc_0381,B.Sc,Biotechnology,5.35,75.39,83,40,89,7,3,7,Not Placed
+B.Sc_0382,B.Sc,Physics,5.35,47.2,64,77,47,2,2,5,Not Placed
+B.Sc_0383,B.Sc,Biotechnology,9.7,62.26,52,98,71,7,3,0,Placed
+B.Sc_0384,B.Sc,Computer Science,8.66,82.61,95,93,16,0,0,4,Not Placed
+B.Sc_0385,B.Sc,Computer Science,5.96,85.37,99,73,72,5,3,6,Placed
+B.Sc_0386,B.Sc,Computer Science,4.62,63.72,51,90,95,1,3,3,Not Placed
+B.Sc_0387,B.Sc,Computer Science,9.69,74.27,85,24,72,2,1,7,Not Placed
+B.Sc_0388,B.Sc,Mathematics,6.99,76.13,48,33,14,3,4,2,Not Placed
+B.Sc_0389,B.Sc,Physics,5.89,41.29,42,86,41,7,4,0,Not Placed
+B.Sc_0390,B.Sc,Computer Science,5.06,88.19,67,87,16,5,4,0,Not Placed
+B.Sc_0391,B.Sc,Physics,7.45,67.98,50,56,31,7,1,7,Not Placed
+B.Sc_0392,B.Sc,Biotechnology,4.86,79.49,50,62,81,8,4,4,Placed
+B.Sc_0393,B.Sc,Chemistry,8.72,52.06,53,86,93,8,1,6,Placed
+B.Sc_0394,B.Sc,Mathematics,6.54,67.75,83,98,20,7,3,5,Not Placed
+B.Sc_0395,B.Sc,Mathematics,8.39,62.15,31,90,100,7,1,6,Placed
+B.Sc_0396,B.Sc,Computer Science,4.6,78.18,96,73,63,0,3,7,Not Placed
+B.Sc_0397,B.Sc,Mathematics,6.6,62.97,88,20,64,4,0,3,Not Placed
+B.Sc_0398,B.Sc,Biotechnology,7.95,57.96,43,99,23,1,2,4,Not Placed
+B.Sc_0399,B.Sc,Computer Science,4.47,75.4,40,92,48,2,3,1,Not Placed
+B.Sc_0400,B.Sc,Chemistry,7.73,92.97,34,66,33,0,3,7,Not Placed
+B.Sc_0401,B.Sc,Chemistry,6.43,98.12,50,85,63,1,4,6,Not Placed
+B.Sc_0402,B.Sc,Mathematics,9.91,70.05,49,82,33,7,3,1,Placed
+B.Sc_0403,B.Sc,Physics,8.24,98.43,80,59,29,6,0,0,Not Placed
+B.Sc_0404,B.Sc,Computer Science,8.12,43.6,41,43,43,2,3,3,Not Placed
+B.Sc_0405,B.Sc,Chemistry,4.2,81.36,84,65,63,7,2,6,Not Placed
+B.Sc_0406,B.Sc,Mathematics,9.71,61.83,92,46,34,3,1,1,Placed
+B.Sc_0407,B.Sc,Physics,8.1,76.61,40,69,25,1,1,3,Not Placed
+B.Sc_0408,B.Sc,Mathematics,8.81,56.01,28,96,41,1,2,7,Not Placed
+B.Sc_0409,B.Sc,Computer Science,9.23,72.12,78,49,20,6,1,5,Placed
+B.Sc_0410,B.Sc,Mathematics,7.38,62.07,80,55,49,6,1,1,Not Placed
+B.Sc_0411,B.Sc,Chemistry,7.76,63.65,83,90,72,7,1,7,Placed
+B.Sc_0412,B.Sc,Biotechnology,5.27,77.73,41,80,89,4,0,3,Placed
+B.Sc_0413,B.Sc,Physics,5.3,94.26,30,43,88,6,2,6,Not Placed
+B.Sc_0414,B.Sc,Mathematics,9.91,44.31,66,27,26,2,3,2,Not Placed
+B.Sc_0415,B.Sc,Biotechnology,5.41,62.23,40,89,30,2,1,6,Not Placed
+B.Sc_0416,B.Sc,Computer Science,8.29,51.52,44,90,58,4,2,7,Placed
+B.Sc_0417,B.Sc,Chemistry,7.87,53.3,31,97,66,8,3,5,Not Placed
+B.Sc_0418,B.Sc,Physics,8.47,94.31,78,48,76,0,1,7,Not Placed
+B.Sc_0419,B.Sc,Physics,4.48,67.62,23,57,22,6,4,3,Not Placed
+B.Sc_0420,B.Sc,Biotechnology,6.7,62.95,37,64,30,3,3,6,Not Placed
+B.Sc_0421,B.Sc,Mathematics,4.86,47.28,40,48,41,6,3,0,Not Placed
+B.Sc_0422,B.Sc,Chemistry,4.01,84.09,98,73,85,8,3,3,Placed
+B.Sc_0423,B.Sc,Mathematics,6.35,54.1,93,33,70,2,3,0,Not Placed
+B.Sc_0424,B.Sc,Chemistry,9.36,54.38,58,93,53,8,4,2,Placed
+B.Sc_0425,B.Sc,Computer Science,5.61,59.27,99,84,88,7,1,1,Placed
+B.Sc_0426,B.Sc,Biotechnology,4.78,83.34,50,43,24,3,3,1,Not Placed
+B.Sc_0427,B.Sc,Biotechnology,6.39,83.04,29,60,62,6,0,3,Not Placed
+B.Sc_0428,B.Sc,Mathematics,4.89,57.11,90,78,50,1,3,7,Not Placed
+B.Sc_0429,B.Sc,Computer Science,9.28,86.31,72,64,58,0,1,7,Placed
+B.Sc_0430,B.Sc,Computer Science,6.15,90.9,79,72,96,1,0,1,Not Placed
+B.Sc_0431,B.Sc,Chemistry,5.58,90.31,25,83,37,8,4,0,Not Placed
+B.Sc_0432,B.Sc,Chemistry,6.48,83.64,82,20,68,1,1,0,Not Placed
+B.Sc_0433,B.Sc,Physics,6.91,65.41,67,73,98,3,1,0,Not Placed
+B.Sc_0434,B.Sc,Biotechnology,5.84,45.85,27,100,91,1,2,6,Not Placed
+B.Sc_0435,B.Sc,Computer Science,7.51,43.23,73,99,10,2,0,7,Not Placed
+B.Sc_0436,B.Sc,Biotechnology,7.68,95.81,89,57,56,2,1,4,Not Placed
+B.Sc_0437,B.Sc,Mathematics,8.58,77.97,50,99,31,0,1,5,Not Placed
+B.Sc_0438,B.Sc,Biotechnology,5.26,40.48,95,92,19,2,1,1,Not Placed
+B.Sc_0439,B.Sc,Biotechnology,9.77,46.21,94,81,15,3,4,2,Placed
+B.Sc_0440,B.Sc,Chemistry,9.85,47.23,31,36,76,5,2,3,Not Placed
+B.Sc_0441,B.Sc,Physics,6.95,79.64,86,99,87,0,2,6,Placed
+B.Sc_0442,B.Sc,Mathematics,5.14,74.68,75,93,27,0,4,4,Not Placed
+B.Sc_0443,B.Sc,Computer Science,5.94,54.64,38,45,47,8,1,7,Not Placed
+B.Sc_0444,B.Sc,Computer Science,8.36,52.7,27,77,97,6,4,2,Placed
+B.Sc_0445,B.Sc,Physics,5.2,64.61,21,48,66,1,1,0,Not Placed
+B.Sc_0446,B.Sc,Biotechnology,7.75,42.37,75,73,62,1,1,3,Not Placed
+B.Sc_0447,B.Sc,Physics,5.62,50.38,43,44,44,8,4,5,Not Placed
+B.Sc_0448,B.Sc,Biotechnology,5.95,48.61,96,50,36,3,2,6,Not Placed
+B.Sc_0449,B.Sc,Chemistry,6.98,40.13,51,34,84,1,1,6,Not Placed
+B.Sc_0450,B.Sc,Computer Science,4.65,57.94,88,63,25,6,0,6,Not Placed
+B.Sc_0451,B.Sc,Mathematics,9.63,65.55,89,50,26,8,2,6,Placed
+B.Sc_0452,B.Sc,Computer Science,5.67,89.47,37,51,94,8,3,5,Placed
+B.Sc_0453,B.Sc,Physics,9.15,42.97,29,30,48,2,2,4,Not Placed
+B.Sc_0454,B.Sc,Physics,5.76,41.93,29,82,11,3,0,1,Not Placed
+B.Sc_0455,B.Sc,Computer Science,4.12,54.02,85,57,95,4,1,1,Not Placed
+B.Sc_0456,B.Sc,Mathematics,6.5,55.63,68,40,97,7,2,6,Not Placed
+B.Sc_0457,B.Sc,Computer Science,9.94,52.24,52,75,50,5,3,1,Placed
+B.Sc_0458,B.Sc,Computer Science,6.46,65.12,33,61,88,3,0,7,Not Placed
+B.Sc_0459,B.Sc,Chemistry,9.57,45.26,44,79,69,3,0,2,Not Placed
+B.Sc_0460,B.Sc,Chemistry,8.12,64.96,23,26,39,0,3,4,Not Placed
+B.Sc_0461,B.Sc,Physics,5.27,63.93,80,27,78,0,3,6,Not Placed
+B.Sc_0462,B.Sc,Mathematics,7.21,48.08,59,21,70,5,4,0,Not Placed
+B.Sc_0463,B.Sc,Physics,6.43,67.88,43,75,92,0,4,4,Not Placed
+B.Sc_0464,B.Sc,Physics,9.22,94.04,90,79,20,2,2,1,Not Placed
+B.Sc_0465,B.Sc,Physics,5.73,67.21,29,87,52,0,3,1,Not Placed
+B.Sc_0466,B.Sc,Computer Science,4.81,58.0,84,97,33,1,4,0,Not Placed
+B.Sc_0467,B.Sc,Mathematics,6.47,61.07,57,92,83,8,0,1,Placed
+B.Sc_0468,B.Sc,Chemistry,7.44,49.52,80,47,87,3,4,1,Not Placed
+B.Sc_0469,B.Sc,Physics,8.44,56.37,34,27,14,1,3,5,Not Placed
+B.Sc_0470,B.Sc,Physics,8.12,65.31,85,45,40,2,0,2,Not Placed
+B.Sc_0471,B.Sc,Mathematics,8.77,78.83,89,64,80,8,0,0,Placed
+B.Sc_0472,B.Sc,Physics,9.06,44.67,51,30,61,3,4,7,Placed
+B.Sc_0473,B.Sc,Computer Science,7.59,82.62,73,92,96,2,3,0,Not Placed
+B.Sc_0474,B.Sc,Biotechnology,9.62,40.78,90,35,61,6,4,0,Placed
+B.Sc_0475,B.Sc,Computer Science,9.16,82.48,20,35,36,1,4,3,Not Placed
+B.Sc_0476,B.Sc,Computer Science,5.97,57.37,36,22,71,4,0,0,Not Placed
+B.Sc_0477,B.Sc,Mathematics,7.89,73.88,77,63,66,7,3,1,Placed
+B.Sc_0478,B.Sc,Biotechnology,5.55,56.03,75,76,67,2,0,0,Not Placed
+B.Sc_0479,B.Sc,Chemistry,4.92,42.03,40,51,11,3,2,2,Not Placed
+B.Sc_0480,B.Sc,Computer Science,6.07,66.56,55,63,77,1,3,4,Not Placed
+B.Sc_0481,B.Sc,Chemistry,4.3,47.65,27,24,87,7,3,1,Not Placed
+B.Sc_0482,B.Sc,Chemistry,9.66,53.94,30,82,16,0,0,3,Not Placed
+B.Sc_0483,B.Sc,Computer Science,5.0,90.52,22,51,30,8,4,1,Not Placed
+B.Sc_0484,B.Sc,Mathematics,4.99,46.97,70,85,50,5,0,5,Not Placed
+B.Sc_0485,B.Sc,Mathematics,9.07,93.59,83,83,79,6,4,0,Placed
+B.Sc_0486,B.Sc,Physics,8.07,79.27,94,81,20,2,0,7,Not Placed
+B.Sc_0487,B.Sc,Biotechnology,8.56,88.83,61,65,27,6,1,2,Placed
+B.Sc_0488,B.Sc,Chemistry,9.96,65.31,35,44,71,5,1,7,Placed
+B.Sc_0489,B.Sc,Mathematics,6.1,44.29,89,53,89,4,2,3,Placed
+B.Sc_0490,B.Sc,Chemistry,5.03,81.46,56,100,64,3,1,3,Not Placed
+B.Sc_0491,B.Sc,Chemistry,4.13,48.82,82,96,68,6,2,2,Placed
+B.Sc_0492,B.Sc,Chemistry,5.44,40.59,58,85,55,7,1,7,Placed
+B.Sc_0493,B.Sc,Biotechnology,5.98,95.46,37,42,86,0,3,1,Not Placed
+B.Sc_0494,B.Sc,Chemistry,8.82,56.96,35,67,87,2,2,1,Not Placed
+B.Sc_0495,B.Sc,Physics,8.17,61.49,93,83,37,3,1,3,Not Placed
+B.Sc_0496,B.Sc,Mathematics,7.54,89.45,73,91,93,6,4,6,Not Placed
+B.Sc_0497,B.Sc,Physics,4.91,96.92,52,54,63,7,4,4,Not Placed
+B.Sc_0498,B.Sc,Mathematics,6.91,91.01,58,93,99,4,0,2,Placed
+B.Sc_0499,B.Sc,Computer Science,8.48,69.1,68,70,37,3,0,3,Placed
+B.Sc_0500,B.Sc,Physics,7.23,91.51,92,49,56,4,0,2,Not Placed
+B.Sc_0501,B.Sc,Mathematics,6.83,48.89,75,36,60,0,4,7,Not Placed
+B.Sc_0502,B.Sc,Mathematics,7.9,68.65,94,68,79,2,4,3,Placed
+B.Sc_0503,B.Sc,Physics,5.87,82.16,38,64,55,0,4,1,Not Placed
+B.Sc_0504,B.Sc,Biotechnology,9.37,75.86,38,58,16,6,1,1,Not Placed
+B.Sc_0505,B.Sc,Mathematics,6.44,70.47,90,67,12,4,1,0,Not Placed
+B.Sc_0506,B.Sc,Biotechnology,8.07,55.95,67,93,84,6,1,2,Not Placed
+B.Sc_0507,B.Sc,Physics,5.68,83.79,79,86,43,8,0,6,Not Placed
+B.Sc_0508,B.Sc,Computer Science,9.74,75.32,90,81,14,8,3,2,Placed
+B.Sc_0509,B.Sc,Mathematics,9.88,61.65,37,56,70,3,4,3,Placed
+B.Sc_0510,B.Sc,Physics,4.51,89.13,41,95,69,0,4,1,Not Placed
+B.Sc_0511,B.Sc,Chemistry,4.87,55.63,77,22,39,2,1,0,Not Placed
+B.Sc_0512,B.Sc,Mathematics,6.0,95.64,37,76,44,1,3,1,Not Placed
+B.Sc_0513,B.Sc,Mathematics,8.05,62.71,27,24,22,6,4,4,Not Placed
+B.Sc_0514,B.Sc,Biotechnology,9.45,61.56,75,94,43,8,4,7,Placed
+B.Sc_0515,B.Sc,Biotechnology,5.7,49.25,37,39,11,7,1,7,Not Placed
+B.Sc_0516,B.Sc,Biotechnology,5.88,43.55,80,100,47,1,0,3,Not Placed
+B.Sc_0517,B.Sc,Biotechnology,6.57,42.81,55,30,79,5,3,2,Not Placed
+B.Sc_0518,B.Sc,Physics,7.43,45.92,59,26,49,7,0,2,Not Placed
+B.Sc_0519,B.Sc,Chemistry,7.95,63.09,78,44,34,8,2,7,Not Placed
+B.Sc_0520,B.Sc,Chemistry,4.46,85.22,98,63,18,0,1,5,Not Placed
+B.Sc_0521,B.Sc,Physics,5.56,74.96,73,49,75,0,3,5,Not Placed
+B.Sc_0522,B.Sc,Physics,6.78,99.33,70,34,56,8,4,5,Placed
+B.Sc_0523,B.Sc,Physics,4.83,90.33,75,75,34,8,4,5,Placed
+B.Sc_0524,B.Sc,Biotechnology,9.11,82.87,61,84,74,3,1,6,Placed
+B.Sc_0525,B.Sc,Chemistry,7.3,99.67,94,91,44,8,1,7,Placed
+B.Sc_0526,B.Sc,Computer Science,7.13,52.58,27,25,17,2,1,5,Not Placed
+B.Sc_0527,B.Sc,Physics,9.4,63.33,90,25,59,7,2,4,Placed
+B.Sc_0528,B.Sc,Computer Science,7.96,71.24,32,72,62,4,1,2,Not Placed
+B.Sc_0529,B.Sc,Biotechnology,9.03,74.48,65,50,89,3,3,6,Placed
+B.Sc_0530,B.Sc,Chemistry,6.99,76.94,40,20,47,7,1,0,Not Placed
+B.Sc_0531,B.Sc,Physics,9.8,47.46,72,37,78,8,2,3,Placed
+B.Sc_0532,B.Sc,Physics,9.46,58.16,30,81,55,2,4,5,Not Placed
+B.Sc_0533,B.Sc,Chemistry,8.81,70.83,59,44,93,0,2,3,Placed
+B.Sc_0534,B.Sc,Mathematics,9.67,92.75,41,81,28,4,2,4,Placed
+B.Sc_0535,B.Sc,Chemistry,5.75,44.48,74,59,21,0,1,1,Not Placed
+B.Sc_0536,B.Sc,Physics,8.07,56.8,20,98,24,3,1,7,Not Placed
+B.Sc_0537,B.Sc,Biotechnology,5.73,64.57,28,39,93,7,3,2,Not Placed
+B.Sc_0538,B.Sc,Mathematics,8.09,67.43,87,23,72,6,2,1,Not Placed
+B.Sc_0539,B.Sc,Physics,9.33,60.16,48,59,80,7,0,0,Not Placed
+B.Sc_0540,B.Sc,Mathematics,4.43,82.21,88,97,74,5,4,4,Placed
+B.Sc_0541,B.Sc,Computer Science,4.09,77.01,100,79,96,3,4,2,Not Placed
+B.Sc_0542,B.Sc,Mathematics,5.96,98.59,59,87,41,0,0,1,Not Placed
+B.Sc_0543,B.Sc,Biotechnology,4.85,57.79,41,53,22,6,4,0,Not Placed
+B.Sc_0544,B.Sc,Physics,8.64,54.58,59,33,83,3,1,6,Not Placed
+B.Sc_0545,B.Sc,Mathematics,5.56,89.63,64,30,48,2,3,5,Not Placed
+B.Sc_0546,B.Sc,Computer Science,8.9,93.28,68,46,37,7,0,0,Not Placed
+B.Sc_0547,B.Sc,Mathematics,6.14,44.07,29,20,75,2,0,6,Not Placed
+B.Sc_0548,B.Sc,Biotechnology,7.07,79.28,32,83,37,4,1,6,Not Placed
+B.Sc_0549,B.Sc,Physics,9.01,74.67,94,59,15,0,3,5,Not Placed
+B.Sc_0550,B.Sc,Mathematics,10.0,56.98,57,25,31,8,2,7,Placed
+B.Sc_0551,B.Sc,Mathematics,5.1,70.62,27,99,44,7,4,0,Not Placed
+B.Sc_0552,B.Sc,Physics,9.8,89.34,33,39,31,5,0,4,Not Placed
+B.Sc_0553,B.Sc,Chemistry,6.13,63.19,76,66,18,8,2,6,Placed
+B.Sc_0554,B.Sc,Biotechnology,7.07,99.77,23,20,79,0,4,4,Not Placed
+B.Sc_0555,B.Sc,Mathematics,4.95,47.4,50,79,80,2,4,4,Not Placed
+B.Sc_0556,B.Sc,Biotechnology,5.31,75.27,56,64,82,0,2,6,Not Placed
+B.Sc_0557,B.Sc,Mathematics,8.56,76.93,98,20,50,5,1,0,Not Placed
+B.Sc_0558,B.Sc,Chemistry,5.75,97.08,26,51,82,0,2,7,Not Placed
+B.Sc_0559,B.Sc,Chemistry,6.85,52.84,52,36,63,5,2,3,Not Placed
+B.Sc_0560,B.Sc,Chemistry,6.03,98.27,85,74,67,3,0,1,Not Placed
+B.Sc_0561,B.Sc,Physics,7.07,59.65,43,24,77,2,1,7,Not Placed
+B.Sc_0562,B.Sc,Mathematics,6.19,98.96,94,86,58,2,4,7,Placed
+B.Sc_0563,B.Sc,Chemistry,7.76,83.68,49,89,80,4,2,7,Placed
+B.Sc_0564,B.Sc,Mathematics,7.51,47.8,25,33,38,1,3,4,Not Placed
+B.Sc_0565,B.Sc,Physics,6.41,59.96,66,71,43,4,3,3,Not Placed
+B.Sc_0566,B.Sc,Chemistry,9.63,94.13,49,93,53,4,2,3,Placed
+B.Sc_0567,B.Sc,Physics,9.79,74.69,43,75,16,3,2,7,Not Placed
+B.Sc_0568,B.Sc,Chemistry,5.42,41.46,35,23,68,2,1,4,Not Placed
+B.Sc_0569,B.Sc,Biotechnology,8.07,44.93,77,38,27,0,2,6,Not Placed
+B.Sc_0570,B.Sc,Chemistry,6.09,59.78,23,75,97,7,2,3,Not Placed
+B.Sc_0571,B.Sc,Biotechnology,8.01,93.41,24,83,78,4,0,1,Not Placed
+B.Sc_0572,B.Sc,Chemistry,4.43,84.77,24,72,82,6,4,4,Not Placed
+B.Sc_0573,B.Sc,Chemistry,4.29,89.83,20,71,35,8,3,5,Not Placed
+B.Sc_0574,B.Sc,Chemistry,6.1,43.0,89,76,87,3,0,1,Placed
+B.Sc_0575,B.Sc,Biotechnology,4.05,71.88,87,71,56,5,1,5,Not Placed
+B.Sc_0576,B.Sc,Chemistry,9.34,96.48,32,70,14,3,3,1,Not Placed
+B.Sc_0577,B.Sc,Mathematics,8.04,73.75,81,63,77,2,4,0,Not Placed
+B.Sc_0578,B.Sc,Physics,8.06,85.09,87,64,28,0,4,5,Placed
+B.Sc_0579,B.Sc,Mathematics,8.88,71.29,96,81,68,7,1,7,Placed
+B.Sc_0580,B.Sc,Physics,4.36,69.26,80,90,44,7,3,5,Not Placed
+B.Sc_0581,B.Sc,Chemistry,6.43,74.17,84,60,34,1,3,5,Not Placed
+B.Sc_0582,B.Sc,Physics,8.58,44.19,23,42,78,4,0,1,Not Placed
+B.Sc_0583,B.Sc,Biotechnology,7.26,99.95,91,75,49,6,1,0,Placed
+B.Sc_0584,B.Sc,Biotechnology,5.64,41.18,58,79,100,6,0,4,Not Placed
+B.Sc_0585,B.Sc,Chemistry,9.9,71.62,96,50,36,5,2,2,Placed
+B.Sc_0586,B.Sc,Chemistry,9.18,76.55,42,94,89,5,2,0,Placed
+B.Sc_0587,B.Sc,Computer Science,8.99,41.26,59,73,19,1,0,7,Not Placed
+B.Sc_0588,B.Sc,Mathematics,5.65,55.61,80,50,41,8,3,3,Not Placed
+B.Sc_0589,B.Sc,Biotechnology,8.23,40.58,76,24,53,6,4,1,Placed
+B.Sc_0590,B.Sc,Physics,6.25,63.9,45,94,93,4,2,0,Not Placed
+B.Sc_0591,B.Sc,Physics,5.69,90.98,56,76,69,1,4,3,Not Placed
+B.Sc_0592,B.Sc,Chemistry,6.3,54.87,63,21,51,2,0,0,Not Placed
+B.Sc_0593,B.Sc,Chemistry,8.18,59.28,89,73,23,3,0,5,Not Placed
+B.Sc_0594,B.Sc,Physics,8.67,67.98,53,53,33,1,4,0,Not Placed
+B.Sc_0595,B.Sc,Physics,9.77,64.9,26,67,97,5,0,7,Placed
+B.Sc_0596,B.Sc,Mathematics,8.77,72.05,40,31,20,3,2,1,Not Placed
+B.Sc_0597,B.Sc,Chemistry,6.13,71.33,96,45,23,7,0,5,Placed
+B.Sc_0598,B.Sc,Chemistry,9.95,64.29,97,31,63,5,4,1,Placed
+B.Sc_0599,B.Sc,Physics,4.33,72.29,87,48,45,8,3,4,Not Placed
+B.Sc_0600,B.Sc,Chemistry,9.21,71.56,29,71,54,3,0,5,Not Placed
+B.Sc_0601,B.Sc,Physics,6.97,55.14,36,47,54,0,2,2,Not Placed
+B.Sc_0602,B.Sc,Physics,8.94,52.55,67,77,27,3,4,7,Not Placed
+B.Sc_0603,B.Sc,Physics,8.99,90.15,49,94,33,6,0,1,Not Placed
+B.Sc_0604,B.Sc,Computer Science,4.4,41.33,72,20,21,7,0,3,Not Placed
+B.Sc_0605,B.Sc,Computer Science,4.71,74.05,88,58,41,0,3,6,Not Placed
+B.Sc_0606,B.Sc,Mathematics,9.7,82.04,40,60,12,0,4,2,Not Placed
+B.Sc_0607,B.Sc,Mathematics,9.37,98.46,68,84,50,2,3,6,Placed
+B.Sc_0608,B.Sc,Mathematics,7.74,85.79,70,92,69,6,3,3,Placed
+B.Sc_0609,B.Sc,Mathematics,6.13,87.03,22,46,43,4,2,5,Not Placed
+B.Sc_0610,B.Sc,Chemistry,8.81,74.56,21,86,87,4,2,7,Placed
+B.Sc_0611,B.Sc,Chemistry,5.36,46.01,20,92,18,2,4,6,Not Placed
+B.Sc_0612,B.Sc,Chemistry,8.41,40.69,36,89,18,2,3,7,Not Placed
+B.Sc_0613,B.Sc,Biotechnology,7.36,82.8,59,81,33,5,1,5,Not Placed
+B.Sc_0614,B.Sc,Computer Science,8.49,66.54,47,32,38,3,1,0,Not Placed
+B.Sc_0615,B.Sc,Biotechnology,6.11,58.18,83,71,52,6,1,3,Not Placed
+B.Sc_0616,B.Sc,Physics,7.1,60.82,86,54,18,4,3,7,Not Placed
+B.Sc_0617,B.Sc,Chemistry,4.46,67.76,90,90,13,1,1,6,Not Placed
+B.Sc_0618,B.Sc,Biotechnology,5.52,94.6,72,25,33,7,1,2,Not Placed
+B.Sc_0619,B.Sc,Computer Science,7.28,44.79,77,98,46,6,3,1,Placed
+B.Sc_0620,B.Sc,Physics,5.52,94.7,85,97,61,0,4,7,Not Placed
+B.Sc_0621,B.Sc,Chemistry,8.49,48.88,21,45,72,0,2,7,Not Placed
+B.Sc_0622,B.Sc,Chemistry,6.66,52.06,65,87,59,5,3,2,Not Placed
+B.Sc_0623,B.Sc,Mathematics,8.3,83.59,70,37,67,6,0,0,Not Placed
+B.Sc_0624,B.Sc,Chemistry,8.6,98.07,74,31,26,8,3,3,Placed
+B.Sc_0625,B.Sc,Mathematics,8.73,49.19,39,20,18,7,4,1,Placed
+B.Sc_0626,B.Sc,Mathematics,8.96,58.76,77,31,53,3,0,5,Not Placed
+B.Sc_0627,B.Sc,Mathematics,6.2,43.89,25,91,42,2,3,1,Not Placed
+B.Sc_0628,B.Sc,Chemistry,4.95,90.63,79,42,74,6,2,1,Not Placed
+B.Sc_0629,B.Sc,Chemistry,4.91,93.03,39,28,66,0,1,1,Not Placed
+B.Sc_0630,B.Sc,Computer Science,5.79,56.99,32,36,35,5,0,3,Not Placed
+B.Sc_0631,B.Sc,Physics,6.09,42.39,69,25,39,1,1,5,Not Placed
+B.Sc_0632,B.Sc,Chemistry,6.18,52.15,30,93,21,8,3,4,Not Placed
+B.Sc_0633,B.Sc,Mathematics,5.12,44.52,68,92,67,8,0,5,Not Placed
+B.Sc_0634,B.Sc,Computer Science,8.06,59.97,37,51,92,4,3,5,Not Placed
+B.Sc_0635,B.Sc,Computer Science,6.55,62.09,36,58,68,6,4,0,Not Placed
+B.Sc_0636,B.Sc,Chemistry,9.62,78.52,62,92,13,7,2,2,Placed
+B.Sc_0637,B.Sc,Biotechnology,8.47,56.38,70,29,21,0,1,1,Not Placed
+B.Sc_0638,B.Sc,Chemistry,5.2,98.66,92,29,32,7,4,7,Not Placed
+B.Sc_0639,B.Sc,Biotechnology,9.16,52.76,99,83,49,5,1,1,Placed
+B.Sc_0640,B.Sc,Chemistry,8.57,74.36,71,71,43,5,0,3,Placed
+B.Sc_0641,B.Sc,Biotechnology,5.02,54.48,39,73,75,1,3,6,Not Placed
+B.Sc_0642,B.Sc,Mathematics,9.51,93.9,37,24,64,1,1,3,Placed
+B.Sc_0643,B.Sc,Computer Science,8.57,54.5,60,57,47,5,4,5,Not Placed
+B.Sc_0644,B.Sc,Computer Science,7.09,77.72,83,86,13,7,2,2,Not Placed
+B.Sc_0645,B.Sc,Chemistry,7.81,95.81,91,84,11,6,2,4,Placed
+B.Sc_0646,B.Sc,Physics,5.36,69.5,67,51,35,7,2,6,Not Placed
+B.Sc_0647,B.Sc,Biotechnology,4.85,82.47,82,20,30,3,0,2,Not Placed
+B.Sc_0648,B.Sc,Physics,5.75,94.21,61,65,69,3,3,5,Not Placed
+B.Sc_0649,B.Sc,Physics,4.98,44.09,37,70,50,4,0,4,Not Placed
+B.Sc_0650,B.Sc,Chemistry,6.23,77.68,21,72,34,4,4,0,Not Placed
+B.Sc_0651,B.Sc,Biotechnology,4.88,55.7,23,74,58,5,4,3,Not Placed
+B.Sc_0652,B.Sc,Mathematics,8.0,51.18,77,96,44,0,1,4,Placed
+B.Sc_0653,B.Sc,Chemistry,7.37,96.96,23,34,85,3,2,2,Not Placed
+B.Sc_0654,B.Sc,Mathematics,5.55,69.13,69,79,81,7,3,1,Not Placed
+B.Sc_0655,B.Sc,Chemistry,9.49,56.58,46,20,100,7,0,5,Not Placed
+B.Sc_0656,B.Sc,Computer Science,7.01,54.03,93,87,17,6,1,6,Placed
+B.Sc_0657,B.Sc,Biotechnology,5.55,61.09,54,60,57,6,3,0,Not Placed
+B.Sc_0658,B.Sc,Biotechnology,8.59,58.73,93,87,34,7,4,4,Placed
+B.Sc_0659,B.Sc,Physics,9.42,85.98,51,43,10,2,3,2,Not Placed
+B.Sc_0660,B.Sc,Physics,6.36,79.02,41,40,24,2,4,4,Not Placed
+B.Sc_0661,B.Sc,Chemistry,8.75,41.34,74,69,44,8,3,2,Placed
+B.Sc_0662,B.Sc,Physics,5.26,83.82,76,32,63,4,3,5,Not Placed
+B.Sc_0663,B.Sc,Computer Science,8.78,81.77,74,22,37,3,0,5,Not Placed
+B.Sc_0664,B.Sc,Biotechnology,8.26,71.58,36,76,40,0,1,0,Not Placed
+B.Sc_0665,B.Sc,Biotechnology,8.24,87.87,51,92,56,4,2,0,Placed
+B.Sc_0666,B.Sc,Biotechnology,9.39,57.17,55,95,68,6,2,5,Not Placed
+B.Sc_0667,B.Sc,Chemistry,9.95,63.11,83,77,11,6,0,7,Placed
+B.Sc_0668,B.Sc,Computer Science,8.88,78.9,100,25,28,8,2,0,Not Placed
+B.Sc_0669,B.Sc,Biotechnology,8.72,93.93,76,74,88,0,3,5,Placed
+B.Sc_0670,B.Sc,Computer Science,9.02,75.01,35,49,73,8,2,1,Not Placed
+B.Sc_0671,B.Sc,Mathematics,8.71,54.39,50,67,35,6,0,6,Placed
+B.Sc_0672,B.Sc,Physics,5.02,60.05,73,43,35,7,3,7,Not Placed
+B.Sc_0673,B.Sc,Computer Science,9.29,95.77,88,33,34,3,4,7,Placed
+B.Sc_0674,B.Sc,Computer Science,9.06,78.43,49,60,93,6,4,6,Placed
+B.Sc_0675,B.Sc,Biotechnology,4.66,90.58,98,76,33,2,1,0,Not Placed
+B.Sc_0676,B.Sc,Physics,6.14,77.88,30,67,55,2,3,2,Not Placed
+B.Sc_0677,B.Sc,Computer Science,8.68,94.15,36,69,49,3,1,3,Not Placed
+B.Sc_0678,B.Sc,Chemistry,6.14,87.56,82,80,100,0,1,0,Not Placed
+B.Sc_0679,B.Sc,Chemistry,5.18,85.03,35,36,99,2,2,3,Not Placed
+B.Sc_0680,B.Sc,Chemistry,5.71,49.33,91,85,32,4,1,5,Not Placed
+B.Sc_0681,B.Sc,Mathematics,5.1,76.6,62,31,62,3,3,6,Not Placed
+B.Sc_0682,B.Sc,Physics,6.98,42.89,63,58,24,4,1,7,Not Placed
+B.Sc_0683,B.Sc,Computer Science,6.48,87.96,20,99,51,7,2,4,Not Placed
+B.Sc_0684,B.Sc,Physics,4.83,72.98,58,92,91,6,1,5,Not Placed
+B.Sc_0685,B.Sc,Chemistry,5.93,57.59,60,61,42,6,1,5,Not Placed
+B.Sc_0686,B.Sc,Chemistry,9.57,98.96,33,45,43,3,2,7,Placed
+B.Sc_0687,B.Sc,Computer Science,6.39,90.1,41,90,42,5,4,6,Placed
+B.Sc_0688,B.Sc,Mathematics,5.12,88.8,87,98,21,2,3,4,Not Placed
+B.Sc_0689,B.Sc,Chemistry,9.98,81.85,63,78,33,0,0,3,Placed
+B.Sc_0690,B.Sc,Computer Science,7.22,89.9,20,50,31,1,3,2,Not Placed
+B.Sc_0691,B.Sc,Computer Science,9.02,90.96,20,21,75,0,0,5,Not Placed
+B.Sc_0692,B.Sc,Mathematics,8.97,75.3,36,89,88,5,0,1,Placed
+B.Sc_0693,B.Sc,Biotechnology,4.2,62.51,29,87,21,1,4,4,Not Placed
+B.Sc_0694,B.Sc,Mathematics,8.61,83.57,63,61,19,8,1,0,Not Placed
+B.Sc_0695,B.Sc,Physics,8.58,63.97,32,83,87,7,1,4,Placed
+B.Sc_0696,B.Sc,Mathematics,8.16,84.23,89,76,54,7,4,5,Placed
+B.Sc_0697,B.Sc,Computer Science,7.08,44.34,98,30,36,6,0,1,Not Placed
+B.Sc_0698,B.Sc,Physics,4.17,80.61,81,84,80,2,1,7,Not Placed
+B.Sc_0699,B.Sc,Computer Science,8.54,78.46,76,67,26,3,0,0,Not Placed
+B.Sc_0700,B.Sc,Mathematics,9.99,60.14,92,63,71,6,1,3,Placed
+B.Sc_0701,B.Sc,Chemistry,4.56,77.2,43,56,38,3,1,1,Not Placed
+B.Sc_0702,B.Sc,Biotechnology,8.29,50.3,23,70,14,6,0,4,Not Placed
+B.Sc_0703,B.Sc,Chemistry,8.04,65.25,71,71,16,3,4,6,Not Placed
+B.Sc_0704,B.Sc,Chemistry,7.99,81.56,80,82,59,5,3,6,Placed
+B.Sc_0705,B.Sc,Computer Science,7.05,64.42,58,31,72,6,0,3,Not Placed
+B.Sc_0706,B.Sc,Computer Science,5.93,90.54,48,24,13,2,3,1,Not Placed
+B.Sc_0707,B.Sc,Biotechnology,8.54,56.34,76,81,68,1,2,5,Not Placed
+B.Sc_0708,B.Sc,Mathematics,4.03,48.08,82,68,81,4,0,2,Not Placed
+B.Sc_0709,B.Sc,Chemistry,7.96,93.61,72,89,66,2,3,0,Not Placed
+B.Sc_0710,B.Sc,Chemistry,8.94,45.68,60,21,16,8,0,2,Placed
+B.Sc_0711,B.Sc,Chemistry,4.46,44.06,94,29,70,6,2,3,Not Placed
+B.Sc_0712,B.Sc,Computer Science,7.8,42.23,77,21,64,1,0,3,Not Placed
+B.Sc_0713,B.Sc,Chemistry,4.17,69.38,94,34,23,6,0,0,Not Placed
+B.Sc_0714,B.Sc,Chemistry,5.9,48.18,25,44,26,6,0,7,Not Placed
+B.Sc_0715,B.Sc,Chemistry,8.55,87.7,74,60,71,0,2,5,Not Placed
+B.Sc_0716,B.Sc,Computer Science,8.0,46.82,58,76,63,0,1,2,Not Placed
+B.Sc_0717,B.Sc,Computer Science,4.45,70.42,86,76,45,8,0,2,Not Placed
+B.Sc_0718,B.Sc,Biotechnology,8.71,47.79,52,85,32,1,0,3,Not Placed
+B.Sc_0719,B.Sc,Chemistry,5.8,82.22,49,23,73,0,3,7,Not Placed
+B.Sc_0720,B.Sc,Physics,7.07,58.17,35,31,85,1,3,6,Not Placed
+B.Sc_0721,B.Sc,Mathematics,7.8,62.79,66,57,72,2,0,0,Not Placed
+B.Sc_0722,B.Sc,Biotechnology,6.7,51.0,67,45,70,6,0,1,Not Placed
+B.Sc_0723,B.Sc,Physics,5.59,98.02,22,78,82,4,3,7,Not Placed
+B.Sc_0724,B.Sc,Computer Science,8.26,80.53,84,89,84,1,0,7,Placed
+B.Sc_0725,B.Sc,Mathematics,9.45,95.45,29,96,10,2,4,7,Placed
+B.Sc_0726,B.Sc,Physics,8.28,63.78,63,84,66,7,4,3,Placed
+B.Sc_0727,B.Sc,Chemistry,9.45,68.97,45,28,60,7,4,5,Placed
+B.Sc_0728,B.Sc,Biotechnology,4.74,54.32,94,75,66,4,1,6,Not Placed
+B.Sc_0729,B.Sc,Chemistry,4.92,69.89,53,72,55,8,4,0,Not Placed
+B.Sc_0730,B.Sc,Computer Science,4.13,47.77,48,100,92,3,4,4,Not Placed
+B.Sc_0731,B.Sc,Physics,8.66,94.64,75,71,34,0,0,2,Not Placed
+B.Sc_0732,B.Sc,Chemistry,7.21,64.08,42,97,26,4,2,7,Placed
+B.Sc_0733,B.Sc,Biotechnology,7.48,82.33,83,55,74,2,2,1,Placed
+B.Sc_0734,B.Sc,Biotechnology,5.31,58.71,79,83,59,3,0,3,Not Placed
+B.Sc_0735,B.Sc,Biotechnology,7.17,98.3,29,44,27,0,3,6,Not Placed
+B.Sc_0736,B.Sc,Mathematics,9.19,50.73,67,99,29,0,2,3,Not Placed
+B.Sc_0737,B.Sc,Chemistry,5.89,76.71,40,66,44,5,3,4,Not Placed
+B.Sc_0738,B.Sc,Physics,9.47,49.13,59,55,37,2,1,5,Not Placed
+B.Sc_0739,B.Sc,Mathematics,7.04,97.39,21,92,44,0,3,6,Not Placed
+B.Sc_0740,B.Sc,Physics,8.83,83.36,69,33,15,4,1,7,Placed
+B.Sc_0741,B.Sc,Chemistry,7.53,91.96,33,42,94,8,2,5,Placed
+B.Sc_0742,B.Sc,Mathematics,8.89,45.18,96,28,37,6,2,1,Placed
+B.Sc_0743,B.Sc,Biotechnology,8.22,73.82,78,62,16,0,3,1,Not Placed
+B.Sc_0744,B.Sc,Biotechnology,4.04,85.5,88,24,26,7,0,3,Not Placed
+B.Sc_0745,B.Sc,Computer Science,5.0,56.97,77,69,76,4,3,6,Not Placed
+B.Sc_0746,B.Sc,Mathematics,9.38,59.0,68,95,26,4,1,1,Not Placed
+B.Sc_0747,B.Sc,Computer Science,5.13,83.5,24,45,68,4,1,2,Not Placed
+B.Sc_0748,B.Sc,Biotechnology,4.1,43.63,97,47,51,3,0,7,Not Placed
+B.Sc_0749,B.Sc,Mathematics,8.67,92.29,41,83,86,3,2,6,Placed
+B.Sc_0750,B.Sc,Computer Science,9.79,63.0,34,95,49,8,3,1,Placed
+B.Sc_0751,B.Sc,Mathematics,5.0,85.17,40,44,82,7,4,5,Not Placed
+B.Sc_0752,B.Sc,Physics,5.5,91.99,46,21,37,4,1,7,Not Placed
+B.Sc_0753,B.Sc,Biotechnology,7.29,75.39,84,84,97,2,2,2,Not Placed
+B.Sc_0754,B.Sc,Physics,6.01,87.89,52,44,61,0,2,2,Not Placed
+B.Sc_0755,B.Sc,Physics,4.56,46.86,78,32,71,2,4,7,Not Placed
+B.Sc_0756,B.Sc,Biotechnology,5.53,91.44,64,81,39,4,1,7,Not Placed
+B.Sc_0757,B.Sc,Mathematics,9.84,67.43,83,74,76,8,2,5,Placed
+B.Sc_0758,B.Sc,Physics,4.61,42.15,82,41,52,1,4,5,Not Placed
+B.Sc_0759,B.Sc,Computer Science,8.88,68.71,23,33,24,3,3,0,Not Placed
+B.Sc_0760,B.Sc,Biotechnology,5.0,79.96,25,94,18,3,3,2,Not Placed
+B.Sc_0761,B.Sc,Biotechnology,5.07,96.8,56,55,26,4,0,3,Not Placed
+B.Sc_0762,B.Sc,Chemistry,5.06,72.62,70,28,29,6,2,4,Not Placed
+B.Sc_0763,B.Sc,Biotechnology,4.94,83.08,92,98,94,0,4,4,Not Placed
+B.Sc_0764,B.Sc,Physics,6.92,66.33,57,65,78,4,4,1,Not Placed
+B.Sc_0765,B.Sc,Physics,6.96,80.39,77,57,10,4,0,5,Not Placed
+B.Sc_0766,B.Sc,Mathematics,5.12,59.24,35,27,32,8,4,1,Not Placed
+B.Sc_0767,B.Sc,Biotechnology,4.42,99.33,34,34,32,6,0,0,Not Placed
+B.Sc_0768,B.Sc,Computer Science,8.77,68.92,32,28,71,8,2,2,Not Placed
+B.Sc_0769,B.Sc,Physics,5.81,44.63,79,20,66,0,1,3,Not Placed
+B.Sc_0770,B.Sc,Biotechnology,4.55,64.84,89,67,63,3,1,6,Not Placed
+B.Sc_0771,B.Sc,Physics,7.49,60.02,48,76,42,4,1,5,Not Placed
+B.Sc_0772,B.Sc,Biotechnology,6.34,44.62,21,88,83,3,4,1,Not Placed
+B.Sc_0773,B.Sc,Physics,8.56,46.44,44,57,46,4,1,2,Placed
+B.Sc_0774,B.Sc,Computer Science,6.74,67.67,92,31,23,2,2,3,Not Placed
+B.Sc_0775,B.Sc,Physics,5.01,81.08,67,82,18,5,4,7,Not Placed
+B.Sc_0776,B.Sc,Physics,6.07,51.15,33,44,55,7,1,6,Not Placed
+B.Sc_0777,B.Sc,Computer Science,5.26,89.09,35,41,45,2,1,3,Not Placed
+B.Sc_0778,B.Sc,Physics,9.74,42.85,33,100,41,3,4,1,Placed
+B.Sc_0779,B.Sc,Computer Science,7.15,66.83,52,20,73,4,1,3,Not Placed
+B.Sc_0780,B.Sc,Computer Science,7.54,56.92,80,43,52,4,3,0,Not Placed
+B.Sc_0781,B.Sc,Computer Science,6.64,88.72,25,38,85,0,4,0,Not Placed
+B.Sc_0782,B.Sc,Chemistry,6.87,84.2,50,47,73,4,2,4,Placed
+B.Sc_0783,B.Sc,Computer Science,9.29,96.76,55,76,79,3,0,5,Placed
+B.Sc_0784,B.Sc,Computer Science,9.96,79.78,32,22,49,3,2,6,Placed
+B.Sc_0785,B.Sc,Physics,6.24,58.76,91,97,81,6,1,2,Not Placed
+B.Sc_0786,B.Sc,Chemistry,4.05,53.46,71,91,77,3,1,2,Not Placed
+B.Sc_0787,B.Sc,Mathematics,8.24,97.18,85,92,65,5,3,7,Placed
+B.Sc_0788,B.Sc,Mathematics,6.72,99.9,67,88,17,1,2,1,Not Placed
+B.Sc_0789,B.Sc,Computer Science,4.32,84.94,82,66,78,6,2,3,Not Placed
+B.Sc_0790,B.Sc,Mathematics,6.54,99.21,77,51,97,2,1,4,Placed
+B.Sc_0791,B.Sc,Computer Science,8.73,80.55,92,38,16,0,0,7,Not Placed
+B.Sc_0792,B.Sc,Mathematics,7.88,55.45,47,42,39,6,2,0,Not Placed
+B.Sc_0793,B.Sc,Mathematics,9.44,65.27,59,65,71,0,3,6,Placed
+B.Sc_0794,B.Sc,Computer Science,6.85,91.59,57,22,25,5,0,0,Not Placed
+B.Sc_0795,B.Sc,Biotechnology,6.93,64.0,95,67,17,8,3,5,Not Placed
+B.Sc_0796,B.Sc,Mathematics,7.62,84.36,86,35,22,0,0,3,Not Placed
+B.Sc_0797,B.Sc,Computer Science,5.67,53.78,41,22,45,0,1,3,Not Placed
+B.Sc_0798,B.Sc,Physics,4.35,46.8,98,71,57,4,3,6,Not Placed
+B.Sc_0799,B.Sc,Chemistry,6.42,69.75,25,80,15,5,1,6,Not Placed
+B.Sc_0800,B.Sc,Physics,6.57,68.12,97,79,67,2,1,1,Not Placed
+B.Sc_0801,B.Sc,Biotechnology,5.91,42.28,27,58,53,6,0,4,Not Placed
+B.Sc_0802,B.Sc,Chemistry,5.67,84.92,98,38,37,6,3,0,Not Placed
+B.Sc_0803,B.Sc,Physics,4.7,64.39,28,42,16,2,4,2,Not Placed
+B.Sc_0804,B.Sc,Computer Science,8.73,56.07,60,47,99,5,1,3,Placed
+B.Sc_0805,B.Sc,Computer Science,4.55,80.03,31,35,80,0,4,6,Placed
+B.Sc_0806,B.Sc,Mathematics,7.56,59.97,40,97,23,3,3,5,Not Placed
+B.Sc_0807,B.Sc,Physics,6.35,67.79,64,27,71,3,4,7,Not Placed
+B.Sc_0808,B.Sc,Biotechnology,7.63,40.59,93,46,22,8,0,6,Not Placed
+B.Sc_0809,B.Sc,Chemistry,9.08,46.13,70,77,67,4,4,6,Placed
+B.Sc_0810,B.Sc,Chemistry,7.06,67.34,64,49,57,2,3,6,Not Placed
+B.Sc_0811,B.Sc,Chemistry,8.19,40.87,75,77,66,0,2,6,Placed
+B.Sc_0812,B.Sc,Chemistry,6.67,64.27,23,81,93,7,0,7,Not Placed
+B.Sc_0813,B.Sc,Physics,5.25,76.42,26,24,46,0,4,6,Not Placed
+B.Sc_0814,B.Sc,Computer Science,6.84,57.84,58,43,80,4,4,0,Not Placed
+B.Sc_0815,B.Sc,Chemistry,8.43,48.45,71,45,24,2,0,2,Not Placed
+B.Sc_0816,B.Sc,Biotechnology,8.99,76.73,76,30,28,8,0,7,Placed
+B.Sc_0817,B.Sc,Biotechnology,6.04,83.98,74,38,83,8,2,2,Not Placed
+B.Sc_0818,B.Sc,Chemistry,7.26,43.25,49,54,68,8,0,6,Not Placed
+B.Sc_0819,B.Sc,Chemistry,8.4,71.07,84,33,25,6,0,0,Placed
+B.Sc_0820,B.Sc,Physics,6.33,82.84,40,24,80,0,1,7,Not Placed
+B.Sc_0821,B.Sc,Biotechnology,5.88,79.02,44,46,60,6,1,3,Not Placed
+B.Sc_0822,B.Sc,Chemistry,8.03,98.02,100,41,67,5,3,6,Placed
+B.Sc_0823,B.Sc,Computer Science,6.1,84.99,99,58,69,3,0,1,Not Placed
+B.Sc_0824,B.Sc,Physics,4.25,57.69,21,40,18,7,0,6,Not Placed
+B.Sc_0825,B.Sc,Chemistry,5.98,51.36,21,95,86,2,2,1,Not Placed
+B.Sc_0826,B.Sc,Computer Science,8.47,59.71,38,81,73,5,2,6,Placed
+B.Sc_0827,B.Sc,Physics,6.7,95.73,57,57,74,2,3,4,Not Placed
+B.Sc_0828,B.Sc,Computer Science,9.19,63.83,98,25,82,3,1,0,Placed
+B.Sc_0829,B.Sc,Mathematics,7.72,75.84,41,66,89,1,0,2,Not Placed
+B.Sc_0830,B.Sc,Computer Science,5.36,81.98,42,76,98,7,0,3,Not Placed
+B.Sc_0831,B.Sc,Biotechnology,9.86,60.08,100,94,46,5,4,7,Placed
+B.Sc_0832,B.Sc,Chemistry,8.01,73.14,79,73,81,4,4,1,Placed
+B.Sc_0833,B.Sc,Physics,8.9,79.02,72,34,88,7,0,5,Not Placed
+B.Sc_0834,B.Sc,Mathematics,9.85,72.65,97,84,86,0,3,7,Placed
+B.Sc_0835,B.Sc,Chemistry,8.38,52.78,57,76,60,8,4,4,Placed
+B.Sc_0836,B.Sc,Chemistry,5.72,78.23,95,61,15,2,1,7,Not Placed
+B.Sc_0837,B.Sc,Biotechnology,7.61,98.35,77,76,51,7,3,4,Not Placed
+B.Sc_0838,B.Sc,Biotechnology,5.42,55.95,26,63,23,2,3,5,Not Placed
+B.Sc_0839,B.Sc,Mathematics,7.5,55.46,21,97,60,6,2,3,Not Placed
+B.Sc_0840,B.Sc,Chemistry,7.47,62.3,71,33,68,3,3,2,Not Placed
+B.Sc_0841,B.Sc,Biotechnology,5.36,57.14,25,76,67,7,3,3,Not Placed
+B.Sc_0842,B.Sc,Mathematics,6.47,82.57,91,73,55,8,4,5,Placed
+B.Sc_0843,B.Sc,Computer Science,4.17,86.26,49,94,58,2,0,0,Not Placed
+B.Sc_0844,B.Sc,Chemistry,7.17,61.2,70,34,21,1,1,7,Not Placed
+B.Sc_0845,B.Sc,Mathematics,6.91,40.72,23,69,34,7,3,2,Not Placed
+B.Sc_0846,B.Sc,Biotechnology,4.77,94.58,100,26,82,2,0,2,Not Placed
+B.Sc_0847,B.Sc,Computer Science,6.97,58.93,60,74,96,3,2,2,Not Placed
+B.Sc_0848,B.Sc,Computer Science,8.68,85.67,41,35,22,7,4,3,Not Placed
+B.Sc_0849,B.Sc,Biotechnology,7.84,45.38,36,35,10,4,4,2,Not Placed
+B.Sc_0850,B.Sc,Chemistry,8.62,84.63,32,84,54,2,4,1,Placed
+B.Sc_0851,B.Sc,Computer Science,4.11,84.64,41,56,94,8,4,1,Not Placed
+B.Sc_0852,B.Sc,Chemistry,5.7,99.3,95,94,61,2,4,6,Not Placed
+B.Sc_0853,B.Sc,Chemistry,4.11,83.41,25,68,81,4,1,7,Not Placed
+B.Sc_0854,B.Sc,Chemistry,4.11,40.37,83,35,19,0,4,3,Not Placed
+B.Sc_0855,B.Sc,Computer Science,8.63,62.64,100,29,22,1,2,7,Not Placed
+B.Sc_0856,B.Sc,Biotechnology,9.2,90.68,89,89,70,4,2,1,Placed
+B.Sc_0857,B.Sc,Computer Science,6.92,89.0,62,24,59,7,0,2,Not Placed
+B.Sc_0858,B.Sc,Computer Science,9.86,59.78,91,35,100,1,3,6,Placed
+B.Sc_0859,B.Sc,Computer Science,4.95,54.44,76,70,27,0,2,0,Not Placed
+B.Sc_0860,B.Sc,Physics,7.46,59.55,49,78,96,6,1,1,Not Placed
+B.Sc_0861,B.Sc,Computer Science,8.14,78.99,100,54,98,0,2,7,Placed
+B.Sc_0862,B.Sc,Computer Science,4.89,79.87,76,29,31,3,2,3,Not Placed
+B.Sc_0863,B.Sc,Biotechnology,4.18,99.38,20,53,44,6,3,3,Not Placed
+B.Sc_0864,B.Sc,Biotechnology,7.56,80.3,48,74,54,3,3,7,Not Placed
+B.Sc_0865,B.Sc,Computer Science,7.29,75.04,34,58,78,6,0,3,Not Placed
+B.Sc_0866,B.Sc,Biotechnology,9.64,57.91,42,79,89,2,1,5,Placed
+B.Sc_0867,B.Sc,Biotechnology,4.9,75.89,58,37,31,3,0,4,Not Placed
+B.Sc_0868,B.Sc,Biotechnology,6.17,61.05,65,75,58,8,1,0,Not Placed
+B.Sc_0869,B.Sc,Physics,8.81,52.34,29,82,80,0,1,4,Not Placed
+B.Sc_0870,B.Sc,Mathematics,4.48,77.75,78,50,78,4,1,5,Not Placed
+B.Sc_0871,B.Sc,Physics,4.4,78.35,62,40,54,3,2,1,Not Placed
+B.Sc_0872,B.Sc,Chemistry,8.28,88.92,69,58,95,3,0,1,Not Placed
+B.Sc_0873,B.Sc,Computer Science,7.04,49.83,41,59,71,2,0,3,Not Placed
+B.Sc_0874,B.Sc,Computer Science,8.84,93.82,36,72,61,0,3,6,Placed
+B.Sc_0875,B.Sc,Computer Science,5.83,66.92,27,88,42,8,0,6,Not Placed
+B.Sc_0876,B.Sc,Physics,4.45,49.22,58,76,73,5,1,1,Not Placed
+B.Sc_0877,B.Sc,Chemistry,6.57,64.66,47,72,55,6,3,1,Not Placed
+B.Sc_0878,B.Sc,Biotechnology,8.32,77.48,35,93,56,4,3,1,Placed
+B.Sc_0879,B.Sc,Mathematics,6.23,56.88,73,79,51,4,3,2,Not Placed
+B.Sc_0880,B.Sc,Computer Science,6.29,67.98,61,32,23,2,4,2,Not Placed
+B.Sc_0881,B.Sc,Chemistry,8.78,50.95,64,77,48,1,4,5,Placed
+B.Sc_0882,B.Sc,Mathematics,4.94,98.14,93,86,20,5,0,0,Not Placed
+B.Sc_0883,B.Sc,Computer Science,4.32,50.25,79,38,68,3,3,1,Not Placed
+B.Sc_0884,B.Sc,Computer Science,8.53,56.01,85,82,40,8,2,4,Not Placed
+B.Sc_0885,B.Sc,Computer Science,7.93,46.63,72,83,100,2,0,3,Not Placed
+B.Sc_0886,B.Sc,Mathematics,6.27,56.05,78,28,78,4,1,5,Not Placed
+B.Sc_0887,B.Sc,Biotechnology,7.36,92.87,23,47,81,2,1,0,Not Placed
+B.Sc_0888,B.Sc,Physics,4.36,98.33,92,59,37,4,3,4,Not Placed
+B.Sc_0889,B.Sc,Chemistry,5.12,79.25,71,25,68,4,3,6,Not Placed
+B.Sc_0890,B.Sc,Mathematics,9.17,79.12,41,99,88,1,4,5,Placed
+B.Sc_0891,B.Sc,Physics,9.58,84.55,23,84,19,2,1,0,Not Placed
+B.Sc_0892,B.Sc,Biotechnology,7.6,68.76,30,63,69,6,4,5,Placed
+B.Sc_0893,B.Sc,Mathematics,8.01,70.53,42,56,99,1,2,1,Not Placed
+B.Sc_0894,B.Sc,Biotechnology,8.79,79.23,60,82,81,1,1,2,Placed
+B.Sc_0895,B.Sc,Mathematics,5.97,48.16,42,79,90,5,4,4,Placed
+B.Sc_0896,B.Sc,Biotechnology,8.69,89.38,20,96,74,4,3,5,Placed
+B.Sc_0897,B.Sc,Biotechnology,4.25,66.52,53,53,39,4,3,1,Not Placed
+B.Sc_0898,B.Sc,Physics,7.71,41.12,27,78,44,5,3,6,Not Placed
+B.Sc_0899,B.Sc,Mathematics,8.62,74.72,70,47,65,2,0,5,Not Placed
+B.Sc_0900,B.Sc,Chemistry,7.07,74.67,86,55,58,1,3,4,Not Placed
+B.Sc_0901,B.Sc,Mathematics,6.24,57.72,92,42,18,3,0,7,Not Placed
+B.Sc_0902,B.Sc,Physics,8.74,65.92,52,49,14,1,0,1,Not Placed
+B.Sc_0903,B.Sc,Computer Science,4.17,61.91,64,71,75,4,3,2,Not Placed
+B.Sc_0904,B.Sc,Physics,7.87,59.0,33,53,48,8,0,3,Not Placed
+B.Sc_0905,B.Sc,Chemistry,7.66,88.17,63,37,46,6,3,4,Not Placed
+B.Sc_0906,B.Sc,Mathematics,7.81,52.8,96,71,93,5,0,1,Placed
+B.Sc_0907,B.Sc,Physics,7.09,97.79,49,97,56,3,0,7,Not Placed
+B.Sc_0908,B.Sc,Physics,4.18,94.81,44,59,26,6,0,0,Not Placed
+B.Sc_0909,B.Sc,Mathematics,5.95,42.1,49,56,16,6,1,1,Not Placed
+B.Sc_0910,B.Sc,Chemistry,9.49,99.74,52,67,53,2,1,3,Not Placed
+B.Sc_0911,B.Sc,Biotechnology,6.6,76.48,74,32,48,8,1,2,Not Placed
+B.Sc_0912,B.Sc,Biotechnology,4.79,78.85,92,65,53,2,1,4,Not Placed
+B.Sc_0913,B.Sc,Biotechnology,8.14,94.78,86,35,66,8,0,3,Placed
+B.Sc_0914,B.Sc,Computer Science,9.6,97.3,74,57,11,8,4,1,Placed
+B.Sc_0915,B.Sc,Chemistry,4.48,97.31,74,80,59,6,3,3,Not Placed
+B.Sc_0916,B.Sc,Mathematics,9.97,58.3,62,65,45,1,0,5,Not Placed
+B.Sc_0917,B.Sc,Mathematics,9.52,95.91,95,37,47,5,3,3,Placed
+B.Sc_0918,B.Sc,Computer Science,8.81,56.59,21,68,82,6,2,6,Placed
+B.Sc_0919,B.Sc,Computer Science,9.62,64.32,76,66,27,3,0,6,Not Placed
+B.Sc_0920,B.Sc,Computer Science,4.0,55.5,65,33,22,0,1,0,Not Placed
+B.Sc_0921,B.Sc,Chemistry,5.25,73.22,57,45,15,1,0,1,Not Placed
+B.Sc_0922,B.Sc,Biotechnology,9.0,76.26,92,89,42,0,4,6,Placed
+B.Sc_0923,B.Sc,Chemistry,9.94,60.88,40,98,53,5,2,7,Placed
+B.Sc_0924,B.Sc,Chemistry,4.1,87.78,74,22,50,6,2,6,Not Placed
+B.Sc_0925,B.Sc,Chemistry,5.7,99.6,58,79,78,3,2,1,Not Placed
+B.Sc_0926,B.Sc,Biotechnology,8.62,77.49,44,96,74,3,3,1,Placed
+B.Sc_0927,B.Sc,Mathematics,8.32,64.37,34,36,38,4,2,7,Not Placed
+B.Sc_0928,B.Sc,Chemistry,8.89,93.63,24,49,54,7,4,1,Not Placed
+B.Sc_0929,B.Sc,Biotechnology,6.17,42.58,75,59,65,5,2,6,Not Placed
+B.Sc_0930,B.Sc,Computer Science,6.63,50.3,82,45,74,1,4,5,Placed
+B.Sc_0931,B.Sc,Computer Science,7.01,72.11,37,31,100,7,0,5,Not Placed
+B.Sc_0932,B.Sc,Chemistry,5.72,62.26,54,96,18,0,2,1,Not Placed
+B.Sc_0933,B.Sc,Physics,6.41,60.15,29,38,59,8,3,7,Not Placed
+B.Sc_0934,B.Sc,Computer Science,5.2,84.22,48,70,45,8,2,2,Not Placed
+B.Sc_0935,B.Sc,Mathematics,5.67,83.05,66,27,67,0,1,1,Not Placed
+B.Sc_0936,B.Sc,Mathematics,5.16,69.99,45,88,92,6,3,3,Not Placed
+B.Sc_0937,B.Sc,Physics,8.19,50.25,95,86,77,1,1,2,Not Placed
+B.Sc_0938,B.Sc,Physics,4.27,87.81,62,46,57,4,1,2,Not Placed
+B.Sc_0939,B.Sc,Biotechnology,7.79,95.34,35,33,48,6,3,3,Not Placed
+B.Sc_0940,B.Sc,Chemistry,4.43,58.36,92,63,85,5,4,3,Not Placed
+B.Sc_0941,B.Sc,Chemistry,4.84,70.79,31,24,87,3,3,0,Not Placed
+B.Sc_0942,B.Sc,Biotechnology,5.83,96.06,30,88,73,5,3,7,Placed
+B.Sc_0943,B.Sc,Chemistry,6.86,95.17,81,74,96,1,2,2,Not Placed
+B.Sc_0944,B.Sc,Physics,8.89,46.61,47,58,63,3,2,2,Not Placed
+B.Sc_0945,B.Sc,Physics,6.75,59.32,23,83,57,5,2,6,Not Placed
+B.Sc_0946,B.Sc,Physics,7.18,84.13,59,78,54,6,3,4,Not Placed
+B.Sc_0947,B.Sc,Biotechnology,9.78,91.16,69,40,34,3,4,2,Placed
+B.Sc_0948,B.Sc,Biotechnology,5.48,55.49,77,45,99,1,2,7,Not Placed
+B.Sc_0949,B.Sc,Computer Science,9.53,89.66,99,50,21,0,4,7,Placed
+B.Sc_0950,B.Sc,Physics,9.39,56.75,68,57,65,1,0,1,Placed
+B.Sc_0951,B.Sc,Chemistry,9.83,96.19,75,55,33,5,2,0,Placed
+B.Sc_0952,B.Sc,Mathematics,7.02,99.6,50,93,15,0,4,5,Not Placed
+B.Sc_0953,B.Sc,Mathematics,8.98,43.14,45,23,46,4,2,3,Not Placed
+B.Sc_0954,B.Sc,Biotechnology,9.19,97.57,75,49,14,5,1,3,Not Placed
+B.Sc_0955,B.Sc,Mathematics,8.06,71.3,63,75,13,2,1,5,Not Placed
+B.Sc_0956,B.Sc,Biotechnology,5.19,46.61,76,57,30,2,3,1,Not Placed
+B.Sc_0957,B.Sc,Chemistry,9.28,65.09,23,26,12,8,1,0,Not Placed
+B.Sc_0958,B.Sc,Mathematics,4.72,41.07,99,82,97,3,2,1,Not Placed
+B.Sc_0959,B.Sc,Chemistry,6.64,71.42,28,46,80,4,2,4,Not Placed
+B.Sc_0960,B.Sc,Physics,4.47,82.61,37,25,51,3,3,2,Not Placed
+B.Sc_0961,B.Sc,Computer Science,9.59,46.04,74,38,30,3,4,7,Placed
+B.Sc_0962,B.Sc,Chemistry,7.2,69.56,64,35,93,7,0,5,Not Placed
+B.Sc_0963,B.Sc,Chemistry,7.78,93.57,44,60,71,1,1,0,Placed
+B.Sc_0964,B.Sc,Computer Science,8.04,74.46,61,74,68,4,2,7,Placed
+B.Sc_0965,B.Sc,Biotechnology,8.25,99.46,22,27,91,2,1,2,Not Placed
+B.Sc_0966,B.Sc,Biotechnology,5.16,44.23,76,76,51,2,0,0,Not Placed
+B.Sc_0967,B.Sc,Chemistry,7.29,54.75,46,73,33,0,1,5,Not Placed
+B.Sc_0968,B.Sc,Computer Science,6.08,99.65,52,93,18,6,0,4,Not Placed
+B.Sc_0969,B.Sc,Chemistry,7.4,74.15,50,90,50,2,0,3,Not Placed
+B.Sc_0970,B.Sc,Computer Science,9.22,47.21,36,43,36,7,4,3,Placed
+B.Sc_0971,B.Sc,Biotechnology,7.09,56.63,79,50,13,8,4,6,Placed
+B.Sc_0972,B.Sc,Chemistry,5.1,46.47,92,50,97,0,3,5,Not Placed
+B.Sc_0973,B.Sc,Physics,6.56,86.08,61,46,67,4,0,1,Not Placed
+B.Sc_0974,B.Sc,Computer Science,4.94,66.7,53,90,37,8,2,4,Not Placed
+B.Sc_0975,B.Sc,Computer Science,7.88,66.74,30,54,17,6,4,5,Not Placed
+B.Sc_0976,B.Sc,Mathematics,5.53,52.14,97,68,44,7,3,0,Not Placed
+B.Sc_0977,B.Sc,Biotechnology,9.39,42.44,42,65,21,6,4,1,Placed
+B.Sc_0978,B.Sc,Physics,7.35,96.9,70,88,71,7,1,4,Placed
+B.Sc_0979,B.Sc,Physics,5.02,63.5,30,83,95,5,1,1,Not Placed
+B.Sc_0980,B.Sc,Mathematics,5.44,65.73,25,50,40,8,4,3,Not Placed
+B.Sc_0981,B.Sc,Computer Science,8.26,58.53,23,25,39,6,3,4,Not Placed
+B.Sc_0982,B.Sc,Chemistry,6.63,61.63,31,41,68,6,1,5,Not Placed
+B.Sc_0983,B.Sc,Chemistry,4.35,47.11,91,79,90,3,4,5,Not Placed
+B.Sc_0984,B.Sc,Chemistry,4.63,75.2,31,28,88,1,3,0,Not Placed
+B.Sc_0985,B.Sc,Mathematics,9.06,46.34,91,98,31,4,3,3,Placed
+B.Sc_0986,B.Sc,Biotechnology,4.87,94.23,41,70,20,1,0,5,Not Placed
+B.Sc_0987,B.Sc,Computer Science,5.75,96.7,77,28,32,3,3,6,Not Placed
+B.Sc_0988,B.Sc,Chemistry,5.82,69.81,33,44,80,2,3,7,Not Placed
+B.Sc_0989,B.Sc,Chemistry,8.16,74.54,25,100,52,3,1,3,Not Placed
+B.Sc_0990,B.Sc,Mathematics,6.64,57.07,49,55,85,3,2,6,Not Placed
+B.Sc_0991,B.Sc,Chemistry,4.13,93.3,47,58,75,4,3,4,Not Placed
+B.Sc_0992,B.Sc,Physics,9.77,72.19,69,53,94,0,4,6,Placed
+B.Sc_0993,B.Sc,Chemistry,4.83,99.77,67,55,91,1,4,2,Not Placed
+B.Sc_0994,B.Sc,Biotechnology,7.39,78.16,91,83,48,0,0,1,Not Placed
+B.Sc_0995,B.Sc,Biotechnology,7.23,73.09,48,22,70,2,3,6,Not Placed
+B.Sc_0996,B.Sc,Biotechnology,4.85,63.05,83,77,92,6,4,0,Not Placed
+B.Sc_0997,B.Sc,Computer Science,8.93,62.71,72,84,36,6,0,1,Not Placed
+B.Sc_0998,B.Sc,Physics,6.93,67.54,23,27,99,2,0,4,Not Placed
+B.Sc_0999,B.Sc,Chemistry,7.7,56.78,82,25,45,8,1,6,Placed
+B.Sc_1000,B.Sc,Mathematics,6.5,70.71,36,74,84,8,0,4,Not Placed

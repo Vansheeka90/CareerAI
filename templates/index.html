@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareerAI - AI Career & Placement Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1a;--panel:#0f1629;--p2:#151d36;--line:#1d2c4a;--cyan:#00f5ff;--violet:#8b5cf6;--text:#e5e7eb;--muted:#94a3b8;--ok:#4ade80;--mid:#facc15;--bad:#fb7185}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;
+background-image:radial-gradient(900px 480px at 85% -5%,rgba(139,92,246,.2),transparent 60%),radial-gradient(800px 420px at 0 0,rgba(0,245,255,.12),transparent 60%);background-repeat:no-repeat}
+h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(7,11,26,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.15rem;white-space:nowrap}.logo b{color:var(--cyan)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;flex:1;justify-content:center}
+nav a.l{display:block;padding:8px 14px;border-radius:10px;color:var(--muted);font-size:.93rem;white-space:nowrap}
+nav a.l:hover{color:var(--text)}nav a.l.on{background:rgba(0,245,255,.12);color:var(--cyan)}
+.btn{display:inline-block;padding:12px 24px;border-radius:12px;font:700 .96rem 'DM Sans',sans-serif;border:1px solid var(--cyan);cursor:pointer;transition:.2s}
+.btn.solid{background:var(--cyan);color:#041018}.btn.solid:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,245,255,.3)}
+.btn.ghost{background:none;color:var(--cyan)}.btn.ghost:hover{background:rgba(0,245,255,.08)}
+.page{display:none;padding:48px 0 24px}.page.on{display:block}
+.title{margin-bottom:28px}.title h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}.title p{color:var(--muted);margin-top:8px}
+.grid2{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:start}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px}
+.box h3{font-size:1.05rem;color:var(--cyan);margin-bottom:12px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:24px 0 40px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lead{color:var(--muted);font-size:1.08rem;max-width:480px;margin-bottom:28px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.score{display:flex;align-items:baseline;gap:8px}.score strong{font:800 3.4rem 'Sora',sans-serif;line-height:1}.score span{color:var(--muted)}
+.meter{height:10px;background:#1b2540;border-radius:6px;overflow:hidden;margin:10px 0 20px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width .3s}
+.f{margin-bottom:14px}.f label{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:5px}.f label b{color:var(--cyan);font-weight:500}
+input[type=range]{width:100%;accent-color:var(--cyan)}
+input[type=text],input[type=number],select{width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--text);font:inherit}
+small.n{display:block;color:var(--muted);font-size:.8rem;margin-top:12px}
+.feats{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:24px}
+.feat{display:grid;grid-template-columns:52px 1fr 1.5fr;gap:18px;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line);cursor:pointer}
+.feat:last-child{border:0}.feat:hover{background:var(--p2)}
+.ic{width:44px;height:44px;border-radius:12px;background:rgba(0,245,255,.1);display:grid;place-items:center;font-size:1.3rem}
+.feat p{color:var(--muted);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s;margin-top:8px}
+.step{border-top:2px solid var(--line);padding-top:16px;counter-increment:s}
+.step:before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--cyan);color:#041018;font-weight:700;margin-bottom:10px}
+.step p{color:var(--muted);font-size:.92rem}
+h2.sec{font-size:1.6rem;margin:48px 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--p2);color:var(--text);font:500 .88rem 'DM Sans';cursor:pointer}
+.chip:hover{border-color:var(--cyan)}.chip.sel{background:rgba(0,245,255,.15);border-color:var(--cyan);color:var(--cyan)}
+.chip.ok{background:rgba(74,222,128,.12);border-color:rgba(74,222,128,.5);color:var(--ok);cursor:default}
+.chip.miss{background:rgba(167,139,250,.12);border-color:rgba(167,139,250,.5);color:#c4b5fd;cursor:default}
+.bar{display:grid;grid-template-columns:150px 1fr 56px;gap:12px;align-items:center;margin:10px 0;font-size:.92rem}
+.bar .tr{height:8px;background:#1b2540;border-radius:5px;overflow:hidden}.bar .tr i{display:block;height:100%;background:var(--cyan)}
+.bar em{color:var(--muted);font-style:normal;text-align:right}
+.tip{background:var(--p2);border-left:3px solid var(--cyan);padding:9px 12px;margin:8px 0;font-size:.92rem}
+.big{font:800 3.6rem 'Sora',sans-serif;line-height:1}.ctr{text-align:center}
+.chat{display:flex;flex-direction:column;height:480px}
+.msgs{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding-right:6px}
+.m{max-width:80%;padding:10px 14px;border-radius:14px;font-size:.95rem;white-space:pre-line}
+.m.b{background:var(--p2);border:1px solid var(--line);align-self:flex-start}
+.m.u{background:var(--cyan);color:#041018;align-self:flex-end}
+.send{display:flex;gap:10px;margin-top:14px}.send input{flex:1}
+.cta{background:linear-gradient(135deg,rgba(0,245,255,.14),rgba(139,92,246,.2));border:1px solid var(--line);border-radius:24px;padding:48px 24px;text-align:center;margin-top:48px}
+.cta h2{font-size:1.9rem;margin-bottom:10px}.cta p{color:var(--muted);margin-bottom:22px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 36px;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}.stat b{display:block;font:800 1.9rem Sora,sans-serif;color:var(--cyan)}.stat span{color:var(--muted);font-size:.88rem}
+details.tip summary{cursor:pointer;font-weight:500}
+button.chip.miss{cursor:pointer}button.chip.miss:hover{border-color:#c4b5fd}
+.lk{display:flex;align-items:center;gap:14px;padding:12px 14px;margin:8px 0;background:var(--p2);border:1px solid var(--line);border-radius:12px}.lk:hover{border-color:var(--cyan)}.lk b{width:28px;height:28px;border-radius:50%;background:var(--cyan);color:#041018;display:grid;place-items:center;flex:none}.lk span{display:block}.lk small{display:block;color:var(--muted);font-size:.82rem}
+@media(max-width:820px){.hero,.grid2{grid-template-columns:1fr}.feat{grid-template-columns:44px 1fr}.feat p{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}.bar{grid-template-columns:100px 1fr 50px}nav{flex-wrap:wrap}}
+
+/* Compact sizing update — original design and colours preserved */
+body{font-size:15px}
+.wrap{max-width:1000px;padding:0 18px}
+nav{gap:12px;padding:11px 0}
+.logo{font-size:1.05rem}
+nav a.l{padding:7px 10px;font-size:.86rem}
+.btn{padding:10px 19px;font-size:.9rem;border-radius:10px}
+.page{padding:38px 0 20px}
+.title{margin-bottom:22px}
+.title h1{font-size:clamp(1.6rem,3.6vw,2.3rem)}
+.title p{font-size:.92rem}
+.grid2{gap:18px}
+.box{padding:19px;border-radius:17px}
+.box h3{font-size:1rem;margin-bottom:10px}
+.hero{gap:36px;padding:18px 0 32px}
+.hero h1{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:14px}
+.lead{font-size:1rem;margin-bottom:22px}
+.feats{border-radius:17px;margin-top:20px}
+.feat{grid-template-columns:46px 1fr 1.35fr;gap:14px;padding:18px 21px}
+.ic{width:40px;height:40px;font-size:1.2rem}
+.steps{gap:13px}
+h2.sec{font-size:1.45rem;margin:38px 0 15px}
+.chip{padding:6px 11px;font-size:.83rem}
+.f{margin-bottom:11px}
+input[type=text],input[type=number],select{padding:9px 12px;font-size:.93rem}
+.stats{gap:11px}
+.stat{padding:15px}
+.stat b{font-size:1.7rem}
+.chat{height:420px}
+.m{font-size:.9rem;padding:9px 12px}
+.send{gap:8px;margin-top:11px}
+.lk{gap:11px;padding:10px 12px;margin:7px 0}
+.lk b{width:25px;height:25px}
+footer{margin-top:44px;padding:22px 0 30px;font-size:.83rem}
+@media(max-width:820px){
+  .wrap{padding:0 15px}
+  nav{gap:9px}
+  nav a.l{padding:6px 8px;font-size:.82rem}
+  .hero{gap:24px}
+  .box{padding:17px}
+  .feat{padding:16px 18px}
+}
+@media(max-width:480px){
+  .wrap{padding:0 12px}
+  .page{padding:30px 0 16px}
+  .box{padding:15px}
+  .btn{padding:9px 15px}
+  .hero h1{font-size:1.85rem}
+}
+
+
+/* Desktop navigation stays inline; mobile uses a right-side slide-out menu */
+.menu-toggle{display:none;width:42px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--panel);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-toggle span{display:block;width:19px;height:2px;background:var(--cyan);border-radius:2px}
+.nav-menu{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
+.nav-menu ul{min-width:0}
+@media(max-width:700px){
+  header.top{z-index:20}
+  nav{justify-content:space-between;flex-wrap:nowrap;position:relative}
+  .menu-toggle{display:flex;margin-left:auto;flex:none}
+  .nav-menu{display:flex;position:fixed;top:0;right:0;bottom:0;z-index:30;width:min(82vw,320px);max-width:320px;height:100dvh;overflow-y:auto;align-items:stretch;flex-direction:column;gap:16px;padding:76px 18px 24px;background:var(--panel);border-left:1px solid var(--line);box-shadow:-16px 0 40px rgba(0,0,0,.4);transform:translateX(110%);visibility:hidden;transition:transform .25s ease,visibility .25s ease}
+  .nav-menu.open{transform:translateX(0);visibility:visible}
+  .nav-menu ul{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:6px;width:100%}
+  .nav-menu li{width:100%}
+  .nav-menu a.l{display:block;width:100%;padding:12px 13px;font-size:15px;border-radius:10px}
+  .nav-menu select,#branch{width:100%!important;max-width:none!important;min-height:44px}
+  body.menu-open{overflow:hidden}
+}
+/* Requested readable text scale */
+body{font-size:16px}
+.hero h1{font-size:clamp(34px,5vw,54px)}
+.title h1{font-size:clamp(29px,4vw,42px)}
+.lead{font-size:17px}
+nav a.l{font-size:15px}
+.tip{font-size:15px}
+small.n,.lk small,.stat span,footer{font-size:13px}
+@media(max-width:700px){
+  .hero h1{font-size:clamp(34px,8vw,44px)}
+  .title h1{font-size:clamp(29px,7vw,36px)}
+  .lead{font-size:17px}
+}
+
+
+/* Keep the requested readable text scale on desktop and mobile. */
+.account-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap;border-left:1px solid var(--line);padding-left:10px}
+.account-links a.l{font-size:14px;padding:8px 10px}
+.account-links .logout-link{color:#fda4af}
+.profile-card{max-width:620px;text-align:center;margin:0 auto;padding:34px}
+.profile-avatar{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;background:rgba(0,245,255,.12);border:1px solid var(--line);font-size:32px}
+.profile-card h2{font-size:1.5rem;margin-bottom:6px}
+.profile-email,.profile-msg{color:var(--muted)}
+.profile-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.logout-btn{border-color:#fb7185;background:#fb7185;color:#190810}
+.logout-btn:hover{box-shadow:0 8px 24px rgba(251,113,133,.22)}
+@media(max-width:700px){.account-links{width:100%;border-left:0;border-top:1px solid var(--line);padding:14px 0 0;display:flex;flex-direction:column;align-items:stretch;gap:5px}.account-links a.l{width:100%;padding:12px 13px}.profile-card{padding:24px 17px}}
+
+/* ===== CAREERAI PREMIUM PROFILE ===== */
+
+.ca-profile-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.ca-profile-heading h1 {
+    font-size: 30px;
+    margin: 7px 0;
+}
+
+.ca-profile-heading p,
+.ca-profile-section-title p {
+    color: #94a3b8;
+    margin: 0;
+}
+
+.ca-profile-label {
+    color: #20c9b5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ca-profile-badge {
+    background: rgba(32,201,181,.10);
+    color: #20c9b5;
+    border: 1px solid rgba(32,201,181,.25);
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.ca-profile-hero {
+    background: linear-gradient(120deg, #102c43, #123d50);
+    border: 1px solid rgba(32,201,181,.2);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 32px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.15);
+}
+
+.ca-profile-identity {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.ca-profile-avatar {
+    width: 82px;
+    height: 82px;
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #20c9b5, #168b9b);
+    color: #062331;
+    font-size: 27px;
+    font-weight: 900;
+    box-shadow: 0 8px 25px rgba(32,201,181,.2);
+}
+
+.ca-profile-user h2 {
+    margin: 7px 0;
+    font-size: 25px;
+    color: #fff;
+}
+
+.ca-profile-user p {
+    margin: 0;
+    color: #a9bdca;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.ca-profile-status {
+    color: #b7d7d8;
+    font-size: 12px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 30px;
+    padding: 10px 14px;
+    white-space: nowrap;
+}
+
+.ca-status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #20c9b5;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.ca-profile-section-title {
+    margin-bottom: 18px;
+}
+
+.ca-profile-section-title h2 {
+    font-size: 20px;
+    margin: 0 0 7px;
+}
+
+.ca-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.ca-profile-tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 23px;
+    min-height: 175px;
+    border-radius: 17px;
+    text-decoration: none;
+    color: inherit;
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(255,255,255,.09);
+    transition: .25s ease;
+}
+
+.ca-profile-tile:hover {
+    transform: translateY(-5px);
+    border-color: #20c9b5;
+    background: rgba(32,201,181,.07);
+}
+
+.ca-tile-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: rgba(32,201,181,.13);
+    color: #20c9b5;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.ca-profile-tile h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.ca-profile-tile p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ca-tile-arrow {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    color: #20c9b5;
+    font-size: 20px;
+}
+
+.ca-profile-bottom {
+    margin-top: 25px;
+    padding: 22px 25px;
+    border-radius: 17px;
+    background: rgba(255,255,255,.035);
+    border: 1px solid rgba(255,255,255,.09);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.ca-profile-bottom h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+}
+
+.ca-profile-bottom p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.ca-profile-logout {
+    text-decoration: none;
+    background: rgba(239,68,68,.12);
+    color: #ff7777;
+    border: 1px solid rgba(239,68,68,.25);
+    padding: 11px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.ca-profile-logout:hover {
+    background: #dc4545;
+    color: white;
+}
+
+@media(max-width:850px) {
+    .ca-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ca-profile-hero {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ca-profile-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media(max-width:500px) {
+    .ca-profile-identity {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ca-profile-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* Integrated My Profile styles */
+.mp-hero{display:flex;align-items:center;gap:20px;padding:25px;background:linear-gradient(120deg,#111d39,#171532);border:1px solid var(--line);border-radius:18px;margin-bottom:22px}
+.mp-avatar{width:70px;height:70px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--violet));color:#070b1a;font-size:28px;font-weight:800}
+.mp-hero h2{margin-bottom:5px}.mp-hero p,.mp-muted{color:var(--muted);font-size:.92rem}
+.mp-section{margin-bottom:20px}.mp-section>h2{font-size:1.15rem;color:var(--cyan);margin-bottom:17px}
+.mp-grid,.mp-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.mp-info,.mp-stat{background:var(--p2);padding:16px;border-radius:11px;min-width:0}.mp-info small,.mp-stat small{display:block;color:var(--muted);margin-bottom:6px}.mp-info strong{overflow-wrap:anywhere}
+.mp-stat strong{display:block;color:var(--cyan);font:700 1.6rem Sora,sans-serif;margin-top:5px}.mp-stats{margin-bottom:16px}
+.mp-history-item{background:var(--p2);border:1px solid var(--line);padding:16px;border-radius:12px;margin:12px 0}.mp-history-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}.mp-badge{padding:5px 10px;border-radius:20px;background:rgba(0,245,255,.12);color:var(--cyan);font-size:.8rem}.mp-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mp-detail{color:var(--muted);font-size:.82rem;overflow-wrap:anywhere}.mp-detail strong{display:block;color:var(--text);font-size:.9rem;margin-top:3px}.mp-empty{text-align:center;color:var(--muted);padding:22px 8px}
+.mp-field{margin:14px 0}.mp-field label{display:block;margin-bottom:7px;font-size:.9rem}.mp-field input{width:100%;padding:12px 14px;background:var(--p2);border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit}.mp-field input:focus{outline:1px solid var(--cyan)}.mp-message{margin-top:12px;font-size:.9rem}.mp-success{color:var(--ok)}.mp-error{color:#fb7185}.mp-faq{padding:13px 0;border-bottom:1px solid var(--line)}.mp-faq:last-child{border:0}.mp-faq h3{font-size:.95rem;margin-bottom:6px}.mp-faq p{color:var(--muted);font-size:.88rem}
+@media(max-width:650px){.mp-grid,.mp-stats,.mp-details{grid-template-columns:1fr}.mp-hero{padding:18px}.mp-avatar{width:58px;height:58px}}
+
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><nav aria-label="Main">
+<a href="#home" class="logo">Career<b>AI</b></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+<div class="nav-menu" id="navMenu">
+<ul>
+<li><a class="l" href="#home">Home</a></li>
+<li><a class="l" href="#predict">Placement prediction</a></li>
+<li><a class="l" href="#careers">Career guidance</a></li>
+<li><a class="l" href="#gap">Skill gap</a></li>
+<li><a class="l" href="#interview">Interview prep</a></li>
+<li><a class="l" href="#chat">AI chat</a></li>
+<li><a class="l" href="#companies">Companies</a></li>
+</ul>
+<select id="branch" aria-label="Your branch or course" style="width:auto;max-width:210px"></select>
+<div class="account-links" aria-label="Account">
+<a class="l" href="#profile">👤 My Profile</a>
+</div>
+</div></nav></div></header>
+
+<button id="toast" type="button" style="display:none;position:fixed;right:16px;bottom:16px;z-index:10;max-width:calc(100% - 32px)" class="btn solid"></button>
+<main class="wrap">
+
+<!-- HOME -->
+<section class="page" id="p-home">
+<div class="hero">
+<div><h1>Know your placement chances <span>before the interview</span></h1>
+<p class="lead">Pick your branch or course, enter your CGPA, skills and projects. Get a placement estimate, matching careers and a clear list of skills to learn next.</p>
+<div class="acts"><a href="#predict" class="btn solid">Predict my placement</a><a href="#careers" class="btn ghost">Explore careers</a></div></div>
+<div class="box"><h3>Try a quick estimate</h3>
+<div class="score"><strong id="hp">0</strong><span>% placement chance</span></div><div class="meter"><i id="hf"></i></div>
+<div class="f"><label for="hc">CGPA <b id="hco">7.5</b></label><input type="range" id="hc" min="5" max="10" step="0.1" value="7.5"></div>
+<div class="f"><label for="hd">Technical skill <b id="hdo">5</b></label><input type="range" id="hd" min="0" max="10" value="5"></div>
+<div class="f"><label for="hj">Projects <b id="hjo">2</b></label><input type="range" id="hj" min="0" max="8" value="2"></div>
+<small class="n">Demo formula for preview. Connect a trained model for real predictions.</small></div>
+</div>
+<h2 class="sec">What you can do</h2>
+<div class="feats">
+<a class="feat" href="#predict"><div class="ic">🎯</div><h3>Placement prediction</h3><p>Estimate your chances from academics, technical skills, projects and internships for your branch.</p></a>
+<a class="feat" href="#careers"><div class="ic">💼</div><h3>Career guidance</h3><p>Pick your skills and see which roles match you best.</p></a>
+<a class="feat" href="#gap"><div class="ic">🧩</div><h3>Skill gap analysis</h3><p>Choose a target role and see which skills you still need.</p></a>
+<a class="feat" href="#chat"><div class="ic">💬</div><h3>AI chat</h3><p>Ask about resumes, interviews and roadmaps.</p></a>
+</div>
+<h2 class="sec">How it works</h2>
+<div class="steps">
+<div class="step"><h3>Enter details</h3><p>Add your CGPA, skills and experience.</p></div>
+<div class="step"><h3>AI analyzes</h3><p>The model studies your profile.</p></div>
+<div class="step"><h3>Get results</h3><p>See your probability and the reasons.</p></div>
+<div class="step"><h3>Improve</h3><p>Work on what moves your score most.</p></div>
+</div>
+<h2 class="sec">India hiring snapshot</h2>
+<div class="stats">
+<div class="stat"><b>70.15%</b><span>of engineering graduates rated employable (India Skills Report 2026)</span></div>
+<div class="stat"><b>56.35%</b><span>national graduate employability, up from 54.81% the year before (India Skills Report 2026)</span></div>
+<div class="stat"><b>3.1%</b><span>overall unemployment, ages 15+, usual status (PLFS annual report 2025)</span></div>
+</div>
+<div class="box" style="margin-top:14px"><h3>Employability by branch</h3>
+<div class="bar" style="grid-template-columns:90px 1fr 50px"><span>CSE</span><div class="tr"><i style="width:80%"></i></div><em>80%</em></div>
+<div class="bar" style="grid-template-columns:90px 1fr 50px"><span>IT</span><div class="tr"><i style="width:78%"></i></div><em>78%</em></div>
+<div class="bar" style="grid-template-columns:90px 1fr 50px"><span>ECE</span><div class="tr"><i style="width:75%"></i></div><em>75%</em></div>
+<div class="bar" style="grid-template-columns:90px 1fr 50px"><span>Mechanical</span><div class="tr"><i style="width:63%"></i></div><em>63%</em></div>
+<small class="n">Employability test scores, not placement rates. Figures for EEE, Civil and Chemical were not in the sources I used. These numbers describe the market, not you: skills, projects and practice move your own odds. Sources: India Skills Report 2026 (Wheebox), PLFS annual report 2025 (MoSPI).</small></div>
+<div class="cta"><h2>Ready to build your dream career?</h2><p>Check your placement chances in under a minute.</p><a href="#predict" class="btn solid">Start prediction</a></div>
+</section>
+
+<!-- PREDICT -->
+<section class="page" id="p-predict">
+<div class="title"><small style="color:var(--cyan)">Version 5</small><h1>Placement prediction</h1><p>Choose your branch or course in the top bar, then enter your details to estimate your placement chances.</p></div>
+<small class="n" id="mstat" style="margin:-14px 0 18px">Checking for the model...</small>
+<div class="grid2">
+<form class="box" id="pf">
+<div class="f"><label for="pn">Student name</label><input type="text" id="pn" placeholder="Your full name" maxlength="60" autocomplete="name"></div>
+<div class="f"><label for="pe">Email</label><input type="email" id="pe" placeholder="you@example.com" maxlength="100" autocomplete="email" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--text);font:inherit"></div>
+<div class="f"><label for="pc">CGPA <b id="pco">7.5</b></label><input type="range" id="pc" min="0" max="10" step="0.1" value="7.5"></div>
+<div class="f"><label for="pk"><span id="lk">Coding skills</span> <b id="pko">6</b></label><input type="range" id="pk" min="0" max="10" value="6"></div>
+<div class="f"><label for="pd"><span id="ld">DSA / problem solving</span> <b id="pdo">5</b></label><input type="range" id="pd" min="0" max="10" value="5"></div>
+<div class="f"><label for="pm">Communication <b id="pmo">6</b></label><input type="range" id="pm" min="0" max="10" value="6"></div>
+<div class="f"><label for="pj">Projects completed</label><input type="number" id="pj" min="0" max="20" required value="2"></div>
+<div class="f"><label for="pi">Internships / industrial training</label><input type="number" id="pi" min="0" max="10" value="0"></div>
+<div class="f"><label for="pb">Active backlogs</label><input type="number" id="pb" min="0" max="10" value="0"></div>
+<small class="n" id="perr" role="alert" style="margin:0 0 10px;color:var(--bad)"></small>
+<button class="btn solid" style="width:100%" type="submit">Predict placement</button>
+</form>
+<div id="pres" class="box" style="scroll-margin-top:130px"><h3>Tips</h3><div class="tip">Use your latest CGPA.</div><div class="tip">Rate skills honestly (0 beginner, 10 expert).</div><div class="tip">Count only completed internships.</div></div>
+</div>
+</section>
+
+<!-- CAREERS -->
+<section class="page" id="p-careers">
+<div class="title"><h1>Career guidance</h1><p>Select the skills you have to see your best-matching roles.</p></div>
+<div class="box"><h3>Your skills</h3><div class="chips" id="cchips"></div></div>
+<div class="box" style="margin-top:20px"><h3>Best matches</h3><div id="cres"><p style="color:var(--muted)">Select at least one skill.</p></div></div>
+</section>
+
+<!-- GAP -->
+<section class="page" id="p-gap">
+<div class="title"><h1>Skill gap analysis</h1><p>See how close you already are to the role you want.</p></div>
+<div class="box"><div class="f"><label for="grole">Target role</label><select id="grole"></select></div>
+<h3>Skills needed for this role (tap the ones you know)</h3><div class="chips" id="gchips"></div></div>
+<div class="grid2" style="margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+<div class="box"><h3>Your strengths</h3><div class="chips" id="gok"></div></div>
+<div class="box"><h3>Skills to unlock next</h3><small class="n" style="margin:-6px 0 10px">Tap a skill to see 5 YouTube picks to learn it.</small><div class="chips" id="gmiss"></div></div>
+<div class="box"><h3>Communication and English</h3><small class="n" style="margin:-6px 0 10px">Tap one to see 5 YouTube picks.</small><div class="chips" id="gsoft"></div></div></div>
+<div class="box" id="glearn" style="margin-top:20px;display:none"></div>
+<div class="box" style="margin-top:20px"><div class="bar" style="grid-template-columns:1fr 60px"><div class="tr"><i id="gbar" style="width:0"></i></div><em id="gpct">0%</em></div></div>
+</section>
+
+<!-- INTERVIEW -->
+<section class="page" id="p-interview">
+<div class="title"><h1>Interview prep</h1><p>Answer out loud first, then open the model answer. Technical questions follow the branch you chose in the top bar.</p><small class="n">Questions are based on what candidates commonly report for campus interviews in India (TCS, Infosys, Wipro, L&amp;T and others). Answers are model answers: replace the [brackets] and adapt them with your own real details.</small></div>
+<div class="box">
+<div class="acts" style="margin-bottom:16px"><button class="chip sel" id="ivhr" type="button">HR questions</button><button class="chip" id="ivtech" type="button">Technical for my branch</button></div>
+<small class="n" id="ivc" style="margin:0 0 6px"></small>
+<h2 id="ivq" style="font-size:1.35rem;margin-bottom:12px"></h2>
+<div class="tip" id="ivh" style="display:none"></div>
+<div class="acts" style="margin-top:14px"><button class="btn ghost" id="ivhint" type="button">Show answer</button><button class="btn solid" id="ivnext" type="button">Next question</button></div></div>
+<div class="box" id="ivyt" style="margin-top:20px"></div>
+<h2 class="sec" style="margin-top:32px">All questions</h2><div id="ivall"></div>
+</section>
+
+<!-- CHAT -->
+<section class="page" id="p-chat">
+<div class="title"><h1>AI chat</h1><p>Ask about resumes, interviews, DSA, roadmaps or any role.</p></div>
+<div class="box chat"><div class="msgs" id="msgs" aria-live="polite"></div>
+<form class="send" id="cf"><input type="text" id="ci" placeholder="Type your question..." aria-label="Message"><button class="btn solid" type="submit">Send</button></form></div>
+</section>
+
+<!-- COMPANIES -->
+<section class="page" id="p-companies">
+<div class="title"><h1>Companies and job alerts</h1><p>Choose the places where you want to work. See companies there and get notified about openings in our list.</p></div>
+<form class="box" id="prf"><h3>Where do you want to work?</h3><div class="chips" id="cplaces" style="margin-bottom:16px"></div>
+<div class="f"><label for="an">Name</label><input type="text" id="an" required maxlength="60"></div>
+<div class="f"><label for="ae">Email</label><input type="email" id="ae" required maxlength="100" style="width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--p2);color:var(--text);font:inherit"></div>
+<button class="btn solid" type="submit">Save my places</button><small class="n" id="prmsg" role="status"></small></form>
+<h2 class="sec">Hiring alerts for you</h2><div class="box" id="alist"></div>
+<h2 class="sec">Companies in your places</h2><div class="box"><div id="clist"></div>
+<small class="n">This is a starting list, not a ranking, and being listed does not mean the company is hiring now. Confirm on the official careers page.</small></div>
+<h2 class="sec">Companies that hire freshers</h2><div class="box"><div id="ctop"></div><small class="n">These companies are known for fresher hiring. That does not mean a drive is open today, so check the careers page.</small></div>
+</section>
+
+<!-- HISTORY -->
+<section class="page" id="p-history">
+<div class="title"><h1>Prediction history</h1><p>See who predicted, and what result they got.</p></div>
+<div class="acts" style="margin-bottom:14px"><button class="chip sel" id="hp1" type="button">Predictions</button><button class="chip" id="hp2" type="button">Users</button></div>
+<div class="box"><div class="acts" style="margin-bottom:12px"><input type="text" id="hq" placeholder="Search by name, email or branch" aria-label="Search history" style="flex:1;width:auto"><button class="btn ghost" id="hr" type="button">Refresh</button></div>
+<small class="n" id="hmsg" style="margin:0 0 10px"></small>
+<div style="overflow-x:auto"><table id="htab" style="width:100%;border-collapse:collapse;font-size:.9rem;text-align:left;white-space:nowrap"></table></div></div>
+</section>
+<!-- MY PROFILE: integrated into the CareerAI single-page dashboard -->
+<section class="page" id="p-profile">
+  <div class="title"><h1>My Profile</h1><p>Manage your personal information, predictions and account settings.</p></div>
+  <div class="mp-hero"><div class="mp-avatar" id="mpAvatar">U</div><div><h2 id="mpHeaderName">Loading...</h2><p id="mpHeaderEmail">Loading account information...</p></div></div>
+  <section class="box mp-section"><h2>Personal Information</h2><div class="mp-grid">
+    <div class="mp-info"><small>Full Name</small><strong id="mpName">Loading...</strong></div>
+    <div class="mp-info"><small>Email Address</small><strong id="mpEmail">Loading...</strong></div>
+    <div class="mp-info"><small>Account ID</small><strong id="mpId">Loading...</strong></div>
+    <div class="mp-info"><small>Account Created</small><strong id="mpCreated">Loading...</strong></div>
+  </div></section>
+  <section class="box mp-section" id="mpHistory"><h2>Prediction History</h2>
+    <div class="mp-stats"><div class="mp-stat"><small>Total Predictions</small><strong id="mpTotal">0</strong></div><div class="mp-stat"><small>Account Status</small><strong>Active</strong></div></div>
+    <div id="mpHistoryContainer"><div class="mp-empty">Loading your prediction history...</div></div>
+  </section>
+  <section class="box mp-section" id="mpSecurity"><h2>Account Security</h2><p class="mp-muted">Update your password to keep your CareerAI account secure.</p>
+    <form id="mpPasswordForm">
+      <div class="mp-field"><label for="mpCurrentPassword">Current Password</label><input type="password" id="mpCurrentPassword" placeholder="Enter current password" required></div>
+      <div class="mp-field"><label for="mpNewPassword">New Password</label><input type="password" id="mpNewPassword" placeholder="Minimum 8 characters" minlength="8" required></div>
+      <div class="mp-field"><label for="mpConfirmPassword">Confirm New Password</label><input type="password" id="mpConfirmPassword" placeholder="Confirm your new password" required></div>
+      <button class="btn solid" type="submit" id="mpPasswordButton">Change Password</button><p class="mp-message" id="mpPasswordMessage" role="status"></p>
+    </form>
+  </section>
+  <section class="box mp-section"><h2>Help &amp; Support</h2>
+    <div class="mp-faq"><h3>Where can I see previous predictions?</h3><p>Visit the Prediction History section above to view predictions saved to your account.</p></div>
+    <div class="mp-faq"><h3>Are my predictions saved?</h3><p>Predictions appear here when the prediction request is successfully saved by the server.</p></div>
+    <div class="mp-faq"><h3>Can I change my password?</h3><p>Yes. Use the Account Security section on this page.</p></div>
+    <div class="mp-faq"><h3>Can other users see my prediction history?</h3><p>Your history is requested through your logged-in account session.</p></div>
+  </section>
+  <section class="box mp-section"><h2>Account Management</h2><p class="mp-muted">Quick access to your CareerAI account features.</p><div class="acts" style="margin-top:16px"><a href="#home" class="btn ghost">← Back to Dashboard</a><a href="/logout" class="btn" style="background:rgba(239,68,68,.15);color:#f87171;border-color:rgba(239,68,68,.3)">↪ Logout</a></div></section>
+  <p class="mp-muted" id="mpProfileMessage" role="status"></p>
+</section>
+<!-- HELP AND SUPPORT -->
+<section class="page" id="p-help">
+<div class="title"><h1>Help &amp; Support</h1><p>Quick guidance for using CareerAI.</p></div>
+<div class="grid2">
+<div class="box"><h3>Getting started</h3><p>Choose your branch or course from the navigation menu. Then explore Placement Prediction, Career Guidance, Skill Gap Analysis and Interview Preparation.</p></div>
+<div class="box"><h3>Placement prediction</h3><p>Enter accurate academic and skill details. The result is an estimate based on the available model and should not be treated as a placement guarantee.</p></div>
+<div class="box"><h3>Companies &amp; job alerts</h3><p>Open Companies, select your preferred work locations and save your preferences to view the available company list and hiring alerts.</p></div>
+<div class="box"><h3>Account &amp; history</h3><p>Your profile shows your registered name and email. Use Logout to securely end your session. Prediction History displays saved activity when the server and database are connected.</p></div>
+</div>
+<div class="box" style="margin-top:18px"><h3>Need more help?</h3><p>If a page does not load, first check that the Flask server is running and that you opened CareerAI through <b>http://localhost:5000</b>. For account or technical issues ask us</i></p></div>
+</section>
+
+</main>
+<footer class="wrap"><span>CareerAI - AI Career &amp; Placement Assistant</span><span>Built with Python, Machine Learning and Random Forest. © 2026 Harmanjot &amp; Vansheeka</span></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const API=(typeof location!=='undefined'&&location.protocol==='file:')?'http://localhost:5000':'';
+const BR={
+"Computer Science (CSE)":{n:"CSE",k:"Coding skills",d:"DSA / problem solving",t:"Practice DSA on LeetCode or CodeChef and build projects on GitHub.",w:[25,20,20,15,10,10],r:{
+"Data Analyst":["Python","SQL","Excel","Statistics","Power BI"],
+"Data Scientist":["Python","Statistics","Machine Learning","SQL","Pandas"],
+"ML Engineer":["Python","Machine Learning","Deep Learning","Git","Docker"],
+"AI Engineer":["Python","Deep Learning","NLP","APIs","Machine Learning"],
+"Software Developer":["DSA","Java","Git","SQL","System Design"],
+"Web Developer":["HTML/CSS","JavaScript","React","Git","APIs"]}},
+"Electronics & Communication (ECE)":{n:"ECE",k:"Hardware and tools (Arduino, MATLAB, Multisim)",d:"Core electronics knowledge",t:"Build hands-on circuits with Arduino or Proteus and practice MATLAB.",w:[30,15,25,15,10,5],r:{
+"Embedded Engineer":["Embedded C","Microcontrollers","Digital Electronics","RTOS","PCB Design"],
+"VLSI Engineer":["Verilog","Digital Electronics","CMOS Design","Cadence Tools","Scripting"],
+"Telecom Engineer":["Communication Systems","Networking","DSP","MATLAB","RF Basics"],
+"IoT Engineer":["Embedded C","Sensors","Python","Networking","Cloud Basics"]}},
+"Electrical (EEE)":{n:"EEE",k:"Tools (MATLAB, ETAP, PLC)",d:"Core electrical knowledge",t:"Practice MATLAB or Simulink and learn PLC and AutoCAD Electrical basics.",w:[30,15,25,15,10,5],r:{
+"Power Systems Engineer":["Power Systems","MATLAB","ETAP","Protection","AutoCAD Electrical"],
+"Control Engineer":["Control Systems","PLC/SCADA","MATLAB","Instrumentation","Automation"],
+"Electrical Design Engineer":["AutoCAD Electrical","Circuit Design","Power Electronics","Standards","Estimation"]}},
+"Mechanical (ME)":{n:"Mechanical",k:"Tools (SolidWorks, AutoCAD, ANSYS)",d:"Core mechanical knowledge",t:"Learn SolidWorks, AutoCAD and ANSYS, and complete a CAD design project.",w:[30,15,25,10,15,5],r:{
+"Design Engineer":["SolidWorks","AutoCAD","GD&T","Machine Design","ANSYS"],
+"Production Engineer":["Manufacturing","Lean","Quality Control","CNC","Six Sigma"],
+"Thermal / HVAC Engineer":["Thermodynamics","HVAC","CFD","Heat Transfer","AutoCAD"]}},
+"Civil (CE)":{n:"Civil",k:"Tools (AutoCAD, STAAD Pro, Revit)",d:"Core civil knowledge",t:"Learn AutoCAD, STAAD Pro and Revit, and join a site visit or training.",w:[30,15,25,10,15,5],r:{
+"Site Engineer":["Site Execution","AutoCAD","Estimation","Surveying","Quality Control"],
+"Structural Engineer":["STAAD Pro","ETABS","RCC Design","AutoCAD","Steel Design"],
+"Planning Engineer":["MS Project","Primavera","Estimation","BIM","Cost Control"]}},
+"Chemical (CHE)":{n:"Chemical",k:"Tools (ASPEN Plus, P&ID, lab work)",d:"Core chemical knowledge",t:"Learn ASPEN Plus and process safety (HAZOP), and do a plant training.",w:[30,15,25,10,15,5],r:{
+"Process Engineer":["Process Design","Thermodynamics","ASPEN Plus","P&ID","HAZOP Safety"],
+"Quality / Production Engineer":["Quality Control","Instrumentation","Unit Operations","Safety","Lab Analysis"]}}};
+BR["Information Technology (IT)"]=Object.assign({},BR["Computer Science (CSE)"],{n:"IT"});
+BR["Commerce (BCom)"]={n:"BCom",k:"Tools (Excel, Tally, GST)",d:"Accounts and finance knowledge",t:"Practice Tally, Excel and GST basics, and do a short accounts or audit internship.",w:[30,20,20,5,10,15],r:{
+"Accounts Executive":["Tally","Excel","GST","Bookkeeping","Communication"],
+"Audit / Tax Associate":["Auditing","Income Tax","GST","Excel","Attention to Detail"],
+"Banking Associate":["Banking Basics","Customer Handling","Aptitude","Communication","KYC and Compliance"],
+"Financial Analyst":["Excel","Financial Statements","Power BI","Valuation Basics","Reporting"]}};
+BR["Business Admin (BBA)"]={n:"BBA",k:"Tools (Excel, PowerPoint, CRM)",d:"Management knowledge",t:"Practice Excel and presentations, and do a sales or marketing internship.",w:[25,15,20,10,15,15],r:{
+"Sales Executive":["Communication","Negotiation","CRM Tools","Product Knowledge","Target Handling"],
+"Marketing Executive":["Digital Marketing","Content Creation","SEO Basics","Social Media","Analytics"],
+"HR Executive":["Recruitment","Communication","Excel","HR Policies","Interviewing"],
+"Business Development Executive":["Lead Generation","Communication","CRM Tools","Presentations","Negotiation"],
+"Operations Executive":["Excel","Coordination","Process Planning","Reporting","Problem Solving"]}};
+BR["MBA"]={n:"MBA",k:"Tools (Excel, Power BI, PowerPoint)",d:"Specialization knowledge (marketing, finance, HR)",t:"Build a live project or case study in your specialization and polish Excel and Power BI.",w:[25,15,20,10,15,15],r:{
+"Management Trainee":["Leadership","Communication","Excel","Problem Solving","Presentations"],
+"Marketing Manager Trainee":["Marketing Strategy","Digital Marketing","Analytics","Communication","Branding"],
+"Finance Analyst":["Financial Modeling","Excel","Valuation","Power BI","Reporting"],
+"HR Business Partner Trainee":["Talent Acquisition","HR Analytics","Communication","Labour Laws","Employee Engagement"],
+"Business Analyst":["Excel","SQL","Power BI","Communication","Problem Solving"]}};
+BR["Arts (BA)"]={n:"BA",k:"Tools (MS Office, content and design tools)",d:"Subject and writing knowledge",t:"Build a writing or social media portfolio and do a short internship.",w:[25,15,20,10,15,15],r:{
+"Content Writer":["Writing","Research","SEO Basics","Editing","Social Media"],
+"Digital Marketing Executive":["Social Media","SEO Basics","Content Creation","Analytics","Canva"],
+"Customer Success Executive":["Communication","Problem Solving","CRM Tools","Empathy","Product Knowledge"],
+"Recruiter / HR Associate":["Recruitment","Communication","Interviewing","Excel","Networking"],
+"Teacher / Trainer":["Subject Knowledge","Communication","Lesson Planning","Presentations","Patience"]}};
+const ALLR=Object.assign({},...Object.values(BR).map(b=>b.r));
+let BN="Computer Science (CSE)",B=BR[BN],ROLES=B.r,SKILLS=[...new Set(Object.values(ROLES).flat())].sort();
+
+/* routing */
+const pages=['home','predict','careers','gap','interview','chat','companies','history','profile','help'];
+function show(h){if(!pages.includes(h))h='home';
+pages.forEach(p=>$('p-'+p).classList.toggle('on',p===h));
+document.querySelectorAll('a.l').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+if(h==='history')setTimeout(()=>loadHist(),0);
+if(h==='profile')setTimeout(()=>loadProfile(),0);
+try{scrollTo(0,0)}catch(e){}}
+function route(){let h='home';try{h=location.hash.slice(1)}catch(e){}show(h)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;
+e.preventDefault();const h=a.getAttribute('href').slice(1);show(h);try{history.replaceState(null,'','#'+h)}catch(err){}});
+addEventListener('hashchange',route);route();
+
+/* Prefill prediction identity from the signed-in account */
+(async function prefillPredictionIdentity(){
+  try{
+    const response=await fetch(API+'/api/profile',{credentials:'same-origin'});
+    if(!response.ok)return;
+    const user=await response.json();
+    if($('pn') && !$('pn').value) $('pn').value=user.name||'';
+    if($('pe') && !$('pe').value) $('pe').value=user.email||'';
+  }catch(error){/* profile page will show any session/API issue */}
+})();
+
+/* My Profile: account details, user-specific prediction history and password update */
+function mpText(id,value){const el=$(id);if(el)el.textContent=(value===null||value===undefined||value==='')?'Not available':String(value)}
+function mpDate(value){if(!value)return 'Not available';const d=new Date(value);return Number.isNaN(d.getTime())?String(value):d.toLocaleString()}
+function mpJSON(value){if(value&&typeof value==='object')return value;if(typeof value==='string'){try{return JSON.parse(value)}catch(e){return {}}}return {}}
+async function loadProfile(){
+  const msg=$('mpProfileMessage');if(msg)msg.textContent='';
+  try{
+    const r=await fetch(API+'/api/profile',{credentials:'same-origin'});
+    if(r.status===401){location.href='/login';return;}
+    const data=await r.json();if(!r.ok)throw new Error(data.error||'Unable to load profile.');
+    mpText('mpHeaderName',data.name);mpText('mpHeaderEmail',data.email);mpText('mpName',data.name);mpText('mpEmail',data.email);mpText('mpId',data.id);mpText('mpCreated',mpDate(data.created_at));
+    mpText('mpAvatar',data.name?data.name.trim().charAt(0).toUpperCase():'U');
+  }catch(err){mpText('mpHeaderName','Unable to load profile');mpText('mpHeaderEmail',err.message);if(msg)msg.textContent=err.message;}
+  await loadMyProfileHistory();
+}
+function createMyHistoryCard(record,index){
+  const input=mpJSON(record.input_data),prediction=mpJSON(record.prediction),student=input.student_data||input;
+  const result=prediction.prediction??prediction.result??prediction.placement_status??'Not available';
+  let confidence=prediction.confidence??prediction.probability??null;
+  if(confidence!==null&&confidence!==''&&Number.isFinite(Number(confidence))){confidence=Number(confidence);confidence=(confidence>=0&&confidence<=1?confidence*100:confidence).toFixed(2)+'%';}else confidence='Not available';
+  const card=document.createElement('div');card.className='mp-history-item';
+  const top=document.createElement('div');top.className='mp-history-top';const h=document.createElement('h3');h.textContent='Prediction #'+(index+1);const badge=document.createElement('span');badge.className='mp-badge';badge.textContent=String(result);top.append(h,badge);card.appendChild(top);
+  const grid=document.createElement('div');grid.className='mp-details';
+  function add(label,value){const d=document.createElement('div');d.className='mp-detail';const l=document.createElement('span');l.textContent=label;const v=document.createElement('strong');v.textContent=value===null||value===undefined||value===''?'Not available':String(value);d.append(l,v);grid.appendChild(d)}
+  add('Stream',prediction.stream||input.stream||'Not available');add('Result',result);add('Confidence',confidence);add('Prediction Date',mpDate(record.created_at));
+  if(student&&typeof student==='object')Object.entries(student).forEach(([key,value])=>{if(key==='stream')return;if(value&&typeof value==='object')value=JSON.stringify(value);add(key.replace(/_/g,' ').replace(/\b\w/g,c=>c.toUpperCase()),value)});
+  card.appendChild(grid);return card;
+}
+async function loadMyProfileHistory(){
+  const container=$('mpHistoryContainer');if(!container)return;
+  try{const r=await fetch(API+'/api/history',{credentials:'same-origin'});if(r.status===401){location.href='/login';return;}const data=await r.json();if(!r.ok)throw new Error(data.error||'Unable to load history.');
+    const records=data.history||data.predictions||[];mpText('mpTotal',records.length);container.replaceChildren();
+    if(!records.length){const empty=document.createElement('div');empty.className='mp-empty';empty.textContent='No predictions found yet. Your completed predictions will appear here.';container.appendChild(empty);return;}
+    records.forEach((record,index)=>container.appendChild(createMyHistoryCard(record,index)));
+  }catch(err){container.textContent='Unable to load prediction history: '+err.message;}
+}
+const mpPasswordForm=$('mpPasswordForm');if(mpPasswordForm)mpPasswordForm.addEventListener('submit',async function(event){
+  event.preventDefault();const current=$('mpCurrentPassword').value,newPass=$('mpNewPassword').value,confirm=$('mpConfirmPassword').value,msg=$('mpPasswordMessage'),button=$('mpPasswordButton');
+  msg.textContent='';msg.className='mp-message';
+  if(newPass.length<8){msg.textContent='New password must be at least 8 characters.';msg.classList.add('mp-error');return;}
+  if(newPass!==confirm){msg.textContent='New passwords do not match.';msg.classList.add('mp-error');return;}
+  if(current===newPass){msg.textContent='New password must be different from current password.';msg.classList.add('mp-error');return;}
+  button.disabled=true;button.textContent='Updating...';
+  try{const r=await fetch(API+'/api/change-password',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({current_password:current,new_password:newPass,confirm_password:confirm})});const data=await r.json();if(!r.ok)throw new Error(data.error||'Password update failed.');msg.textContent=data.message||'Password changed successfully.';msg.classList.add('mp-success');mpPasswordForm.reset();}
+  catch(err){msg.textContent=err.message;msg.classList.add('mp-error');}
+  finally{button.disabled=false;button.textContent='Change Password';}
+});
+
+/* shared score (demo formula, branch-weighted - replace with your model's API) */
+function calc(c,k,d,p,i,m,b,w){return Math.max(0,Math.min(100,Math.round(c/10*w[0]+k/10*w[1]+d/10*w[2]+Math.min(p,5)/5*w[3]+Math.min(i,3)/3*w[4]+m/10*w[5]-Math.min(b*6,24))))}
+
+/* home demo */
+function hu(){const c=+$('hc').value,d=+$('hd').value,j=+$('hj').value;
+$('hco').textContent=c.toFixed(1);$('hdo').textContent=d;$('hjo').textContent=j;
+const s=Math.min(100,Math.round((c-5)/5*45+d/10*30+Math.min(j,5)/5*25));$('hp').textContent=s;$('hf').style.width=s+'%'}
+['hc','hd','hj'].forEach(i=>$(i).addEventListener('input',hu));hu();
+
+/* prediction */
+[['pc','pco',1],['pk','pko',0],['pd','pdo',0],['pm','pmo',0]].forEach(([a,b,f])=>$(a).addEventListener('input',()=>$(b).textContent=(+$(a).value).toFixed(f)));
+$('pf').addEventListener('submit',async e=>{e.preventDefault();
+const c=+$('pc').value,k=+$('pk').value,d=+$('pd').value,m=+$('pm').value,p=+$('pj').value||0,i=+$('pi').value||0,b=+$('pb').value||0,n=$('pn').value.trim(),w=B.w;
+const em=$('pe').value.trim();
+const render=(info,saved)=>{const s=info?Math.round(info.probability):calc(c,k,d,p,i,m,b,w);
+const col=s>=70?'var(--ok)':s>=45?'var(--mid)':'#a78bfa',lab=s>=70?'Strong position':s>=45?'Good progress':'Room to grow';
+const parts=[['CGPA',c/10*w[0],w[0]],['Technical skills',k/10*w[1],w[1]],['Core knowledge',d/10*w[2],w[2]],['Projects',Math.min(p,5)/5*w[3],w[3]],['Internships',Math.min(i,3)/3*w[4],w[4]],['Communication',m/10*w[5],w[5]]];
+const st=parts.filter(x=>x[1]/x[2]>=.7).map(x=>x[0]);const tips=[];if(b>0)tips.push('Clearing your backlogs will open doors to many more companies.');if(c<7)tips.push('Lifting your CGPA toward 7 opens more company shortlists.');if(d<7)tips.push('Revising your '+B.n+' core subjects will boost your confidence and your score.');if(k<7)tips.push(B.t);if(p<3)tips.push('Adding 2 to 3 projects will make your profile stand out.');if(i<1)tips.push('A short internship or industrial training is a great next boost.');if(m<7)tips.push('Mock interviews and group discussions will build your confidence.');
+const bd=info?(()=>{const mx=Math.max(...Object.values(info.importances));return '<h3 style="margin-top:18px">What matters most to the model</h3>'+Object.entries(info.importances).sort((a,b)=>b[1]-a[1]).map(([k2,v])=>'<div class="bar"><span>'+k2+'</span><div class="tr"><i style="width:'+(v/mx*100)+'%"></i></div><em>'+Math.round(v*100)+'%</em></div>').join('')})():'<h3 style="margin-top:18px">Score breakdown</h3>'+parts.map(x=>'<div class="bar"><span>'+x[0]+'</span><div class="tr"><i style="width:'+(x[1]/x[2]*100)+'%"></i></div><em>'+x[1].toFixed(1)+'/'+x[2]+'</em></div>').join('')+(b?'<div class="bar"><span>Backlog effect</span><div class="tr"><i style="width:'+Math.min(b*6,24)/24*100+'%;background:#a78bfa"></i></div><em>-'+Math.min(b*6,24)+'</em></div>':'');
+const note=info?'Predicted by a '+info.model+' ('+info.accuracy+' test accuracy, trained on '+info.source+').':'Demo formula weighted by branch. Run python server.py to use the real model.';
+const sv=saved?'Saved in History.':(saved===false?'Saving prediction to your account...':'');
+$('pres').innerHTML='<div class="ctr"><div style="color:var(--muted)">'+B.n+' placement probability'+(n?' for '+n.replace(/</g,'&lt;'):'')+'</div><div class="big" style="color:'+col+'">'+s+'%</div><div style="color:var(--muted)">'+lab+'</div></div><div class="meter" style="margin:16px 0"><i style="width:'+s+'%"></i></div>'+(st.length?'<h3>Your strengths</h3><div class="chips" style="margin-bottom:14px">'+st.map(x=>'<span class="chip ok">'+x+'</span>').join('')+'</div>':'')+'<h3>Your next steps</h3>'+(tips.length?tips:['Great profile. Keep polishing your resume.']).map(t=>'<div class="tip">'+t+'</div>').join('')+bd+'<small class="n">This is an estimate, and every next step above can raise it. '+note+'</small><small class="n">'+sv+'</small>'};
+render(null,false);$('pres').scrollIntoView({block:'start'});
+try{
+  // Identity comes from the active login session; no second login is needed.
+  let accountName=n, accountEmail=em;
+  if(!accountName || !accountEmail){
+    const profileResponse=await fetch(API+'/api/profile',{credentials:'same-origin'});
+    if(!profileResponse.ok) throw new Error('Please log in again before saving.');
+    const profile=await profileResponse.json();
+    accountName=accountName||profile.name||'';
+    accountEmail=accountEmail||profile.email||'';
+    if($('pn')) $('pn').value=accountName;
+    if($('pe')) $('pe').value=accountEmail;
+  }
+  const inputData={stream:B.n,branch:BN,student_data:{name:accountName,email:accountEmail,cgpa:c,technical:k,core:d,projects:p,internships:i,communication:m,backlogs:b}};
+  const score=Math.round(calc(c,k,d,p,i,m,b,w));
+  const response=await fetch(API+'/api/save-demo-prediction',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({input_data:inputData,prediction:{stream:B.n,prediction:score+'%',confidence:score,probability:score}})});
+  const savedData=await response.json();
+  if(!response.ok) throw new Error(savedData.error||'Could not save prediction.');
+  const status=$('pres').querySelector('.n:last-child');if(status)status.textContent='Saved in History.';
+}catch(err){const status=$('pres').querySelector('.n:last-child');if(status)status.textContent='Not saved: '+err.message;}
+});
+
+/* 5 YouTube videos */
+function videos(){const V=[['Qn_TgNluu7w','90 days placement preparation plan'],['vXPHm3YUn8U','Placements and internships in 3 months'],['VzBuZiXnCHk','Step by step campus placement guide'],['wJoTzmpjh_Y','Tell me about yourself, for freshers'],['AqVz5COhNzY','7 common interview questions for freshers']];
+return '<h3 style="margin-top:18px">5 YouTube videos to prepare</h3>'+V.map((v,i)=>'<a class="lk" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+v[0]+'"><b>'+(i+1)+'</b><span>'+v[1]+'<small>Watch on YouTube</small></span></a>').join('')}
+
+/* run forms from button click and Enter key, so they also work where form submit is blocked */
+document.querySelectorAll('form').forEach(f=>{const b=f.querySelector('button[type=submit]');if(!b)return;b.type='button';
+const go=()=>{if(f.reportValidity())f.dispatchEvent(new Event('submit',{cancelable:true}))};b.addEventListener('click',go);
+f.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();go()}})});
+
+/* chips helper: optional skill list lets Skill Gap show only skills for selected role */
+function chips(el,set,cb,items=SKILLS){
+  el.innerHTML='';
+  items.forEach(skill=>{
+    const b=document.createElement('button');
+    b.type='button';
+    b.className='chip'+(set.has(skill)?' sel':'');
+    b.textContent=skill;
+    b.setAttribute('aria-pressed',set.has(skill)?'true':'false');
+    b.onclick=()=>{
+      set.has(skill)?set.delete(skill):set.add(skill);
+      cb();
+    };
+    el.appendChild(b);
+  });
+}
+
+/* careers */
+const cs=new Set();
+function cr(){
+  if(!cs.size){$('cres').innerHTML='<p style="color:var(--muted)">Select at least one skill.</p>';return;}
+  $('cres').innerHTML=Object.entries(ROLES)
+    .map(([role,skills])=>[skills.filter(x=>cs.has(x)).length/skills.length*100,role])
+    .sort((a,b)=>b[0]-a[0])
+    .map(([pct,role])=>'<div class="bar"><span>'+role+'</span><div class="tr"><i style="width:'+pct+'%"></i></div><em>'+Math.round(pct)+'%</em></div>')
+    .join('');
+}
+chips($('cchips'),cs,cr);
+
+/* skill gap */
+const gs=new Set();
+$('grole').innerHTML=Object.keys(ROLES).map(role=>'<option>'+role+'</option>').join('');
+function gr(){
+  const q=ROLES[$('grole').value]||Object.values(ROLES)[0]||[];
+  const ok=q.filter(skill=>gs.has(skill));
+  const missing=q.filter(skill=>!gs.has(skill));
+  const pct=q.length?Math.round(ok.length/q.length*100):0;
+
+  chips($('gchips'),gs,gr,q);
+  $('glearn').style.display='none';
+  $('gok').innerHTML=ok.map(skill=>'<span class="chip ok">'+skill+'</span>').join('')||'<span style="color:var(--muted)">Pick your skills above to see them here</span>';
+  $('gmiss').innerHTML='';
+  missing.forEach(skill=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='chip miss';
+    button.textContent=skill;
+    button.onclick=()=>learn(skill);
+    $('gmiss').appendChild(button);
+  });
+  if(!missing.length)$('gmiss').innerHTML='<span style="color:var(--ok)">You have everything!</span>';
+  $('gbar').style.width=pct+'%';
+  $('gpct').textContent=pct+'%';
+}
+$('grole').addEventListener('change',gr);
+gr();
+['Communication','English speaking','Aptitude'].forEach(skill=>{
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='chip miss';
+  button.textContent=skill;
+  button.onclick=()=>learn(skill);
+  $('gsoft').appendChild(button);
+});
+
+/* YouTube learning picks: links open YouTube searches, not fixed video IDs */
+const CH={
+apna:['Apna College','Hindi, placement focused'],
+codewithharry:['CodeWithHarry','Hindi, beginner friendly, projects'],
+telusko:['Telusko','Java and Python'],
+fcc:['freeCodeCamp.org','Complete free courses'],
+kunal:['Kunal Kushwaha','Java and DSA'],
+abdul:['Abdul Bari','Clear algorithm concepts'],
+striver:['take U forward','Interview style problems'],
+gatesmashers:['Gate Smashers','Hindi, DBMS, OS, networks'],
+mosh:['Programming with Mosh','Structured beginner courses'],
+krish:['Krish Naik','Data science and ML'],
+codebasics:['codebasics','Data and ML tutorials'],
+neso:['Neso Academy','Clean topic-wise lectures'],
+nptel:['NPTEL','University-level free courses'],
+ekeeda:['Ekeeda','Engineering subject support'],
+leila:['Leila Gharani','Excel and Power BI'],
+chandoo:['Chandoo','Short Excel tutorials'],
+excelisfun:['ExcelIsFun','Detailed Excel lessons'],
+guy:['Guy in a Cube','Power BI from the basics'],
+learnit:['Learnit Training','Step-by-step software courses'],
+edna:['Enterprise DNA','Power BI and DAX'],
+wss:['The WallStreet School','Financial modeling'],
+tally:['Tally Solutions','Official Tally channel'],
+dearsir:['Dear Sir','Spoken English and confidence']
+};
+const CAT={
+python:['codewithharry','telusko','fcc'],ml:['krish','codebasics','fcc'],
+sql:['gatesmashers','fcc','mosh'],dsa:['apna','abdul','striver'],
+java:['kunal','telusko','apna'],sysd:['striver','apna','codewithharry'],
+web:['codewithharry','apna','fcc'],devops:['codewithharry','apna','fcc'],
+electronics:['neso','nptel','ekeeda'],electrical:['neso','nptel','ekeeda'],
+mech:['nptel','ekeeda','neso'],civil:['nptel','ekeeda'],chem:['nptel','ekeeda'],
+excel:['leila','chandoo','excelisfun'],powerbi:['guy','learnit','edna'],
+fin:['chandoo','excelisfun','wss'],tally:['tally'],comm:['dearsir','apna']
+};
+const RULES=[
+[/^python$|^pandas$|^numpy$|^matplotlib$|^data cleaning$|^scripting$/,'python'],
+[/machine learning|deep learning|^nlp$|^statistics$/,'ml'],
+[/^sql$|^dbms$|operating systems|computer networks/,'sql'],
+[/^dsa$/,'dsa'],[/^java$|^oop$/,'java'],[/system design/,'sysd'],
+[/html|javascript|^react$|^apis$/,'web'],[/^git$|^docker$|cloud/,'devops'],
+[/digital electronics|embedded c|microcontroller|^rtos$|^dsp$|communication systems|rf basics|^sensors$|cmos|verilog|pcb|circuit design|^networking$/,'electronics'],
+[/power systems|protection|control systems|power electronics|instrumentation|plc|^automation$/,'electrical'],
+[/thermodynamics|heat transfer|manufacturing|machine design|^cfd$|hvac|^cnc$|gd&t|^lean$|six sigma/,'mech'],
+[/rcc|steel design|surveying|site execution/,'civil'],
+[/process design|unit operations|p&id|hazop|^safety$|lab analysis/,'chem'],
+[/^excel$/,'excel'],[/power bi/,'powerbi'],
+[/financial modeling|valuation|financial statements/,'fin'],
+[/^tally$|^gst$|bookkeeping/,'tally'],
+[/communication|english|presentations|interviewing|negotiation|leadership/,'comm']
+];
+function catFor(skill){
+  const key=skill.toLowerCase();
+  for(const [pattern,category] of RULES)if(pattern.test(key))return category;
+  return null;
+}
+function learn(skill){
+  const yt=query=>'https://www.youtube.com/results?search_query='+encodeURIComponent(query);
+  const escapeHTML=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const channelIds=(CAT[catFor(skill)]||[]).slice(0,3);
+  const items=channelIds.map(id=>({name:CH[id][0],description:CH[id][1],query:CH[id][0]+' '+skill}));
+  const generic=[
+    [skill+' full course','Search: full course'],
+    [skill+' tutorial for beginners','Search: beginner tutorials'],
+    [skill+' in Hindi','Search: Hindi tutorials'],
+    [skill+' project for beginners','Search: practice project'],
+    [skill+' interview questions','Search: interview questions']
+  ];
+  for(let i=0;items.length<5&&i<generic.length;i++)items.push({name:generic[i][0],description:generic[i][1],query:generic[i][0]});
+  const panel=$('glearn');
+  panel.style.display='block';
+  panel.innerHTML='<h3>Learn '+escapeHTML(skill)+' on YouTube: 5 picks</h3>'+items.map((item,index)=>
+    '<a class="lk" target="_blank" rel="noopener" href="'+yt(item.query)+'"><b>'+(index+1)+'</b><span>'+escapeHTML(item.name)+'<small>'+escapeHTML(item.description)+'</small></span></a>'
+  ).join('')+'<small class="n">Each link opens YouTube search for that channel and skill. Choose a recent video, and follow one playlist to the end instead of jumping between many.</small>';
+  if(panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+/* interview prep */
+const IV_HR=[
+["Tell me about yourself.","I am [your name], a final-year [branch] student at [college] with a CGPA of [x]. I enjoy [one subject or area], and I built [project], where I [what you did and the result]. I also [internship, certificate or club]. I am looking for a role where I can use these skills and keep learning, which is why this opportunity interests me.","TCS, Infosys, HCL"],
+["Why do you want to join this company?","Research one real fact first, then say: I read that [company] works on [real area or product] and trains freshers well. My skills in [skill] match this role, and I want to learn on large real projects. I hope to contribute from my first year and grow with the company.","TCS, Infosys, Wipro"],
+["Tell me about your project.","Use four parts: problem, your role, technology, result. Example: My project predicts a student's placement chances. The problem was that students do not know where they stand. I trained a Random Forest model on student data, built the web interface and added career guidance. I learned data cleaning and model testing, and next I would train it on more real data.","TCS, HCL, Wipro"],
+["Why should we hire you?","I have the basics this role needs: [skill 1] and [skill 2], shown in my project [name]. I learn fast, I work well in a team, and I am ready to be trained. I will take responsibility for my tasks and finish them on time.","TCS"],
+["What are your strengths and weaknesses?","Strength: pick one that fits the job and prove it, for example: I learn new tools quickly, I learned Streamlit in a week for my project. Weakness: name a small real one and the fix, for example: I used to spend too long perfecting small details, so now I set time limits for each task.","Most campus drives"],
+["Where do you see yourself in 5 years?","I see myself as a skilled engineer who has handled real projects, learned the company's technologies deeply and taken on more responsibility. I want to grow within this field and company.","Most campus drives"],
+["Are you willing to relocate or work in shifts?","Yes, I am flexible. I understand freshers learn best by working where the projects are, and I am ready to relocate and work in shifts when needed. (Answer honestly. If you have a real limit, say it politely and offer what you can do.)","HCL, TCS"],
+["Tell me about a challenge you faced and how you solved it.","Use STAR. Situation: my model accuracy was low in my project. Task: improve it before the deadline. Action: I cleaned the data, tried different features and tested a Random Forest. Result: accuracy improved and I learned to test step by step.","Common in HR rounds"],
+["Do you have any questions for us?","Always ask something. Good examples: What does the training program for freshers look like? Which skills should I build before joining? How is performance measured in the first year? Do not ask about salary or leave first.","TCS, Infosys"],
+["What are your salary expectations?","I am more focused on learning and growth at this stage. I am open to the standard package offered to freshers for this role, and I trust the company's pay structure.","Common in HR rounds"]];
+const IV_T={
+"Computer Science (CSE)":[
+["What is OOP? Explain polymorphism.","OOP organizes code into objects. Its four pillars: encapsulation (data and methods together, details hidden), inheritance (reuse from a parent class), polymorphism (one name, many behaviors: overloading at compile time, overriding at run time) and abstraction (show only what is needed). Example: a Shape class has area(); Circle and Rectangle each override it.","Infosys, Wipro, Accenture"],
+["What is the difference between a list and an array?","An array has a fixed size, one data type and contiguous memory, so numeric work is fast. A list (for example in Python) can grow, can hold mixed types and is more flexible but uses more memory.","TCS"],
+["Difference between DELETE and TRUNCATE?","DELETE removes chosen rows with a WHERE clause, logs each row and can usually be rolled back. TRUNCATE removes all rows at once, has no WHERE clause, is faster and resets identity counters. DROP removes the whole table.","TCS"],
+["What are data types? Name some.","A data type tells the computer what kind of value a variable holds. Common ones: int, float, char, boolean and string, plus arrays and objects. Names differ by language, for example int, double in Java and int, float, str, list, dict in Python.","Infosys"],
+["What is normalization in a database?","Organizing tables to reduce repeated data and errors. 1NF: each cell holds one value. 2NF: no partial dependency on part of a key. 3NF: no dependency between non-key columns.","TCS, Wipro"],
+["Write a program to check a palindrome.","In Python: def is_palindrome(s): return s == s[::-1]. It compares the string with its reverse in O(n) time. Be ready to write it with two pointers too: compare the first and last characters and move inward.","Infosys (write any program)"],
+["How does a Random Forest work?","It builds many decision trees, each on a random sample of the data and a random set of features, then takes a majority vote (classification) or average (regression). Many different trees together reduce overfitting and give stable results. It also shows which features matter most.","Project round"]],
+"Electronics & Communication (ECE)":[
+["Explain your project and your area of interest.","State the problem, your block diagram, the components or software used, how you tested it and what you learned. Then link your area of interest (embedded, VLSI, communication) to the role. Be ready to explain every component you listed.","L&T (ECE)"],
+["Difference between a microprocessor and a microcontroller?","A microcontroller has CPU, memory and I/O on one chip and is used in embedded systems like washing machines. A microprocessor is only the CPU and needs external memory and I/O, as in computers. Microcontrollers are cheaper and lower power.","Core drives"],
+["What is a transistor and what are its types?","A transistor is a semiconductor device that works as a switch or an amplifier. Main types are BJT (current controlled, NPN and PNP) and MOSFET (voltage controlled), which is the base of digital circuits.","Core drives"],
+["Combinational vs sequential circuits?","The output of a combinational circuit depends only on the present inputs (adder, multiplexer). A sequential circuit also depends on past state and uses memory elements like flip-flops (counter, register) with a clock.","Core drives"],
+["What are PLC and SCADA?","A PLC is a rugged industrial computer that controls machines using ladder logic. SCADA is a supervisory system that monitors and controls many PLCs and sensors from a central screen (HMI), with data logging and alarms.","Siemens (automation)"]],
+"Electrical (EEE)":[
+["Explain the working of a transformer.","A transformer transfers power between circuits using electromagnetic induction. An AC current in the primary coil creates a changing magnetic flux in the core, which induces voltage in the secondary. Step-up has more secondary turns, step-down has fewer. Frequency stays the same.","Core drives"],
+["Difference between AC and DC motors?","DC motors give easy speed control and high starting torque but need brushes and maintenance. AC motors (induction) are simple, rugged and cheaper, and are widely used in industry. Speed control of AC motors uses drives (VFD).","Core drives"],
+["What is power factor and why does it matter?","Power factor is real power divided by apparent power (cos phi). A low value means more current for the same useful power, causing losses and penalties. It is improved with capacitor banks.","Core drives, L&T"],
+["Star vs delta connection?","In star, line voltage is root 3 times phase voltage and line current equals phase current. In delta, line current is root 3 times phase current and line voltage equals phase voltage. Star-delta starters reduce starting current of motors.","Core drives"],
+["Difference between a fuse and an MCB?","A fuse melts once on overload and must be replaced. An MCB trips on overload or short circuit and can be reset, so it is safer and more convenient. MCCBs are used for higher currents.","Core drives"]],
+"Mechanical (ME)":[
+["Difference between stress and strain?","Stress is internal force per unit area (N per square metre). Strain is change in length per original length and has no unit. Within the elastic limit their ratio is Young's modulus (E = stress / strain).","Core drives, L&T"],
+["Explain the four-stroke engine.","Intake: the piston moves down and draws in air-fuel mixture. Compression: the piston moves up and compresses it. Power: ignition pushes the piston down. Exhaust: the piston moves up and pushes out the gases. It takes two crankshaft revolutions per cycle.","Tata Motors, Ashok Leyland"],
+["What are the modes of heat transfer?","Conduction (through solids by direct contact), convection (through moving fluids) and radiation (as electromagnetic waves, needs no medium). Give one example of each, for example a hot rod, boiling water and sunlight.","Core drives"],
+["Casting vs forging vs machining?","Casting pours molten metal into a mould and suits complex shapes. Forging shapes hot or cold metal with force and gives stronger parts. Machining removes material with cutting tools for accurate dimensions and finish.","Core drives"],
+["Which CAD or analysis tools have you used?","Name the real tool (SolidWorks, AutoCAD, CATIA, ANSYS), the part or assembly you modelled, what you analyzed and one result. Never name a tool you cannot explain.","Core drives"]],
+"Civil (CE)":[
+["Difference between RCC and PCC?","PCC (plain cement concrete) is strong in compression but weak in tension. RCC (reinforced cement concrete) adds steel bars to take tension. PCC is used for leveling and under foundations, RCC for beams, columns and slabs.","L&T, Tata Projects"],
+["Types of foundations?","Shallow: isolated, strip, combined and raft, used when good soil is near the surface. Deep: pile and pier, used when soil near the surface is weak. Choice depends on soil bearing capacity and load.","L&T, Tata Projects"],
+["What is the slump test?","A field test for the workability of fresh concrete. Concrete is filled in a cone, the cone is lifted and the drop in height is measured. Higher slump means more workable concrete.","Site roles"],
+["Why is curing of concrete important?","Curing keeps concrete moist so cement hydrates fully, which gives strength and durability and reduces cracks. It is usually continued for about 7 to 14 days depending on the cement and conditions.","Site roles"],
+["What is a bar bending schedule (BBS)?","A table listing every reinforcement bar with its shape, diameter, length, number and weight. It guides cutting and bending on site and helps estimate steel quantity and cost.","Site and planning roles"]],
+"Chemical (CHE)":[
+["Mass transfer vs heat transfer?","Heat transfer moves energy because of a temperature difference. Mass transfer moves a component because of a concentration difference, as in absorption, distillation and extraction.","Core drives"],
+["How does a distillation column work?","The mixture is heated and vapor rises through trays or packing while liquid flows down. At each stage the lighter (low boiling) component moves up and the heavier moves down, so the top gives a purer light product and the bottom a heavy one.","Core drives"],
+["What is a P&ID?","A piping and instrumentation diagram shows all equipment, pipes, valves and control instruments of a process with tag numbers. It is used to design, operate and maintain a plant.","Process roles"],
+["What is HAZOP?","A Hazard and Operability study is a team review of a process, using guide words such as no, more or less, to find possible deviations, their causes and safeguards before accidents happen.","Process and safety roles"],
+["Laminar vs turbulent flow?","Laminar flow is smooth and layered (Reynolds number below about 2100 in pipes). Turbulent flow is chaotic with mixing (above about 4000). Reynolds number = density x velocity x diameter / viscosity.","Core drives"]]};
+const MGT=[
+["Sell me this pen.","Do not start with features. Ask what the customer needs: Do you write daily? Do you want comfort or style? Then link features to that need, for example a smooth grip for long writing. Finish by asking for the sale: Shall I pack it for you?"],
+["What is the difference between marketing and sales?","Marketing builds awareness and demand by understanding customers, branding and promotion. Sales turns that interest into actual purchases through direct conversations and closing deals. They work together."],
+["Explain the 4 Ps of marketing.","Product (what you sell), Price (what it costs and how it is positioned), Place (where and how customers can buy it) and Promotion (how you reach and persuade customers). Give one example, such as a mobile phone launch."],
+["What is SWOT analysis?","A tool to review a business: Strengths and Weaknesses are internal, Opportunities and Threats are external. Example for a small bakery: strength is fresh quality, weakness is limited space, opportunity is online orders, threat is a new competitor nearby."],
+["Tell me about a time you led a team or solved a conflict.","Use STAR. Situation: in a college event team two members disagreed on tasks. Task: finish on time. Action: I listened to both, divided work by strengths and set a daily check-in. Result: we finished on time and the event ran well. Use your own real example."]];
+IV_T["Commerce (BCom)"]=[
+["What is the difference between debit and credit?","Debit is the left side and credit is the right side of an account. Debit increases assets and expenses, credit increases liabilities, capital and income. Every transaction has equal debits and credits."],
+["What is GST?","Goods and Services Tax is an indirect tax on the supply of goods and services, introduced in India in 2017 to replace many earlier taxes. Main types are CGST, SGST and IGST."],
+["Balance sheet vs profit and loss account?","A balance sheet shows assets, liabilities and capital on a particular date. A profit and loss account shows income and expenses over a period and gives the profit or loss."],
+["What is depreciation?","The reduction in value of a fixed asset because of use, wear or time. Its cost is spread over the asset's life using methods such as straight line or written down value."],
+["Which Excel functions do you use?","Name only what you really use, for example SUM, IF, VLOOKUP or XLOOKUP and pivot tables, and give one example such as preparing a monthly expense summary."]];
+IV_T["Business Admin (BBA)"]=MGT;
+IV_T["MBA"]=[["Why did you choose an MBA and this specialization?","Give a clear reason and a link to your goal. Example: after my graduation and an internship in [area], I saw I enjoy [marketing, finance or HR]. The MBA gives me structured skills and projects in it, and I want a role like [target role]."]].concat(MGT);
+IV_T["Arts (BA)"]=[
+["Why should a company hire a BA graduate?","I bring strong communication, research and critical thinking, and I learn new topics quickly. Give one proof, for example: I wrote [article or report] and managed [event or page]. I am ready to learn the tools this role needs."],
+["How do you handle a tight deadline?","List the tasks, prioritize by importance, break work into small steps, start early and tell the team quickly if help is needed. Give a short real example."],
+["What is SEO?","Search Engine Optimization is improving a website or article so it ranks higher in search results, using relevant keywords, useful content, good titles, links and fast loading pages."],
+["How would you handle an angry customer?","Listen without interrupting, stay calm, apologize for the problem, find a solution or the right person who can, and follow up afterwards. The goal is to make the customer feel heard."],
+["Tell us about your writing or portfolio work.","Pick your best piece, explain the goal, your audience and what you did, and say what response it got. If you have none yet, start a small blog or page this week."]];
+IV_T["Information Technology (IT)"]=IV_T["Computer Science (CSE)"];
+$('ivyt').innerHTML=videos();
+let ivMode='hr',ivI=0;
+function ivShow(){const L=ivMode==='hr'?IV_HR:IV_T[BN],q=L[ivI%L.length];
+$('ivq').textContent=q[0];$('ivh').textContent='Model answer: '+q[1];$('ivh').style.display='none';$('ivhint').textContent='Show answer';
+$('ivc').textContent='Question '+(ivI%L.length+1)+' of '+L.length+(q[2]?'  |  Often reported at: '+q[2]:'');
+$('ivall').innerHTML=L.map(x=>'<details class="tip"><summary>'+x[0]+(x[2]?' <small style="color:var(--muted)">('+x[2]+')</small>':'')+'</summary><p style="margin-top:6px;color:var(--muted)">'+x[1]+'</p></details>').join('')}
+function ivSet(m){ivMode=m;ivI=0;$('ivhr').classList.toggle('sel',m==='hr');$('ivtech').classList.toggle('sel',m!=='hr');ivShow()}
+$('ivhr').onclick=()=>ivSet('hr');$('ivtech').onclick=()=>ivSet('t');
+$('ivnext').onclick=()=>{ivI++;ivShow()};
+$('ivhint').onclick=()=>{const h=$('ivh'),o=h.style.display==='none';h.style.display=o?'block':'none';$('ivhint').textContent=o?'Hide answer':'Show answer'};
+
+/* branch switching */
+function setBranch(n){BN=n;B=BR[n];ROLES=B.r;SKILLS=[...new Set(Object.values(ROLES).flat())].sort();
+cs.clear();gs.clear();chips($('cchips'),cs,cr);chips($('gchips'),gs,gr);
+$('grole').innerHTML=Object.keys(ROLES).map(r=>'<option>'+r+'</option>').join('');
+$('lk').textContent=B.k;$('ld').textContent=B.d;$('glearn').style.display='none';cr();gr();ivI=0;ivShow();
+$('pres').innerHTML='<h3>Tips for '+B.n+'</h3><div class="tip">Use your latest CGPA.</div><div class="tip">Rate skills honestly (0 beginner, 10 expert).</div><div class="tip">Count only completed internships or trainings.</div>'}
+$('branch').innerHTML=Object.keys(BR).map(b=>'<option>'+b+'</option>').join('');
+$('branch').addEventListener('change',e=>setBranch(e.target.value));setBranch(BN);
+
+/* companies by home state: [name, places, field] */
+const ST={
+"Punjab":[["Infosys","Mohali","IT"],["Quark","Mohali","Software"],["Trident Group","Barnala, Ludhiana","Textiles and paper"],["Hero Cycles","Ludhiana","Manufacturing"]],
+"Chandigarh":[["Infosys","Chandigarh","IT"],["Tech Mahindra","Chandigarh","IT"],["IDS Infotech","Chandigarh","IT services"],["Net Solutions","Chandigarh","Software"]],
+"Haryana":[["Maruti Suzuki","Gurugram, Manesar","Automobile"],["Hero MotoCorp","Gurugram, Dharuhera","Automobile"],["TCS","Gurugram","IT"],["Escorts Kubota","Faridabad","Machinery"]],
+"Himachal Pradesh":[["Cipla","Baddi","Pharma"],["Dr. Reddy's","Baddi","Pharma"],["Havells","Baddi","Electricals"],["SJVN","Shimla","Power"]],
+"Delhi":[["NTPC","New Delhi","Power"],["DMRC","New Delhi","Metro rail"],["Tata Power-DDL","Delhi","Electricity"],["BSES","Delhi","Electricity"]],
+"Uttar Pradesh":[["HCLTech","Noida, Lucknow","IT"],["TCS","Noida, Lucknow","IT"],["Samsung","Noida","Electronics"],["Tata Motors","Lucknow","Automobile"]],
+"Uttarakhand":[["BHEL","Haridwar","Heavy electricals"],["Tata Motors","Pantnagar","Automobile"],["Ashok Leyland","Pantnagar","Automobile"],["Hero MotoCorp","Haridwar","Automobile"]],
+"Rajasthan":[["Infosys","Jaipur","IT"],["Genpact","Jaipur","Business services"],["Bosch","Jaipur","Auto parts"],["Hindustan Zinc","Udaipur","Metals"]],
+"Gujarat":[["TCS","Ahmedabad, Gandhinagar","IT"],["Reliance Industries","Jamnagar","Refining and chemicals"],["Larsen & Toubro","Vadodara, Hazira","Engineering"],["Zydus","Ahmedabad","Pharma"]],
+"Maharashtra":[["TCS","Mumbai, Pune","IT"],["Infosys","Pune","IT"],["Tata Motors","Pune","Automobile"],["Persistent Systems","Pune, Nagpur","Software"]],
+"Madhya Pradesh":[["TCS","Indore","IT"],["Infosys","Indore","IT"],["VE Commercial Vehicles","Pithampur","Automobile"],["BHEL","Bhopal","Heavy electricals"]],
+"Bihar":[["TCS","Patna","IT"],["IndianOil","Barauni","Refinery"],["NTPC","Barh","Power"],["Sudha Dairy (COMFED)","Patna","Dairy"]],
+"Jharkhand":[["Tata Steel","Jamshedpur","Steel"],["Tata Motors","Jamshedpur","Automobile"],["SAIL","Bokaro","Steel"],["Central Coalfields","Ranchi","Mining"]],
+"West Bengal":[["TCS","Kolkata","IT"],["Cognizant","Kolkata","IT"],["Wipro","Kolkata","IT"],["ITC","Kolkata","Consumer goods"]],
+"Odisha":[["Infosys","Bhubaneswar","IT"],["TCS","Bhubaneswar","IT"],["NALCO","Bhubaneswar, Angul","Metals"],["Tata Steel","Kalinganagar","Steel"]],
+"Karnataka":[["Infosys","Bengaluru, Mysuru, Mangaluru","IT"],["Wipro","Bengaluru","IT"],["Bosch","Bengaluru","Engineering"],["HAL","Bengaluru","Aerospace"]],
+"Tamil Nadu":[["TCS","Chennai, Coimbatore","IT"],["Zoho","Chennai, Tenkasi","Software"],["Cognizant","Chennai, Coimbatore","IT"],["Ashok Leyland","Chennai, Hosur","Automobile"]],
+"Telangana":[["TCS","Hyderabad","IT"],["Infosys","Hyderabad","IT"],["Microsoft","Hyderabad","Software"],["Dr. Reddy's","Hyderabad","Pharma"]],
+"Andhra Pradesh":[["HCLTech","Vijayawada","IT"],["Tech Mahindra","Visakhapatnam","IT"],["Vizag Steel (RINL)","Visakhapatnam","Steel"],["Kia India","Anantapur district","Automobile"]],
+"Kerala":[["TCS","Kochi, Thiruvananthapuram","IT"],["Infosys","Thiruvananthapuram","IT"],["UST","Thiruvananthapuram, Kochi","IT"],["Cochin Shipyard","Kochi","Shipbuilding"]]};
+/* companies known for fresher hiring: [name, places, programme or fresher role, careers page] */
+const TOP=[["TCS","Mumbai, Pune, Bengaluru, Chennai, Hyderabad, Kolkata, Noida","NQT",""],
+["Infosys","Bengaluru, Mysuru, Pune, Hyderabad, Chennai, Mohali","InfyTQ and careers portal",""],
+["Wipro","Bengaluru, Hyderabad, Pune, Chennai, Kolkata","Elite / NLTH",""],
+["Cognizant","Chennai, Bengaluru, Hyderabad, Pune, Kolkata","GenC",""],
+["HCLTech","Noida, Chennai, Bengaluru, Lucknow, Madurai","Graduate engineer trainee","https://careers.hcltech.com"],
+["Accenture","Bengaluru, Gurugram, Mumbai, Pune, Hyderabad, Chennai","Associate software engineer","https://www.accenture.com/careers"],
+["Capgemini","Mumbai, Pune, Bengaluru, Hyderabad, Chennai, Noida","Analyst / trainee","https://www.capgemini.com/careers"],
+["Tech Mahindra","Pune, Hyderabad, Noida, Bengaluru, Chandigarh","Associate / trainee","https://careers.techmahindra.com"],
+["LTIMindtree","Mumbai, Pune, Bengaluru, Chennai, Hyderabad","Trainee engineer","https://www.ltimindtree.com/careers"],
+["Mphasis","Bengaluru, Pune, Chennai","Fresher analyst","https://www.mphasis.com/careers"],
+["IBM India","Bengaluru, Pune, Hyderabad, Gurugram","Associate roles","https://www.ibm.com/careers"]];
+function coCard(c,where){const a=document.createElement('a');a.className='lk';a.target='_blank';a.rel='noopener';a.href='https://www.google.com/search?q='+encodeURIComponent(c[0]+' careers freshers '+where);
+const t=document.createElement('span');t.textContent=c[0];const m=document.createElement('small');m.textContent=c[1]+(c[2]?'  |  '+c[2]:'')+'  |  Search careers';t.appendChild(m);a.appendChild(t);return a}
+/* preferred places and hiring alerts */
+let ME={name:'',email:'',states:[],seen:0};
+/* openings added by hand; checked 4 Dec 2026 on third-party sites. Add new ones here with a higher id. */
+const ALERTS=[{id:1001,company:'TCS iON NQT (qualifier test, not a direct job offer)',role:'December 2026 registration, test on 25 Dec',place:'',state:'All India',last_date:'2026-12-14',link:'https://www.tcsion.com/hub/national-qualifier-test/'}];try{ME=Object.assign(ME,JSON.parse(localStorage.getItem('prefs')))}catch(e){}
+const sel=new Set(ME.states);function keep(){try{localStorage.setItem('prefs',JSON.stringify(ME))}catch(e){}}
+$('an').value=ME.name;$('ae').value=ME.email;
+Object.keys(ST).forEach(n=>{const b=document.createElement('button');b.type='button';b.className='chip'+(sel.has(n)?' sel':'');b.textContent=n;b.onclick=()=>{sel.has(n)?sel.delete(n):sel.add(n);b.classList.toggle('sel');$('prmsg').textContent='Press "Save my places" to apply.'};$('cplaces').appendChild(b)});
+function note(t){const p=document.createElement('p');p.style.color='var(--muted)';p.textContent=t;return p}
+function coList(){const L=$('clist');L.innerHTML='';if(!ME.states.length)return L.appendChild(note('Select your places and save.'));
+ME.states.filter(n=>ST[n]).forEach(n=>{const h=document.createElement('h3');h.textContent=n;h.style.marginTop='10px';L.appendChild(h);ST[n].forEach(c=>L.appendChild(coCard(c,c[1])))})}
+const today=()=>new Date().toLocaleDateString('en-CA');
+const mine=()=>ME.states.length?ALERTS.filter(a=>(a.state==='All India'||ME.states.includes(a.state))&&(!a.last_date||a.last_date>=today())):[];
+function badge(){const n=mine().filter(a=>a.id>ME.seen).length;document.querySelector('a.l[href="#companies"]').textContent='Companies'+(n?' 🔔 '+n:'');$('toast').style.display=n&&!$('p-companies').classList.contains('on')?'block':'none';$('toast').textContent='🔔 '+n+' new hiring alert(s) for your places. Tap to see.'}
+function alertList(){const L=$('alist');L.innerHTML='';const M=mine();if(!M.length)L.appendChild(note(ME.states.length?'No hiring alerts for your places yet.':'Save your places to see alerts.'));
+M.forEach(a=>{const card=coCard([a.company+': '+a.role,[a.place,a.state].filter(Boolean).join(', '),a.last_date?'Apply by '+a.last_date:''],'');card.href=a.link;card.querySelector('small').textContent=card.querySelector('small').textContent.replace('Search careers','Open job link');L.appendChild(card);
+})}
+function seen(){if($('p-companies').classList.contains('on')&&mine().length){ME.seen=Math.max(ME.seen,...mine().map(a=>a.id));keep()}badge()}
+let told=0;
+function getAlerts(){const fresh=mine().filter(a=>a.id>ME.seen&&a.id>told);if(fresh.length){told=Math.max(...fresh.map(a=>a.id));try{if(Notification.permission==='granted')new Notification('CareerAI: '+fresh[0].company,{body:fresh[0].role})}catch(e){}}
+alertList();badge()}
+async function post(path,body){try{const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json();return r.ok?[true,j]:[false,j.error]}catch(e){return[false,'Run python server.py and open http://localhost:5000']}}
+$('prf').addEventListener('submit',async e=>{e.preventDefault();if(!sel.size){$('prmsg').textContent='Select at least one place.';return}
+try{if(Notification.permission==='default')Notification.requestPermission()}catch(err){}
+const[ok,j]=await post('/prefs',{name:$('an').value,email:$('ae').value,states:[...sel]});if(!ok){$('prmsg').textContent=j;return}
+Object.assign(ME,{name:j.name,email:j.email,states:j.states});keep();$('prmsg').textContent='Saved. You will see alerts for these places.';coList();getAlerts()});
+$('toast').onclick=()=>{show('companies');try{history.replaceState(null,'','#companies')}catch(e){}seen()};
+document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))setTimeout(seen,0)});
+TOP.forEach(c=>{const a=coCard([c[0],c[1],'Freshers: '+c[2]],'India');if(c[3]){a.href=c[3];a.querySelector('small').textContent=a.querySelector('small').textContent.replace('Search careers','Careers page')}$('ctop').appendChild(a)});coList();alertList();getAlerts();if(location.hash==='#companies')seen();
+
+/* history */
+let HD={predictions:[],users:[]},HT='predictions';
+const COLS={predictions:[['Date and time','time'],['Name','user'],['Email','email'],['Student','student'],['Branch','branch'],['CGPA','cgpa'],['Technical','technical'],['Core','core'],['Projects','projects'],['Internships','internships'],['Communication','communication'],['Backlogs','backlogs'],['Result %','probability']],
+users:[['Name','name'],['Email','email'],['Preferred places','places'],['First used','first_login'],['Last used','last_login'],['Times used','logins'],['Predictions','predictions']]};
+function drawHist(){const q=$('hq').value.toLowerCase(),all=HD[HT],L=all.filter(r=>[r.name,r.user,r.student,r.email,r.branch].join(' ').toLowerCase().includes(q)),t=$('htab'),cols=COLS[HT];
+t.innerHTML='';const add=(vals,tag)=>{const tr=t.insertRow();vals.forEach(v=>{const c=document.createElement(tag);c.textContent=v;c.style.cssText='padding:8px 12px;border-bottom:1px solid var(--line);text-align:left';tr.appendChild(c)})};
+add(cols.map(c=>c[0]),'th');L.forEach(r=>add(cols.map(c=>r[c[1]]),'td'));
+$('hmsg').textContent=all.length?L.length+' of '+all.length+' records shown. Saved in the database careerai.db.':'No records yet.'}
+async function loadHist(){try{const r=await fetch(API+'/history');if(!r.ok)throw 0;HD=await r.json();drawHist()}catch(e){HD={predictions:[],users:[]};$('htab').innerHTML='';$('hmsg').textContent='To see history, run python server.py and open http://localhost:5000'}}
+function tab(n){HT=n;$('hp1').classList.toggle('sel',n==='predictions');$('hp2').classList.toggle('sel',n==='users');drawHist()}
+$('hp1').onclick=()=>tab('predictions');$('hp2').onclick=()=>tab('users');
+$('hq').addEventListener('input',drawHist);$('hr').onclick=loadHist;if(location.hash==='#history')setTimeout(loadHist,0);
+
+/* chat: AI answers come from server.py; reply() is the offline fallback */
+const KB=[
+[/^(hi|hello|hey)/,'Hi! I can help with resumes, interviews, DSA, projects, roadmaps and career roles. What would you like to know?'],
+[/branch|course|ece|eee|electrical|mechanical|civil|chemical|bcom|bba|mba|commerce|arts|core job/,'Use the menu in the top bar to pick your branch or course (engineering branches, BCom, BBA, MBA or BA). Prediction, careers, skill gaps and interview questions all change to match it. Core branches value tools like AutoCAD, SolidWorks or MATLAB. Commerce and management roles value Excel, communication, internships and group discussion practice.'],
+[/resume|cv/,'Resume tips:\n- Keep it to one page\n- Lead with projects and skills, with measurable results\n- Use action verbs and match keywords from the job description\n- Add GitHub and LinkedIn links'],
+[/interview/,'Interview prep:\n- Revise DSA basics and your own projects\n- Practice explaining your approach out loud\n- Do mock interviews\n- Prepare "tell me about yourself" in 60 seconds'],
+[/dsa|leetcode|coding|algorithm/,'DSA plan: start with arrays and strings, then linked lists, stacks, queues, trees, graphs and basic DP. Solve 2 to 3 problems daily and review mistakes weekly.'],
+[/project/,'Good projects solve a real problem and show a full flow: data, model or logic, and a simple UI. Aim for 2 to 3 strong ones, host them, and write a clear README.'],
+[/roadmap|plan|start/,'Simple roadmap:\n1. Pick a target role\n2. Learn its core skills (see the Skill gap page)\n3. Build 2 to 3 projects\n4. Practice DSA and mock interviews\n5. Apply early and track every application'],
+[/salary|package|ctc/,'Pay varies a lot by company, city and role, so I cannot give a reliable number here. Check recent offers on placement reports from your college and job sites for your target role.'],
+[/python/,'Python is a strong base for data and AI roles. Learn the basics, then Pandas, NumPy and one ML library like scikit-learn, and build a small project with it.'],
+[/sql/,'SQL matters for analyst, data and backend roles. Practice SELECT, JOIN, GROUP BY, subqueries and window functions on real datasets.'],
+[/machine learning|ml\b|ai\b/,'For ML: learn Python, statistics, then scikit-learn (regression, classification, Random Forest). After that try deep learning and deploy one model as an app.']];
+function reply(q){q=q.toLowerCase();for(const r of Object.keys(ALLR)){if(q.includes(r.toLowerCase()))return r+' needs: '+ALLR[r].join(', ')+'.\nSwitch your branch in the top bar and open the Skill gap page to see what you still need.'}
+for(const [re,a] of KB)if(re.test(q))return a;return 'I can help with resumes, interviews, DSA, projects, roadmaps, or a role like Data Analyst. Try asking one of those.'}
+function add(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;$('msgs').appendChild(d);$('msgs').scrollTop=1e5}
+add('Hi! I am your career assistant. Ask me about resumes, interviews, DSA, projects or roles.','b');
+const hist=[];let warned=false;
+$('cf').addEventListener('submit',async e=>{e.preventDefault();const t=$('ci').value.trim();if(!t)return;add(t,'u');$('ci').value='';
+add('Typing...','b');const w=$('msgs').lastChild;let a=null,why='Python server is not running.';
+try{const r=await fetch(API+'/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:t,branch:BN,history:hist})});const j=await r.json();a=j.reply;why=j.error||why}catch(err){}
+if(a)hist.push({role:'user',text:t},{role:'bot',text:a});
+else{a=reply(t);if(!warned){a+='\n\n(Basic mode: '+why+')';warned=true}}
+w.textContent=a;$('msgs').scrollTop=1e5});
+if(typeof fetch==='function'){fetch(API+'/metrics').then(r=>r.json()).then(m=>{$('mstat').textContent='Real model connected: '+m.model+', '+m.accuracy+' test accuracy, trained on '+m.source+'.'}).catch(()=>{$('mstat').textContent='Demo mode: run python server.py to use the real Random Forest model.'})}
+
+// Mobile navigation menu
+const menuToggle = document.getElementById('menuToggle');
+const navMenu = document.getElementById('navMenu');
+if (menuToggle && navMenu) {
+  menuToggle.addEventListener('click', () => {
+    const opened = navMenu.classList.toggle('open');
+    document.body.classList.toggle('menu-open', opened);
+    menuToggle.setAttribute('aria-expanded', String(opened));
+    menuToggle.setAttribute('aria-label', opened ? 'Close navigation menu' : 'Open navigation menu');
+  });
+  navMenu.querySelectorAll('a.l').forEach(link => link.addEventListener('click', () => {
+    navMenu.classList.remove('open');
+    document.body.classList.remove('menu-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Open navigation menu');
+  }));
+}
+
+
+</script>
+</body>
+</html>

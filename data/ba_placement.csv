@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+BA_0001,BA,Psychology,6.66,92.46,36,55,12,0,4,6,Not Placed
+BA_0002,BA,Psychology,5.6,64.5,91,44,16,8,0,2,Not Placed
+BA_0003,BA,Economics,4.2,82.52,86,69,57,7,0,0,Not Placed
+BA_0004,BA,English,8.07,99.09,66,62,93,5,2,5,Placed
+BA_0005,BA,Economics,6.0,74.35,27,85,80,0,0,3,Not Placed
+BA_0006,BA,History,5.15,52.92,35,41,15,7,4,1,Not Placed
+BA_0007,BA,Political Science,4.26,65.03,78,31,71,7,4,1,Not Placed
+BA_0008,BA,English,6.38,54.43,50,66,69,8,0,6,Not Placed
+BA_0009,BA,Psychology,7.29,86.98,42,31,80,2,1,7,Not Placed
+BA_0010,BA,Economics,8.17,96.69,62,71,67,3,2,2,Placed
+BA_0011,BA,Psychology,8.05,96.8,51,64,94,2,2,6,Placed
+BA_0012,BA,English,4.42,79.31,95,23,80,5,0,4,Not Placed
+BA_0013,BA,Psychology,9.67,71.08,65,37,12,5,4,5,Not Placed
+BA_0014,BA,History,9.51,62.08,84,22,38,5,0,1,Not Placed
+BA_0015,BA,Economics,5.87,66.96,20,41,32,7,4,3,Not Placed
+BA_0016,BA,Psychology,6.32,82.74,41,87,14,4,0,7,Not Placed
+BA_0017,BA,English,7.27,50.91,79,38,96,5,1,7,Placed
+BA_0018,BA,Political Science,7.59,87.31,40,84,39,7,4,5,Not Placed
+BA_0019,BA,Economics,4.56,53.24,25,62,58,8,4,4,Not Placed
+BA_0020,BA,Political Science,7.02,94.4,67,42,42,8,1,4,Not Placed
+BA_0021,BA,Political Science,8.54,87.07,87,97,13,1,1,3,Placed
+BA_0022,BA,Psychology,5.4,83.02,62,28,49,0,3,4,Not Placed
+BA_0023,BA,English,7.04,91.65,70,99,96,7,4,7,Placed
+BA_0024,BA,Political Science,8.45,49.22,41,50,94,4,2,1,Not Placed
+BA_0025,BA,History,5.7,40.58,66,72,66,1,0,2,Not Placed
+BA_0026,BA,English,8.38,90.07,22,41,23,2,4,2,Not Placed
+BA_0027,BA,History,8.27,73.9,76,38,43,2,3,2,Not Placed
+BA_0028,BA,History,9.56,77.21,20,52,47,8,0,7,Placed
+BA_0029,BA,Psychology,4.65,64.81,36,61,77,3,2,3,Not Placed
+BA_0030,BA,Economics,7.88,94.98,46,66,94,1,2,7,Placed
+BA_0031,BA,Psychology,7.24,96.65,95,85,11,8,3,1,Placed
+BA_0032,BA,English,5.98,49.86,34,50,53,5,3,1,Not Placed
+BA_0033,BA,History,8.25,56.71,55,93,67,2,1,0,Placed
+BA_0034,BA,Psychology,9.53,52.28,38,99,77,5,0,2,Placed
+BA_0035,BA,Economics,6.44,54.03,64,49,30,3,1,1,Not Placed
+BA_0036,BA,Psychology,5.24,93.83,75,26,71,8,4,1,Not Placed
+BA_0037,BA,Economics,7.7,65.04,27,26,14,0,0,3,Not Placed
+BA_0038,BA,Economics,9.88,87.69,39,77,52,1,1,2,Placed
+BA_0039,BA,English,8.88,93.74,50,57,31,1,0,1,Placed
+BA_0040,BA,Political Science,8.9,49.68,24,29,53,7,3,2,Not Placed
+BA_0041,BA,Psychology,4.61,65.3,50,65,58,5,1,2,Not Placed
+BA_0042,BA,Economics,5.52,69.29,87,29,31,5,2,0,Not Placed
+BA_0043,BA,Economics,5.0,68.95,90,82,60,7,0,7,Not Placed
+BA_0044,BA,Political Science,8.52,59.76,35,72,68,2,4,2,Placed
+BA_0045,BA,Economics,9.66,81.61,72,76,28,5,3,3,Placed
+BA_0046,BA,Economics,5.77,47.58,78,65,77,7,3,4,Placed
+BA_0047,BA,English,8.8,49.28,72,95,90,3,2,5,Placed
+BA_0048,BA,English,9.4,97.21,81,97,92,5,3,3,Placed
+BA_0049,BA,English,8.81,73.55,94,36,56,4,4,2,Placed
+BA_0050,BA,Political Science,5.03,84.64,20,100,34,4,3,1,Not Placed
+BA_0051,BA,History,6.27,57.54,69,52,26,7,1,1,Not Placed
+BA_0052,BA,Psychology,9.49,64.09,32,51,14,6,2,0,Not Placed
+BA_0053,BA,History,6.38,62.38,60,75,78,8,2,5,Not Placed
+BA_0054,BA,Psychology,9.67,79.37,41,72,75,0,4,0,Not Placed
+BA_0055,BA,Political Science,4.1,69.1,57,58,98,1,0,7,Not Placed
+BA_0056,BA,Economics,4.19,48.33,29,38,32,4,0,2,Not Placed
+BA_0057,BA,Psychology,6.19,78.56,93,21,57,5,2,0,Placed
+BA_0058,BA,English,4.02,73.03,97,77,75,5,4,5,Not Placed
+BA_0059,BA,English,7.11,83.07,59,78,53,0,1,2,Not Placed
+BA_0060,BA,History,5.88,67.91,68,70,45,8,1,7,Not Placed
+BA_0061,BA,English,6.39,95.73,63,31,99,3,3,6,Not Placed
+BA_0062,BA,Economics,4.33,77.69,60,67,80,7,4,4,Not Placed
+BA_0063,BA,Economics,5.64,46.04,53,68,36,7,1,1,Not Placed
+BA_0064,BA,Psychology,6.73,46.4,27,47,59,7,2,4,Not Placed
+BA_0065,BA,Economics,8.92,67.43,22,76,16,6,0,2,Not Placed
+BA_0066,BA,Economics,9.11,92.65,98,27,28,8,2,6,Placed
+BA_0067,BA,Economics,4.07,46.29,49,20,27,0,0,6,Not Placed
+BA_0068,BA,Psychology,9.16,81.31,64,75,96,4,3,0,Placed
+BA_0069,BA,Political Science,5.11,97.76,26,26,13,7,3,6,Not Placed
+BA_0070,BA,Psychology,5.94,82.96,90,35,79,7,3,5,Not Placed
+BA_0071,BA,Psychology,8.03,41.65,68,21,75,0,2,4,Not Placed
+BA_0072,BA,English,9.43,58.5,50,41,84,3,4,0,Placed
+BA_0073,BA,History,6.88,99.83,28,37,40,3,2,6,Not Placed
+BA_0074,BA,Economics,7.92,68.56,79,41,39,4,1,3,Not Placed
+BA_0075,BA,Political Science,6.34,45.15,54,87,11,3,3,3,Not Placed
+BA_0076,BA,History,4.69,41.62,71,42,46,0,3,7,Not Placed
+BA_0077,BA,Economics,5.04,55.67,37,45,80,4,2,7,Not Placed
+BA_0078,BA,Political Science,7.47,70.71,84,77,62,1,1,3,Not Placed
+BA_0079,BA,History,8.04,48.96,69,43,55,2,4,1,Not Placed
+BA_0080,BA,Political Science,4.93,68.9,71,32,68,6,4,1,Not Placed
+BA_0081,BA,Political Science,9.78,98.76,38,80,86,5,1,3,Not Placed
+BA_0082,BA,Economics,7.57,74.8,96,45,74,1,4,2,Placed
+BA_0083,BA,Political Science,7.02,43.23,85,35,83,1,1,5,Not Placed
+BA_0084,BA,Political Science,7.95,75.8,56,27,14,6,0,1,Not Placed
+BA_0085,BA,English,6.4,89.48,90,27,20,1,3,3,Not Placed
+BA_0086,BA,Psychology,8.73,62.8,21,42,60,0,0,0,Not Placed
+BA_0087,BA,Political Science,7.47,99.37,55,47,38,4,1,1,Not Placed
+BA_0088,BA,History,6.22,84.9,20,46,41,5,0,3,Not Placed
+BA_0089,BA,History,6.02,56.97,22,67,15,6,3,6,Not Placed
+BA_0090,BA,History,4.89,77.33,43,86,11,7,2,6,Not Placed
+BA_0091,BA,Economics,6.24,49.01,69,77,40,4,2,4,Not Placed
+BA_0092,BA,Political Science,8.65,45.5,62,84,21,7,1,6,Placed
+BA_0093,BA,Political Science,8.58,60.4,48,73,60,2,0,7,Not Placed
+BA_0094,BA,History,9.87,87.25,62,69,29,7,4,4,Placed
+BA_0095,BA,Political Science,8.87,97.22,59,38,63,0,2,6,Not Placed
+BA_0096,BA,History,6.51,51.19,40,70,85,3,3,5,Not Placed
+BA_0097,BA,Economics,9.05,55.34,78,27,60,4,3,1,Placed
+BA_0098,BA,Political Science,8.73,96.63,36,84,67,4,2,1,Placed
+BA_0099,BA,English,5.61,69.19,68,95,16,4,2,7,Not Placed
+BA_0100,BA,Economics,4.24,62.03,57,82,48,4,2,4,Not Placed
+BA_0101,BA,Political Science,7.59,94.79,98,99,32,3,1,6,Not Placed
+BA_0102,BA,History,6.25,65.87,32,56,53,1,4,2,Not Placed
+BA_0103,BA,Economics,8.67,56.47,100,85,58,2,2,3,Placed
+BA_0104,BA,History,7.18,93.85,20,84,20,7,3,5,Placed
+BA_0105,BA,History,6.4,75.59,23,90,57,0,0,1,Not Placed
+BA_0106,BA,History,8.16,62.92,52,77,57,4,4,2,Placed
+BA_0107,BA,English,6.64,88.48,51,66,32,4,0,6,Not Placed
+BA_0108,BA,History,6.54,40.41,75,48,93,3,3,6,Not Placed
+BA_0109,BA,Economics,8.64,47.4,95,30,85,7,2,4,Not Placed
+BA_0110,BA,Psychology,4.41,86.88,69,31,63,7,3,5,Not Placed
+BA_0111,BA,Economics,8.87,55.53,97,41,13,3,2,1,Placed
+BA_0112,BA,Economics,7.78,58.99,61,93,12,4,3,6,Not Placed
+BA_0113,BA,Economics,5.43,66.41,32,59,22,0,2,7,Not Placed
+BA_0114,BA,Economics,7.1,71.49,66,45,79,3,3,2,Not Placed
+BA_0115,BA,History,8.13,42.25,69,54,58,5,3,4,Not Placed
+BA_0116,BA,Political Science,6.25,77.41,38,50,41,6,2,2,Not Placed
+BA_0117,BA,Economics,4.55,67.14,67,62,60,1,4,2,Not Placed
+BA_0118,BA,Economics,9.24,55.98,97,43,39,2,3,1,Not Placed
+BA_0119,BA,English,4.88,99.68,87,96,78,0,1,5,Not Placed
+BA_0120,BA,Political Science,7.41,47.61,68,71,19,2,4,7,Placed
+BA_0121,BA,Economics,9.09,90.3,86,40,25,2,1,7,Placed
+BA_0122,BA,Political Science,4.82,91.54,71,22,30,4,2,0,Not Placed
+BA_0123,BA,English,9.84,51.98,48,81,24,2,2,7,Not Placed
+BA_0124,BA,Psychology,5.39,53.4,81,26,32,2,4,5,Not Placed
+BA_0125,BA,History,8.98,44.84,21,83,45,8,3,6,Placed
+BA_0126,BA,History,8.11,70.17,66,90,90,4,3,6,Placed
+BA_0127,BA,Economics,9.46,76.7,80,84,62,3,4,0,Placed
+BA_0128,BA,English,5.96,60.4,66,37,42,7,3,3,Not Placed
+BA_0129,BA,Economics,9.2,60.9,35,61,25,4,2,5,Not Placed
+BA_0130,BA,History,7.31,69.39,66,91,10,3,0,5,Not Placed
+BA_0131,BA,Economics,8.81,54.21,46,58,81,7,1,6,Placed
+BA_0132,BA,History,9.81,91.91,50,35,32,6,0,1,Placed
+BA_0133,BA,Political Science,6.49,77.61,88,70,94,6,3,7,Placed
+BA_0134,BA,Political Science,4.08,57.09,69,49,82,3,3,1,Not Placed
+BA_0135,BA,History,8.69,50.8,43,70,51,6,1,2,Placed
+BA_0136,BA,Economics,8.15,62.05,78,73,22,6,1,2,Placed
+BA_0137,BA,Political Science,5.82,86.09,37,42,10,2,1,4,Not Placed
+BA_0138,BA,History,5.17,72.21,43,32,30,6,1,2,Not Placed
+BA_0139,BA,Political Science,6.06,55.13,30,68,44,3,3,0,Not Placed
+BA_0140,BA,Psychology,4.54,82.62,57,85,52,4,0,4,Not Placed
+BA_0141,BA,Economics,6.26,70.49,62,86,76,0,4,6,Not Placed
+BA_0142,BA,Psychology,7.38,80.29,57,86,86,3,0,6,Placed
+BA_0143,BA,Political Science,5.07,82.0,21,94,94,4,2,5,Not Placed
+BA_0144,BA,Political Science,8.92,82.27,25,77,87,8,2,7,Placed
+BA_0145,BA,Psychology,4.37,45.74,96,63,62,5,3,3,Not Placed
+BA_0146,BA,Psychology,5.26,44.98,24,61,98,1,2,6,Not Placed
+BA_0147,BA,English,8.01,54.82,27,46,49,3,2,4,Not Placed
+BA_0148,BA,Political Science,7.4,45.79,45,22,86,5,3,5,Not Placed
+BA_0149,BA,Psychology,5.87,48.98,30,59,13,1,0,7,Not Placed
+BA_0150,BA,History,4.31,84.9,32,20,47,6,1,0,Not Placed
+BA_0151,BA,Economics,4.85,49.63,76,81,12,6,2,6,Not Placed
+BA_0152,BA,Economics,8.42,91.06,82,24,10,5,1,4,Not Placed
+BA_0153,BA,Psychology,4.78,76.88,97,37,98,5,3,3,Not Placed
+BA_0154,BA,History,7.32,76.5,37,98,81,3,0,2,Placed
+BA_0155,BA,History,4.56,91.37,45,49,36,2,3,2,Not Placed
+BA_0156,BA,Economics,4.09,84.09,25,89,88,8,2,5,Not Placed
+BA_0157,BA,Psychology,7.31,75.12,73,58,94,5,2,1,Placed
+BA_0158,BA,History,8.5,71.04,97,29,96,6,3,0,Placed
+BA_0159,BA,Political Science,6.01,78.74,62,56,82,5,3,6,Placed
+BA_0160,BA,Psychology,9.31,78.22,65,41,44,0,0,4,Not Placed
+BA_0161,BA,Psychology,6.17,87.4,32,69,66,1,3,7,Not Placed
+BA_0162,BA,English,6.05,40.44,100,26,83,2,0,1,Not Placed
+BA_0163,BA,English,7.59,75.17,36,38,18,8,2,7,Placed
+BA_0164,BA,History,7.93,69.19,58,25,90,7,4,6,Placed
+BA_0165,BA,Psychology,9.96,79.48,47,81,57,1,2,6,Placed
+BA_0166,BA,History,8.78,64.08,54,96,54,0,1,4,Placed
+BA_0167,BA,Psychology,7.94,43.76,34,65,57,3,2,4,Not Placed
+BA_0168,BA,History,7.41,63.57,98,33,78,0,0,6,Not Placed
+BA_0169,BA,Political Science,7.34,93.01,70,78,64,4,1,0,Not Placed
+BA_0170,BA,English,4.28,68.15,71,70,13,0,0,1,Not Placed
+BA_0171,BA,Economics,5.57,54.61,29,86,77,8,4,2,Placed
+BA_0172,BA,Economics,6.8,75.6,82,80,74,8,0,6,Not Placed
+BA_0173,BA,Political Science,9.52,94.86,79,44,70,1,2,5,Placed
+BA_0174,BA,History,5.93,54.49,47,23,35,6,0,3,Not Placed
+BA_0175,BA,English,9.44,71.32,70,80,10,7,3,0,Placed
+BA_0176,BA,History,7.11,44.54,77,41,68,4,1,3,Not Placed
+BA_0177,BA,English,5.08,41.83,36,71,13,4,1,1,Not Placed
+BA_0178,BA,English,8.56,91.97,66,44,95,7,3,6,Placed
+BA_0179,BA,English,4.75,48.1,36,55,25,6,0,0,Not Placed
+BA_0180,BA,Psychology,9.96,41.61,23,49,20,2,2,1,Not Placed
+BA_0181,BA,History,6.83,41.08,97,93,47,7,2,7,Placed
+BA_0182,BA,Psychology,5.76,49.25,32,91,100,8,3,5,Placed
+BA_0183,BA,Political Science,4.27,82.55,43,70,31,5,1,6,Not Placed
+BA_0184,BA,Economics,7.73,63.19,50,91,85,5,1,1,Not Placed
+BA_0185,BA,Psychology,6.3,91.25,36,73,30,5,4,0,Not Placed
+BA_0186,BA,History,6.99,77.16,71,57,12,8,4,7,Not Placed
+BA_0187,BA,English,4.55,77.11,88,63,50,2,3,0,Not Placed
+BA_0188,BA,History,8.29,45.02,27,62,19,8,3,5,Not Placed
+BA_0189,BA,Political Science,6.52,67.1,65,89,89,8,3,3,Not Placed
+BA_0190,BA,English,5.24,89.56,57,49,23,1,3,0,Not Placed
+BA_0191,BA,History,5.39,63.03,55,23,52,8,4,2,Placed
+BA_0192,BA,English,9.76,45.47,83,37,13,0,0,4,Not Placed
+BA_0193,BA,English,6.05,86.03,36,41,48,6,1,2,Not Placed
+BA_0194,BA,Psychology,9.51,54.28,90,60,66,4,3,6,Placed
+BA_0195,BA,Psychology,6.03,57.75,65,26,27,8,4,4,Not Placed
+BA_0196,BA,Economics,7.16,52.26,74,81,27,7,4,5,Placed
+BA_0197,BA,Psychology,8.87,55.52,82,46,44,1,2,6,Placed
+BA_0198,BA,History,4.91,99.06,37,88,21,1,1,6,Not Placed
+BA_0199,BA,Psychology,8.22,44.39,77,52,76,1,0,0,Not Placed
+BA_0200,BA,English,8.58,51.37,62,30,14,4,2,2,Not Placed
+BA_0201,BA,Psychology,8.36,40.02,80,45,48,1,2,5,Not Placed
+BA_0202,BA,English,7.84,47.88,82,99,52,8,1,2,Placed
+BA_0203,BA,History,7.39,83.58,98,72,54,0,3,6,Placed
+BA_0204,BA,Political Science,4.95,88.78,52,51,96,0,0,4,Not Placed
+BA_0205,BA,History,8.63,86.63,78,40,54,6,2,3,Placed
+BA_0206,BA,English,6.4,63.78,24,20,31,1,1,1,Not Placed
+BA_0207,BA,History,7.55,87.88,50,46,95,1,0,2,Not Placed
+BA_0208,BA,Political Science,9.34,87.15,64,51,78,3,2,6,Placed
+BA_0209,BA,Psychology,6.77,97.28,64,86,72,5,2,4,Not Placed
+BA_0210,BA,Psychology,9.34,76.64,36,92,35,5,0,5,Not Placed
+BA_0211,BA,Psychology,6.32,46.04,24,74,35,3,2,2,Not Placed
+BA_0212,BA,Psychology,8.23,70.73,37,26,54,5,2,6,Placed
+BA_0213,BA,Economics,6.22,65.73,61,23,69,7,2,1,Not Placed
+BA_0214,BA,English,5.63,46.06,68,35,84,5,1,5,Not Placed
+BA_0215,BA,Political Science,8.31,74.59,48,96,90,7,2,0,Placed
+BA_0216,BA,History,9.73,80.72,43,27,39,1,2,7,Not Placed
+BA_0217,BA,Economics,5.72,68.39,49,74,70,3,0,0,Not Placed
+BA_0218,BA,Economics,4.34,70.41,30,82,58,4,1,1,Not Placed
+BA_0219,BA,English,6.28,71.52,74,55,16,7,1,5,Not Placed
+BA_0220,BA,English,9.63,97.8,92,82,32,1,1,3,Not Placed
+BA_0221,BA,History,7.47,86.01,94,90,52,7,2,2,Placed
+BA_0222,BA,Political Science,7.28,60.5,61,93,18,1,1,7,Placed
+BA_0223,BA,History,7.58,61.38,62,70,98,2,0,3,Placed
+BA_0224,BA,English,7.11,95.79,95,81,70,7,4,2,Placed
+BA_0225,BA,Political Science,6.41,57.26,82,88,65,6,2,6,Placed
+BA_0226,BA,Psychology,5.32,84.84,25,25,78,2,3,6,Not Placed
+BA_0227,BA,Psychology,9.53,41.59,62,54,14,4,4,7,Not Placed
+BA_0228,BA,Political Science,8.23,88.77,82,99,69,1,4,0,Placed
+BA_0229,BA,Psychology,7.61,96.25,70,49,44,8,3,0,Placed
+BA_0230,BA,English,6.58,77.63,77,22,18,3,2,3,Not Placed
+BA_0231,BA,English,6.72,85.75,95,47,97,2,2,4,Not Placed
+BA_0232,BA,Economics,4.48,82.95,30,57,43,7,0,5,Not Placed
+BA_0233,BA,Psychology,4.36,85.64,95,24,99,7,3,2,Not Placed
+BA_0234,BA,History,7.65,69.72,30,99,27,1,1,4,Placed
+BA_0235,BA,Political Science,4.34,88.47,60,27,46,4,2,0,Not Placed
+BA_0236,BA,Economics,7.39,53.09,62,34,67,0,0,3,Not Placed
+BA_0237,BA,Political Science,7.03,88.99,78,71,49,4,0,2,Not Placed
+BA_0238,BA,History,5.63,60.14,22,87,72,0,4,3,Not Placed
+BA_0239,BA,History,8.04,90.17,20,79,43,6,2,1,Not Placed
+BA_0240,BA,Political Science,6.15,44.75,22,78,67,8,3,1,Not Placed
+BA_0241,BA,Political Science,9.95,55.61,79,58,42,1,4,4,Not Placed
+BA_0242,BA,History,5.84,99.05,77,87,72,1,0,0,Not Placed
+BA_0243,BA,English,4.74,98.42,69,21,86,4,0,6,Not Placed
+BA_0244,BA,English,8.17,66.09,67,68,49,4,0,1,Not Placed
+BA_0245,BA,English,4.71,91.06,72,89,19,2,4,1,Not Placed
+BA_0246,BA,English,5.39,84.95,21,92,64,0,2,5,Not Placed
+BA_0247,BA,English,9.18,40.76,63,87,23,3,2,5,Not Placed
+BA_0248,BA,Political Science,6.17,65.94,20,30,25,4,0,3,Not Placed
+BA_0249,BA,English,5.21,54.08,93,59,76,6,3,7,Not Placed
+BA_0250,BA,Economics,4.26,78.63,61,22,92,1,1,2,Not Placed
+BA_0251,BA,English,5.66,85.2,86,56,21,6,0,7,Not Placed
+BA_0252,BA,Economics,7.09,98.21,79,20,28,0,2,3,Not Placed
+BA_0253,BA,Psychology,7.6,71.27,43,44,20,8,1,3,Not Placed
+BA_0254,BA,English,8.28,41.91,45,20,90,8,3,0,Placed
+BA_0255,BA,Political Science,4.62,75.83,23,90,74,8,3,0,Not Placed
+BA_0256,BA,English,5.29,83.28,27,27,23,7,0,0,Not Placed
+BA_0257,BA,History,8.89,55.86,52,33,72,7,3,4,Placed
+BA_0258,BA,Psychology,8.69,69.95,49,32,67,2,3,3,Not Placed
+BA_0259,BA,History,5.63,75.63,59,24,25,4,2,4,Not Placed
+BA_0260,BA,Political Science,9.27,46.23,94,77,68,1,3,5,Placed
+BA_0261,BA,Psychology,6.51,97.79,76,56,47,8,3,1,Placed
+BA_0262,BA,Economics,9.6,54.09,57,39,35,5,3,6,Not Placed
+BA_0263,BA,History,7.62,91.28,74,70,99,4,0,5,Placed
+BA_0264,BA,Economics,9.35,75.12,54,90,13,2,4,1,Not Placed
+BA_0265,BA,Psychology,7.26,95.43,31,95,43,5,4,2,Placed
+BA_0266,BA,Psychology,4.87,58.03,96,80,99,3,1,3,Not Placed
+BA_0267,BA,English,8.12,77.35,60,38,16,2,1,3,Not Placed
+BA_0268,BA,History,7.58,52.68,98,74,52,7,4,1,Placed
+BA_0269,BA,Economics,6.2,95.28,83,99,11,8,1,0,Not Placed
+BA_0270,BA,Political Science,8.38,58.6,63,54,38,5,3,4,Not Placed
+BA_0271,BA,Psychology,7.02,88.19,50,69,89,5,2,2,Placed
+BA_0272,BA,History,8.38,81.16,71,43,16,1,4,2,Placed
+BA_0273,BA,History,9.7,97.11,55,57,27,2,2,3,Not Placed
+BA_0274,BA,History,4.54,93.31,29,34,35,7,1,4,Not Placed
+BA_0275,BA,English,6.6,79.22,37,94,85,4,1,5,Not Placed
+BA_0276,BA,Political Science,5.61,42.91,58,71,17,1,1,2,Not Placed
+BA_0277,BA,Political Science,5.25,99.29,40,64,67,6,3,2,Not Placed
+BA_0278,BA,Political Science,5.27,62.7,79,70,10,1,2,4,Not Placed
+BA_0279,BA,Economics,7.86,50.09,79,46,89,2,2,2,Placed
+BA_0280,BA,Political Science,9.96,89.55,76,60,40,2,4,3,Placed
+BA_0281,BA,Economics,6.59,73.87,56,67,76,8,0,3,Not Placed
+BA_0282,BA,Political Science,7.36,97.28,88,65,67,5,2,4,Not Placed
+BA_0283,BA,Psychology,8.68,95.13,84,36,31,3,0,3,Placed
+BA_0284,BA,Political Science,4.16,80.67,42,43,100,4,3,5,Not Placed
+BA_0285,BA,History,9.82,45.1,20,23,76,1,4,4,Not Placed
+BA_0286,BA,Economics,9.12,78.89,30,43,54,1,2,0,Not Placed
+BA_0287,BA,Psychology,5.86,62.67,91,68,32,4,4,5,Not Placed
+BA_0288,BA,Economics,7.37,53.3,28,85,13,3,0,3,Not Placed
+BA_0289,BA,History,8.77,52.68,69,83,12,3,4,4,Placed
+BA_0290,BA,English,6.07,88.82,75,80,77,6,3,5,Placed
+BA_0291,BA,Psychology,5.4,96.73,28,31,60,2,3,4,Not Placed
+BA_0292,BA,Economics,8.87,50.49,75,66,44,1,2,2,Placed
+BA_0293,BA,English,9.67,59.77,91,100,74,5,0,3,Placed
+BA_0294,BA,Political Science,5.33,47.14,26,55,35,7,0,0,Not Placed
+BA_0295,BA,English,6.07,53.92,24,20,80,1,2,3,Not Placed
+BA_0296,BA,Political Science,9.26,82.99,25,82,32,0,0,3,Not Placed
+BA_0297,BA,Psychology,5.48,99.01,37,99,39,3,4,1,Not Placed
+BA_0298,BA,Psychology,7.53,47.32,88,27,20,7,4,6,Not Placed
+BA_0299,BA,History,7.46,52.89,38,86,92,3,2,6,Not Placed
+BA_0300,BA,Political Science,4.91,79.88,24,98,71,0,4,4,Not Placed
+BA_0301,BA,Psychology,4.36,82.76,56,77,24,3,4,3,Not Placed
+BA_0302,BA,Political Science,5.04,79.18,92,66,59,3,2,7,Not Placed
+BA_0303,BA,History,6.27,40.35,91,38,78,5,2,1,Not Placed
+BA_0304,BA,Psychology,5.33,94.57,81,64,67,3,2,6,Not Placed
+BA_0305,BA,Psychology,4.31,96.64,52,42,67,3,4,1,Not Placed
+BA_0306,BA,History,6.61,48.76,68,68,87,6,0,3,Not Placed
+BA_0307,BA,English,6.64,98.82,23,39,98,2,3,1,Not Placed
+BA_0308,BA,Psychology,8.47,87.27,29,99,96,2,0,0,Not Placed
+BA_0309,BA,History,9.48,61.58,21,47,93,6,2,7,Placed
+BA_0310,BA,Political Science,5.22,99.16,20,91,38,7,1,2,Not Placed
+BA_0311,BA,Psychology,5.29,72.35,41,37,55,1,2,1,Not Placed
+BA_0312,BA,Psychology,5.9,58.06,34,78,37,4,2,0,Not Placed
+BA_0313,BA,Economics,7.5,44.48,54,37,99,4,3,3,Placed
+BA_0314,BA,Political Science,8.7,43.67,96,71,48,6,0,1,Placed
+BA_0315,BA,Political Science,8.28,57.96,67,28,21,0,4,2,Not Placed
+BA_0316,BA,Psychology,5.85,69.58,79,63,65,2,2,6,Not Placed
+BA_0317,BA,Economics,7.0,95.97,74,45,10,3,3,4,Not Placed
+BA_0318,BA,History,7.03,65.46,75,50,94,6,0,5,Not Placed
+BA_0319,BA,Political Science,6.21,41.7,91,27,71,5,3,5,Not Placed
+BA_0320,BA,English,8.59,70.06,88,58,90,7,4,6,Placed
+BA_0321,BA,Political Science,7.2,58.25,51,74,69,2,4,6,Not Placed
+BA_0322,BA,Psychology,5.89,53.53,49,94,61,8,4,6,Placed
+BA_0323,BA,English,5.53,50.11,73,74,81,4,2,2,Not Placed
+BA_0324,BA,Political Science,7.71,58.64,54,61,65,3,4,4,Placed
+BA_0325,BA,English,6.43,97.11,69,26,20,2,1,2,Not Placed
+BA_0326,BA,Psychology,9.72,51.25,80,95,34,4,0,7,Placed
+BA_0327,BA,Political Science,9.79,58.34,84,71,43,0,2,3,Placed
+BA_0328,BA,Economics,6.08,84.22,44,31,82,0,1,6,Not Placed
+BA_0329,BA,Political Science,4.57,83.0,55,63,53,4,4,4,Not Placed
+BA_0330,BA,Psychology,8.74,68.11,73,81,68,2,4,7,Placed
+BA_0331,BA,Political Science,6.0,49.67,30,91,73,3,4,0,Not Placed
+BA_0332,BA,Economics,9.32,65.37,98,72,37,4,0,4,Not Placed
+BA_0333,BA,Economics,4.31,40.43,87,100,55,4,4,4,Placed
+BA_0334,BA,Economics,5.36,71.87,43,31,29,5,4,5,Not Placed
+BA_0335,BA,Political Science,5.12,61.68,55,41,17,6,3,5,Not Placed
+BA_0336,BA,English,6.81,83.74,60,77,90,2,0,3,Not Placed
+BA_0337,BA,Economics,7.85,57.22,24,81,41,4,2,4,Not Placed
+BA_0338,BA,English,7.15,43.9,64,75,44,4,0,5,Not Placed
+BA_0339,BA,English,4.73,42.55,21,78,46,5,2,5,Not Placed
+BA_0340,BA,Psychology,5.46,74.99,84,24,85,7,1,1,Not Placed
+BA_0341,BA,History,4.51,81.69,85,42,25,7,3,5,Not Placed
+BA_0342,BA,Political Science,4.17,94.9,63,100,23,0,0,3,Not Placed
+BA_0343,BA,English,7.57,52.97,36,42,95,0,3,4,Not Placed
+BA_0344,BA,Economics,4.42,58.83,58,97,82,4,0,7,Not Placed
+BA_0345,BA,History,8.69,66.4,31,91,17,6,3,1,Placed
+BA_0346,BA,English,5.15,98.84,51,70,89,5,0,7,Not Placed
+BA_0347,BA,Economics,4.41,66.11,31,57,77,7,0,2,Not Placed
+BA_0348,BA,Economics,5.11,98.65,31,54,75,4,4,6,Not Placed
+BA_0349,BA,English,8.06,82.16,97,64,24,3,3,4,Placed
+BA_0350,BA,Political Science,4.51,96.3,86,66,82,5,3,1,Not Placed
+BA_0351,BA,English,5.04,46.36,54,59,11,2,0,2,Not Placed
+BA_0352,BA,Economics,6.38,81.44,67,46,86,6,4,3,Not Placed
+BA_0353,BA,English,7.27,45.33,36,41,68,6,3,5,Not Placed
+BA_0354,BA,Economics,5.47,63.95,32,87,36,2,1,3,Not Placed
+BA_0355,BA,Political Science,8.33,79.94,29,34,54,4,3,1,Not Placed
+BA_0356,BA,English,6.98,44.39,76,83,72,8,0,5,Placed
+BA_0357,BA,Economics,5.51,51.15,73,26,17,5,1,4,Not Placed
+BA_0358,BA,English,5.1,70.91,28,79,14,2,2,1,Not Placed
+BA_0359,BA,Psychology,8.82,51.18,30,80,88,6,1,7,Not Placed
+BA_0360,BA,English,9.5,94.52,81,89,19,5,4,3,Placed
+BA_0361,BA,Psychology,8.79,95.86,81,57,100,7,0,2,Placed
+BA_0362,BA,Economics,8.7,52.16,29,37,99,3,0,3,Not Placed
+BA_0363,BA,English,6.45,78.1,42,58,13,8,2,4,Not Placed
+BA_0364,BA,Political Science,8.96,98.36,20,65,71,2,1,5,Not Placed
+BA_0365,BA,Political Science,4.91,86.81,78,47,99,0,2,5,Not Placed
+BA_0366,BA,Political Science,7.19,86.41,44,76,18,4,2,4,Not Placed
+BA_0367,BA,History,5.08,57.99,96,88,20,4,3,4,Not Placed
+BA_0368,BA,Economics,7.4,62.93,20,23,24,5,0,6,Not Placed
+BA_0369,BA,History,4.26,59.2,22,95,70,3,0,4,Not Placed
+BA_0370,BA,English,8.67,79.02,30,52,17,7,1,7,Not Placed
+BA_0371,BA,Psychology,5.26,77.74,84,92,61,1,0,5,Not Placed
+BA_0372,BA,English,7.2,75.66,50,35,75,8,1,4,Not Placed
+BA_0373,BA,Political Science,7.34,70.55,27,71,84,8,4,1,Not Placed
+BA_0374,BA,English,8.33,57.86,69,84,80,3,1,7,Placed
+BA_0375,BA,Psychology,4.26,89.24,77,35,100,3,1,4,Not Placed
+BA_0376,BA,Political Science,4.05,79.11,92,93,40,4,1,5,Not Placed
+BA_0377,BA,Economics,5.86,66.38,43,88,37,2,1,3,Not Placed
+BA_0378,BA,Economics,8.49,62.02,85,77,20,6,0,0,Placed
+BA_0379,BA,English,9.67,47.55,99,85,13,6,4,4,Placed
+BA_0380,BA,Political Science,7.27,44.74,40,77,90,6,4,5,Placed
+BA_0381,BA,English,5.92,58.91,37,53,99,3,4,0,Not Placed
+BA_0382,BA,Psychology,6.08,70.91,38,43,35,8,4,3,Not Placed
+BA_0383,BA,History,7.85,74.84,43,31,16,7,0,2,Not Placed
+BA_0384,BA,Psychology,4.83,78.96,47,95,100,3,4,0,Not Placed
+BA_0385,BA,English,7.33,46.66,42,29,79,4,4,4,Not Placed
+BA_0386,BA,Psychology,8.56,66.13,99,59,96,3,4,7,Placed
+BA_0387,BA,Economics,6.15,66.7,27,92,75,3,1,3,Not Placed
+BA_0388,BA,Political Science,5.3,91.67,60,48,44,1,1,3,Not Placed
+BA_0389,BA,History,7.99,71.02,88,75,100,2,4,6,Placed
+BA_0390,BA,Economics,6.96,54.59,61,95,71,1,0,4,Not Placed
+BA_0391,BA,History,8.75,56.06,63,47,46,6,4,4,Placed
+BA_0392,BA,History,7.68,68.17,51,78,69,6,1,1,Not Placed
+BA_0393,BA,History,9.25,75.06,43,86,45,3,3,7,Placed
+BA_0394,BA,Political Science,8.59,99.86,58,51,77,7,3,1,Placed
+BA_0395,BA,Economics,6.11,41.05,74,74,43,1,3,5,Not Placed
+BA_0396,BA,Psychology,4.63,43.91,78,68,36,7,1,7,Not Placed
+BA_0397,BA,English,6.71,65.23,28,83,40,2,0,0,Not Placed
+BA_0398,BA,Psychology,5.07,67.09,95,40,74,5,4,4,Not Placed
+BA_0399,BA,Psychology,8.9,70.67,56,45,66,4,0,1,Not Placed
+BA_0400,BA,Psychology,8.25,85.38,69,48,73,8,1,3,Placed
+BA_0401,BA,Political Science,6.31,95.67,58,88,30,7,0,2,Not Placed
+BA_0402,BA,History,6.74,49.84,61,81,94,5,4,7,Placed
+BA_0403,BA,History,5.88,98.13,49,70,94,3,4,2,Not Placed
+BA_0404,BA,Economics,9.5,47.52,46,66,15,1,1,3,Not Placed
+BA_0405,BA,Political Science,5.92,95.04,32,45,52,1,3,0,Not Placed
+BA_0406,BA,History,4.41,75.03,80,45,40,8,3,4,Not Placed
+BA_0407,BA,History,5.98,40.71,71,100,30,7,3,3,Not Placed
+BA_0408,BA,History,9.18,90.77,92,20,95,5,1,4,Placed
+BA_0409,BA,English,9.71,61.35,24,26,12,6,4,5,Not Placed
+BA_0410,BA,Economics,6.26,40.79,41,54,37,8,1,3,Not Placed
+BA_0411,BA,English,7.98,46.23,42,47,78,3,4,5,Not Placed
+BA_0412,BA,Political Science,7.23,40.95,95,39,71,2,2,5,Not Placed
+BA_0413,BA,Economics,8.7,69.82,47,73,11,0,3,7,Not Placed
+BA_0414,BA,Economics,9.0,82.52,74,81,79,7,0,7,Placed
+BA_0415,BA,English,7.17,61.98,48,87,69,5,1,5,Placed
+BA_0416,BA,Political Science,7.6,87.94,30,47,16,1,3,4,Not Placed
+BA_0417,BA,Psychology,9.12,90.75,100,73,23,2,2,6,Placed
+BA_0418,BA,History,9.57,40.08,30,91,53,5,1,7,Not Placed
+BA_0419,BA,History,6.63,81.48,73,29,95,5,2,3,Not Placed
+BA_0420,BA,History,7.22,62.21,100,65,69,5,2,1,Not Placed
+BA_0421,BA,Economics,6.4,86.94,28,27,59,6,4,4,Not Placed
+BA_0422,BA,History,7.04,64.51,97,87,56,3,0,6,Not Placed
+BA_0423,BA,Political Science,7.65,59.09,64,57,45,0,4,1,Not Placed
+BA_0424,BA,Economics,4.83,67.9,61,68,58,4,0,6,Not Placed
+BA_0425,BA,Psychology,9.09,58.72,95,55,76,7,1,0,Placed
+BA_0426,BA,Economics,4.48,59.09,42,94,61,6,4,6,Not Placed
+BA_0427,BA,Political Science,7.03,73.87,46,26,59,7,0,3,Not Placed
+BA_0428,BA,Economics,6.59,92.68,26,79,46,4,1,5,Not Placed
+BA_0429,BA,History,9.07,67.95,71,48,78,6,2,4,Not Placed
+BA_0430,BA,Political Science,9.02,64.26,53,56,81,3,2,4,Placed
+BA_0431,BA,Economics,5.98,43.28,88,41,89,8,4,7,Placed
+BA_0432,BA,Economics,8.67,54.96,61,62,51,2,2,5,Not Placed
+BA_0433,BA,English,6.56,60.39,69,82,79,2,2,2,Placed
+BA_0434,BA,Economics,4.23,68.8,84,92,16,2,4,0,Not Placed
+BA_0435,BA,Economics,8.27,48.3,41,90,22,5,2,4,Not Placed
+BA_0436,BA,History,4.34,85.68,25,100,43,6,3,5,Not Placed
+BA_0437,BA,History,9.55,50.14,39,25,64,2,1,3,Not Placed
+BA_0438,BA,Economics,6.08,60.62,33,55,17,7,0,7,Not Placed
+BA_0439,BA,Economics,9.42,46.26,70,81,14,2,2,0,Not Placed
+BA_0440,BA,English,9.84,83.69,32,56,47,5,1,4,Placed
+BA_0441,BA,History,6.48,57.71,42,98,66,1,2,1,Not Placed
+BA_0442,BA,History,5.87,99.19,27,55,51,6,0,3,Not Placed
+BA_0443,BA,Political Science,9.16,90.4,56,33,22,6,3,5,Placed
+BA_0444,BA,Economics,6.55,90.3,51,49,25,3,1,0,Not Placed
+BA_0445,BA,Political Science,9.39,44.04,75,94,26,4,4,3,Placed
+BA_0446,BA,Economics,7.84,42.54,79,99,83,1,0,1,Not Placed
+BA_0447,BA,Economics,4.15,89.89,21,22,41,0,1,2,Not Placed
+BA_0448,BA,Political Science,9.98,99.17,62,67,53,0,2,6,Placed
+BA_0449,BA,Psychology,7.51,81.07,47,66,17,6,4,5,Not Placed
+BA_0450,BA,English,8.42,92.91,29,61,35,0,4,5,Not Placed
+BA_0451,BA,English,7.45,56.47,23,90,78,2,3,1,Not Placed
+BA_0452,BA,Political Science,9.61,71.32,97,82,76,4,1,7,Placed
+BA_0453,BA,English,8.31,68.3,37,31,47,3,0,2,Not Placed
+BA_0454,BA,Psychology,8.54,48.14,93,30,37,5,1,6,Placed
+BA_0455,BA,History,4.65,96.69,91,57,65,3,2,2,Not Placed
+BA_0456,BA,Economics,6.59,68.52,54,42,17,5,4,2,Not Placed
+BA_0457,BA,Economics,8.83,40.3,27,96,12,1,4,0,Not Placed
+BA_0458,BA,Economics,6.01,80.62,45,27,56,4,1,1,Not Placed
+BA_0459,BA,Political Science,5.49,43.28,22,53,55,5,0,1,Not Placed
+BA_0460,BA,History,4.87,66.32,57,58,34,0,4,2,Not Placed
+BA_0461,BA,History,8.59,62.68,68,40,84,8,1,0,Placed
+BA_0462,BA,History,7.86,47.64,83,63,37,3,4,6,Not Placed
+BA_0463,BA,Political Science,4.49,58.84,29,57,58,7,1,3,Not Placed
+BA_0464,BA,English,8.72,69.69,90,52,26,7,1,0,Not Placed
+BA_0465,BA,Economics,9.53,67.89,76,80,53,6,3,1,Placed
+BA_0466,BA,Political Science,6.0,53.12,21,84,13,7,0,4,Not Placed
+BA_0467,BA,Economics,4.4,89.82,43,98,49,0,2,3,Not Placed
+BA_0468,BA,Psychology,4.5,82.24,58,24,85,0,3,4,Not Placed
+BA_0469,BA,Psychology,4.83,91.45,23,30,90,7,4,0,Not Placed
+BA_0470,BA,Economics,4.87,99.23,48,92,91,6,1,4,Not Placed
+BA_0471,BA,Psychology,6.84,57.86,27,23,38,4,4,3,Not Placed
+BA_0472,BA,History,6.9,41.27,39,61,56,5,4,7,Not Placed
+BA_0473,BA,Economics,8.66,54.28,38,60,25,2,3,3,Not Placed
+BA_0474,BA,Economics,4.41,64.79,55,38,40,3,4,4,Not Placed
+BA_0475,BA,English,5.98,71.88,24,32,95,2,2,4,Not Placed
+BA_0476,BA,Economics,7.74,75.89,76,28,60,7,0,5,Not Placed
+BA_0477,BA,Political Science,6.91,51.28,90,57,53,8,1,4,Not Placed
+BA_0478,BA,Economics,8.51,89.76,20,48,59,4,0,3,Not Placed
+BA_0479,BA,History,5.79,52.97,85,82,31,2,4,4,Not Placed
+BA_0480,BA,English,5.43,45.48,21,83,95,7,2,2,Not Placed
+BA_0481,BA,History,6.37,67.09,91,73,25,6,1,0,Not Placed
+BA_0482,BA,English,7.12,42.09,75,53,35,6,4,7,Placed
+BA_0483,BA,History,4.93,63.6,62,58,22,6,2,5,Not Placed
+BA_0484,BA,English,9.14,75.52,23,59,56,1,2,5,Not Placed
+BA_0485,BA,English,5.05,94.97,44,55,52,0,3,7,Not Placed
+BA_0486,BA,English,9.19,53.28,22,58,31,4,0,3,Not Placed
+BA_0487,BA,Psychology,6.2,74.9,85,84,12,7,3,5,Not Placed
+BA_0488,BA,History,8.61,92.41,63,64,90,3,3,6,Placed
+BA_0489,BA,History,4.63,93.25,100,95,18,1,2,4,Not Placed
+BA_0490,BA,Psychology,8.7,83.93,65,20,79,6,1,1,Not Placed
+BA_0491,BA,History,8.12,89.14,66,20,27,0,0,7,Not Placed
+BA_0492,BA,Political Science,6.67,55.78,57,25,11,8,2,1,Not Placed
+BA_0493,BA,Political Science,4.63,80.07,67,27,76,8,3,4,Not Placed
+BA_0494,BA,English,8.99,92.9,87,90,33,3,2,1,Placed
+BA_0495,BA,Political Science,8.69,63.85,64,28,62,2,3,3,Not Placed
+BA_0496,BA,History,8.0,65.55,56,75,97,3,3,4,Placed
+BA_0497,BA,English,4.74,53.44,23,68,61,1,4,6,Not Placed
+BA_0498,BA,History,9.81,70.5,41,65,98,4,3,2,Placed
+BA_0499,BA,Economics,8.32,56.86,85,98,47,7,2,5,Placed
+BA_0500,BA,History,4.53,45.71,93,41,44,7,1,6,Not Placed
+BA_0501,BA,Economics,7.11,44.14,31,92,53,2,3,6,Not Placed
+BA_0502,BA,Psychology,8.54,69.85,39,92,52,1,0,6,Not Placed
+BA_0503,BA,Economics,5.51,41.24,66,91,32,6,2,4,Placed
+BA_0504,BA,Economics,8.48,78.6,26,87,64,7,2,5,Placed
+BA_0505,BA,Political Science,8.87,56.13,40,39,13,2,4,6,Not Placed
+BA_0506,BA,Psychology,7.12,59.14,45,55,20,8,0,1,Not Placed
+BA_0507,BA,History,4.29,42.19,76,53,95,5,2,3,Not Placed
+BA_0508,BA,Economics,5.16,80.73,25,98,64,0,1,1,Not Placed
+BA_0509,BA,History,8.36,79.46,22,53,39,1,0,4,Not Placed
+BA_0510,BA,English,4.05,46.14,46,70,29,6,1,7,Not Placed
+BA_0511,BA,Psychology,9.56,46.97,50,39,79,0,2,6,Not Placed
+BA_0512,BA,Economics,4.57,46.3,98,44,10,0,4,4,Not Placed
+BA_0513,BA,Psychology,9.42,77.58,43,81,61,2,1,0,Placed
+BA_0514,BA,History,8.59,92.11,20,43,83,2,3,5,Not Placed
+BA_0515,BA,Political Science,6.71,56.28,83,56,28,8,1,7,Not Placed
+BA_0516,BA,Economics,7.19,75.53,69,23,72,2,0,7,Not Placed
+BA_0517,BA,English,7.75,61.6,32,52,56,2,0,0,Not Placed
+BA_0518,BA,English,5.74,90.94,82,20,44,5,4,0,Not Placed
+BA_0519,BA,Psychology,8.24,89.34,64,51,78,2,1,6,Not Placed
+BA_0520,BA,Political Science,7.44,59.48,61,69,66,6,4,7,Not Placed
+BA_0521,BA,History,5.3,74.75,73,72,38,4,4,5,Placed
+BA_0522,BA,English,6.74,52.67,43,95,71,8,1,3,Placed
+BA_0523,BA,Economics,5.77,73.87,54,81,70,7,2,3,Not Placed
+BA_0524,BA,English,4.8,56.76,51,99,28,6,4,1,Not Placed
+BA_0525,BA,Political Science,4.42,70.93,43,41,58,6,4,5,Not Placed
+BA_0526,BA,Political Science,5.7,92.02,81,69,87,8,4,2,Placed
+BA_0527,BA,History,4.99,93.05,28,53,10,7,1,2,Not Placed
+BA_0528,BA,Political Science,5.67,57.32,42,45,72,4,1,5,Not Placed
+BA_0529,BA,History,6.87,88.5,32,44,11,0,0,7,Not Placed
+BA_0530,BA,Political Science,9.45,76.91,30,34,66,8,0,4,Not Placed
+BA_0531,BA,Economics,6.05,61.38,32,88,92,4,2,1,Not Placed
+BA_0532,BA,History,5.76,97.18,58,95,70,1,1,4,Not Placed
+BA_0533,BA,History,5.07,72.6,78,62,26,4,3,3,Not Placed
+BA_0534,BA,Economics,7.07,61.55,48,53,19,3,1,4,Not Placed
+BA_0535,BA,History,4.43,50.17,97,27,14,4,3,0,Not Placed
+BA_0536,BA,Psychology,8.08,43.88,93,59,25,3,1,2,Not Placed
+BA_0537,BA,Political Science,8.95,84.52,30,39,32,2,0,1,Not Placed
+BA_0538,BA,English,5.41,44.39,33,64,53,5,4,3,Not Placed
+BA_0539,BA,English,4.08,62.47,85,53,24,1,3,0,Not Placed
+BA_0540,BA,Economics,8.8,50.49,43,69,68,0,4,7,Placed
+BA_0541,BA,History,4.08,77.28,65,88,39,7,1,5,Not Placed
+BA_0542,BA,History,6.1,47.44,87,96,91,6,4,4,Placed
+BA_0543,BA,Psychology,9.09,63.8,95,85,52,3,2,6,Placed
+BA_0544,BA,Political Science,5.71,73.37,34,85,22,8,0,0,Not Placed
+BA_0545,BA,Psychology,5.14,73.47,21,35,81,0,1,5,Not Placed
+BA_0546,BA,History,8.87,65.89,69,63,94,3,2,1,Placed
+BA_0547,BA,English,7.68,96.59,76,86,20,5,2,1,Placed
+BA_0548,BA,Psychology,7.09,54.99,47,36,33,0,4,7,Not Placed
+BA_0549,BA,History,7.53,82.47,62,58,43,4,1,3,Not Placed
+BA_0550,BA,Psychology,9.16,79.96,100,50,22,6,0,0,Placed
+BA_0551,BA,Political Science,9.57,89.47,62,22,21,4,4,4,Not Placed
+BA_0552,BA,Economics,6.7,98.41,31,100,10,7,2,0,Not Placed
+BA_0553,BA,Economics,9.97,81.16,50,87,77,3,3,0,Placed
+BA_0554,BA,Psychology,9.14,74.64,74,82,93,1,1,7,Placed
+BA_0555,BA,Psychology,6.02,89.19,47,44,74,8,4,1,Not Placed
+BA_0556,BA,Economics,6.59,95.54,50,46,75,2,3,4,Not Placed
+BA_0557,BA,Political Science,8.57,81.03,34,53,12,0,4,7,Not Placed
+BA_0558,BA,English,6.44,53.83,64,47,65,4,4,3,Not Placed
+BA_0559,BA,Political Science,6.05,99.45,87,29,81,6,2,6,Not Placed
+BA_0560,BA,English,4.85,42.87,55,64,19,2,2,2,Not Placed
+BA_0561,BA,Economics,7.11,99.05,88,98,45,0,0,0,Not Placed
+BA_0562,BA,English,5.62,42.79,33,71,100,5,0,2,Not Placed
+BA_0563,BA,Psychology,7.43,56.69,46,43,50,7,2,2,Not Placed
+BA_0564,BA,Economics,5.9,87.74,28,68,35,0,1,4,Not Placed
+BA_0565,BA,Economics,5.56,43.57,43,96,51,3,0,7,Not Placed
+BA_0566,BA,Psychology,9.02,72.33,82,25,83,0,3,0,Not Placed
+BA_0567,BA,History,5.53,89.83,77,44,65,2,0,0,Not Placed
+BA_0568,BA,Political Science,5.42,47.03,26,25,88,8,3,5,Not Placed
+BA_0569,BA,Economics,8.17,90.72,96,33,10,0,2,0,Not Placed
+BA_0570,BA,History,8.62,53.02,72,74,83,1,4,4,Placed
+BA_0571,BA,Political Science,8.78,67.38,100,55,28,3,2,0,Not Placed
+BA_0572,BA,Psychology,7.61,81.53,45,41,79,2,4,4,Not Placed
+BA_0573,BA,Economics,4.11,86.73,56,42,49,3,1,5,Not Placed
+BA_0574,BA,English,7.47,88.33,78,91,32,0,2,2,Not Placed
+BA_0575,BA,Political Science,6.44,82.5,70,68,33,3,3,3,Not Placed
+BA_0576,BA,Political Science,4.99,53.89,35,51,51,1,2,2,Not Placed
+BA_0577,BA,History,4.99,97.29,85,52,91,4,2,4,Not Placed
+BA_0578,BA,English,9.93,72.29,76,68,96,4,4,5,Placed
+BA_0579,BA,Political Science,4.28,42.53,90,65,98,5,2,4,Not Placed
+BA_0580,BA,English,6.26,69.49,26,55,22,2,3,0,Not Placed
+BA_0581,BA,History,4.12,62.85,80,80,65,7,0,6,Not Placed
+BA_0582,BA,Political Science,9.05,81.44,73,81,27,3,1,3,Placed
+BA_0583,BA,English,7.89,76.13,88,70,76,0,4,7,Placed
+BA_0584,BA,Psychology,8.33,70.65,85,52,22,1,1,4,Not Placed
+BA_0585,BA,Political Science,8.77,69.61,25,24,42,5,4,4,Placed
+BA_0586,BA,Political Science,6.61,94.23,100,39,59,2,1,6,Not Placed
+BA_0587,BA,English,7.87,69.77,60,59,15,0,3,0,Not Placed
+BA_0588,BA,Psychology,7.57,94.37,38,59,62,6,4,3,Placed
+BA_0589,BA,Psychology,4.23,70.25,76,22,95,4,0,5,Not Placed
+BA_0590,BA,Psychology,7.63,73.21,95,76,35,0,0,3,Not Placed
+BA_0591,BA,History,8.87,40.15,63,71,97,5,3,4,Placed
+BA_0592,BA,Economics,8.08,55.75,30,70,72,5,2,1,Not Placed
+BA_0593,BA,English,4.43,86.59,92,39,89,0,0,1,Not Placed
+BA_0594,BA,Economics,6.21,88.32,85,91,51,2,0,3,Not Placed
+BA_0595,BA,History,7.26,80.15,87,81,47,0,1,0,Placed
+BA_0596,BA,History,9.61,91.26,73,50,95,0,0,5,Not Placed
+BA_0597,BA,Psychology,9.41,71.68,48,25,10,6,2,3,Not Placed
+BA_0598,BA,Psychology,9.88,98.39,73,65,45,4,0,1,Placed
+BA_0599,BA,Economics,8.25,69.56,71,68,90,6,0,4,Placed
+BA_0600,BA,English,8.04,70.32,80,65,41,2,2,3,Placed
+BA_0601,BA,English,7.68,71.87,33,41,57,2,2,3,Not Placed
+BA_0602,BA,Economics,6.26,60.43,44,97,51,5,3,4,Placed
+BA_0603,BA,Political Science,5.54,82.82,40,68,65,8,4,4,Not Placed
+BA_0604,BA,Economics,4.51,74.44,92,59,94,1,0,1,Not Placed
+BA_0605,BA,History,9.53,61.55,40,99,30,4,3,3,Placed
+BA_0606,BA,Political Science,5.87,95.94,29,89,24,4,2,3,Not Placed
+BA_0607,BA,Economics,4.88,40.42,43,65,13,1,1,2,Not Placed
+BA_0608,BA,Psychology,8.56,94.42,31,92,20,7,3,1,Placed
+BA_0609,BA,Political Science,9.51,47.41,63,54,60,2,4,5,Placed
+BA_0610,BA,Economics,9.48,85.33,74,31,59,4,2,6,Placed
+BA_0611,BA,Economics,4.57,40.24,32,63,55,0,1,6,Not Placed
+BA_0612,BA,History,4.33,77.95,57,32,14,8,1,4,Not Placed
+BA_0613,BA,Economics,8.72,71.0,40,30,78,4,0,4,Not Placed
+BA_0614,BA,Political Science,5.77,99.54,28,80,65,4,1,6,Not Placed
+BA_0615,BA,Psychology,6.46,77.55,99,40,21,8,0,7,Not Placed
+BA_0616,BA,Psychology,9.55,79.98,74,50,83,1,3,4,Placed
+BA_0617,BA,English,8.43,94.97,74,68,87,3,4,0,Placed
+BA_0618,BA,Political Science,6.66,45.0,91,30,51,4,0,1,Not Placed
+BA_0619,BA,Economics,5.8,54.95,88,81,28,6,3,0,Not Placed
+BA_0620,BA,Economics,9.57,90.68,33,78,87,0,3,6,Placed
+BA_0621,BA,Political Science,9.7,45.65,53,77,69,2,0,2,Not Placed
+BA_0622,BA,Psychology,6.9,97.65,48,53,20,3,3,0,Not Placed
+BA_0623,BA,Political Science,8.4,49.0,44,52,40,6,0,5,Not Placed
+BA_0624,BA,History,5.34,42.21,69,79,97,3,2,6,Not Placed
+BA_0625,BA,Political Science,4.55,52.3,61,66,41,6,0,0,Not Placed
+BA_0626,BA,English,8.59,68.14,26,96,17,0,1,3,Placed
+BA_0627,BA,Political Science,4.19,40.98,39,74,72,5,3,1,Not Placed
+BA_0628,BA,English,5.5,43.17,70,88,95,7,2,5,Not Placed
+BA_0629,BA,History,5.61,48.01,33,90,31,8,1,3,Placed
+BA_0630,BA,History,5.36,97.88,100,58,79,4,4,5,Not Placed
+BA_0631,BA,Psychology,5.01,41.81,76,88,52,6,3,3,Not Placed
+BA_0632,BA,History,7.93,60.07,62,81,52,2,4,0,Not Placed
+BA_0633,BA,English,5.41,90.2,42,77,97,8,0,6,Not Placed
+BA_0634,BA,Economics,7.49,83.33,65,94,26,3,1,5,Not Placed
+BA_0635,BA,Political Science,5.88,87.82,77,36,62,4,2,2,Not Placed
+BA_0636,BA,Psychology,5.18,74.31,66,68,53,0,0,4,Not Placed
+BA_0637,BA,Psychology,8.8,54.37,84,93,56,3,3,4,Placed
+BA_0638,BA,Psychology,8.52,51.44,30,25,56,6,2,5,Not Placed
+BA_0639,BA,Political Science,5.69,68.5,96,62,37,1,3,0,Not Placed
+BA_0640,BA,History,9.21,89.54,47,63,100,6,1,1,Placed
+BA_0641,BA,Political Science,8.67,68.83,26,70,86,6,3,7,Placed
+BA_0642,BA,Political Science,8.43,57.21,58,82,11,3,2,3,Placed
+BA_0643,BA,Political Science,5.76,96.2,24,65,84,1,0,5,Not Placed
+BA_0644,BA,History,9.19,61.27,70,60,76,8,3,0,Placed
+BA_0645,BA,English,5.79,82.35,62,51,21,6,3,1,Not Placed
+BA_0646,BA,Political Science,4.08,64.42,64,26,78,4,4,0,Not Placed
+BA_0647,BA,Political Science,9.76,89.33,21,80,18,2,1,4,Not Placed
+BA_0648,BA,History,7.91,70.83,40,26,98,8,1,4,Placed
+BA_0649,BA,Psychology,8.53,60.08,64,81,19,0,1,1,Not Placed
+BA_0650,BA,Political Science,8.24,89.02,58,100,64,6,1,2,Placed
+BA_0651,BA,Political Science,4.44,67.88,90,99,15,8,4,2,Not Placed
+BA_0652,BA,English,6.12,75.45,76,34,73,6,3,7,Not Placed
+BA_0653,BA,Psychology,4.35,95.83,90,44,32,8,1,2,Not Placed
+BA_0654,BA,Economics,7.96,88.12,32,83,29,4,0,7,Not Placed
+BA_0655,BA,Political Science,7.34,41.04,23,89,54,0,2,5,Not Placed
+BA_0656,BA,History,7.1,96.76,98,44,42,1,3,1,Not Placed
+BA_0657,BA,Psychology,9.45,74.13,99,26,78,6,2,2,Placed
+BA_0658,BA,History,4.14,92.21,47,61,27,4,0,3,Not Placed
+BA_0659,BA,Psychology,8.08,61.37,98,97,71,2,2,2,Not Placed
+BA_0660,BA,Economics,7.69,62.87,73,36,34,6,0,7,Not Placed
+BA_0661,BA,English,5.15,53.24,64,84,47,5,3,6,Not Placed
+BA_0662,BA,History,8.57,66.92,55,54,75,1,2,1,Not Placed
+BA_0663,BA,Political Science,4.73,62.19,90,39,28,7,2,2,Not Placed
+BA_0664,BA,English,7.85,46.72,20,23,57,4,1,5,Not Placed
+BA_0665,BA,History,9.91,86.79,80,23,28,7,4,2,Placed
+BA_0666,BA,English,4.84,60.13,23,53,85,5,4,4,Not Placed
+BA_0667,BA,Psychology,9.68,87.81,39,22,49,4,4,5,Placed
+BA_0668,BA,Psychology,5.47,70.8,73,64,57,5,4,3,Placed
+BA_0669,BA,English,8.52,40.77,38,48,63,4,2,1,Placed
+BA_0670,BA,Economics,9.08,41.9,75,82,13,7,2,2,Placed
+BA_0671,BA,Psychology,8.0,69.64,49,89,56,1,3,1,Placed
+BA_0672,BA,Political Science,9.72,41.49,97,21,27,2,0,2,Not Placed
+BA_0673,BA,Economics,6.07,98.87,93,57,79,0,2,1,Not Placed
+BA_0674,BA,History,9.27,49.5,87,28,27,1,4,7,Not Placed
+BA_0675,BA,Psychology,6.7,90.96,64,54,15,4,3,3,Not Placed
+BA_0676,BA,History,7.17,62.41,94,38,90,4,4,5,Placed
+BA_0677,BA,Economics,9.59,41.23,36,60,42,3,1,7,Placed
+BA_0678,BA,History,7.81,63.59,24,66,52,4,1,7,Placed
+BA_0679,BA,Psychology,6.16,80.27,82,82,27,0,4,1,Not Placed
+BA_0680,BA,Economics,9.47,41.62,34,41,29,8,2,7,Placed
+BA_0681,BA,Economics,9.87,80.96,35,59,30,3,4,7,Not Placed
+BA_0682,BA,History,5.83,76.51,28,60,60,8,0,4,Not Placed
+BA_0683,BA,History,9.47,61.54,93,25,62,0,3,4,Placed
+BA_0684,BA,History,5.56,69.84,98,27,73,6,2,0,Not Placed
+BA_0685,BA,Psychology,5.54,95.68,95,51,63,3,0,2,Not Placed
+BA_0686,BA,Economics,8.4,58.12,70,24,67,6,0,7,Not Placed
+BA_0687,BA,English,4.22,96.56,95,98,25,6,1,5,Not Placed
+BA_0688,BA,History,8.19,44.29,25,100,56,3,4,3,Placed
+BA_0689,BA,English,9.91,64.8,94,81,93,0,0,1,Not Placed
+BA_0690,BA,Political Science,7.53,54.08,76,29,85,0,1,4,Not Placed
+BA_0691,BA,History,8.25,47.1,24,80,17,0,4,2,Not Placed
+BA_0692,BA,Psychology,8.21,80.28,100,39,49,4,0,1,Not Placed
+BA_0693,BA,Psychology,5.88,56.55,66,76,23,8,1,4,Not Placed
+BA_0694,BA,History,4.31,57.83,38,66,73,7,0,1,Not Placed
+BA_0695,BA,History,5.97,76.73,80,62,77,0,3,0,Not Placed
+BA_0696,BA,Political Science,8.8,55.62,66,39,96,7,2,7,Placed
+BA_0697,BA,Political Science,7.62,53.39,64,56,22,2,1,3,Not Placed
+BA_0698,BA,History,4.44,75.76,28,98,33,8,3,0,Not Placed
+BA_0699,BA,Political Science,8.77,42.03,89,21,40,7,1,7,Placed
+BA_0700,BA,Political Science,8.76,79.32,53,99,65,4,0,6,Placed
+BA_0701,BA,Economics,6.89,89.31,65,41,63,7,1,1,Not Placed
+BA_0702,BA,History,4.3,49.2,20,98,78,0,0,0,Not Placed
+BA_0703,BA,Economics,8.66,49.66,57,85,54,6,1,3,Not Placed
+BA_0704,BA,Political Science,8.27,99.8,41,100,72,3,2,6,Placed
+BA_0705,BA,History,7.65,99.13,35,38,99,1,4,0,Not Placed
+BA_0706,BA,History,5.5,66.88,83,28,44,1,2,5,Not Placed
+BA_0707,BA,Psychology,7.84,52.11,26,82,37,1,0,4,Not Placed
+BA_0708,BA,Psychology,9.44,57.23,81,84,60,3,1,1,Placed
+BA_0709,BA,Psychology,4.68,91.25,69,93,47,5,3,4,Not Placed
+BA_0710,BA,Psychology,4.11,96.27,83,73,23,1,2,2,Not Placed
+BA_0711,BA,English,5.67,52.23,79,52,41,3,2,6,Not Placed
+BA_0712,BA,History,8.59,50.83,84,96,73,6,4,3,Placed
+BA_0713,BA,Psychology,9.87,93.11,90,45,53,5,3,4,Placed
+BA_0714,BA,Economics,4.86,81.89,48,72,42,2,3,3,Not Placed
+BA_0715,BA,Economics,5.88,46.96,47,85,82,2,1,1,Not Placed
+BA_0716,BA,English,9.63,79.38,91,68,72,7,2,3,Placed
+BA_0717,BA,Economics,4.72,46.36,86,28,44,6,3,4,Not Placed
+BA_0718,BA,Psychology,8.66,52.7,36,95,18,5,4,4,Placed
+BA_0719,BA,Political Science,8.38,93.99,85,64,80,8,1,0,Placed
+BA_0720,BA,Economics,7.97,54.92,100,72,19,8,1,5,Not Placed
+BA_0721,BA,English,9.6,45.08,82,86,55,3,4,6,Placed
+BA_0722,BA,Psychology,6.8,92.21,42,30,23,2,4,2,Not Placed
+BA_0723,BA,Psychology,9.91,72.78,70,42,38,5,4,7,Placed
+BA_0724,BA,History,9.85,44.61,22,91,66,6,2,5,Placed
+BA_0725,BA,Political Science,9.63,98.81,38,32,98,4,1,4,Not Placed
+BA_0726,BA,Economics,9.81,42.39,37,61,18,8,0,0,Placed
+BA_0727,BA,Economics,5.4,93.72,75,77,27,6,1,0,Not Placed
+BA_0728,BA,Political Science,5.94,47.06,49,81,66,4,2,7,Not Placed
+BA_0729,BA,History,4.57,47.58,26,89,79,1,4,0,Not Placed
+BA_0730,BA,Psychology,8.72,95.45,23,97,54,8,4,3,Placed
+BA_0731,BA,Political Science,6.5,80.57,57,49,56,1,1,1,Not Placed
+BA_0732,BA,History,5.51,89.77,70,31,19,4,4,1,Not Placed
+BA_0733,BA,Psychology,5.94,56.21,71,87,35,8,2,1,Not Placed
+BA_0734,BA,English,7.11,75.92,33,73,89,1,0,7,Not Placed
+BA_0735,BA,Political Science,4.65,98.2,53,38,15,6,1,3,Not Placed
+BA_0736,BA,English,9.41,77.61,21,42,65,2,3,3,Placed
+BA_0737,BA,Psychology,5.05,77.41,90,42,59,0,0,1,Not Placed
+BA_0738,BA,History,6.64,87.51,54,37,94,3,4,0,Not Placed
+BA_0739,BA,Psychology,6.33,84.67,71,62,67,5,2,4,Not Placed
+BA_0740,BA,Psychology,6.55,95.61,86,31,97,7,0,3,Not Placed
+BA_0741,BA,History,8.16,88.0,54,99,67,8,0,7,Placed
+BA_0742,BA,Economics,4.07,43.15,90,42,28,2,1,7,Not Placed
+BA_0743,BA,Psychology,8.44,45.04,47,94,59,6,0,5,Placed
+BA_0744,BA,Political Science,9.45,84.09,56,39,29,8,0,0,Not Placed
+BA_0745,BA,Political Science,4.29,89.07,75,72,80,7,0,4,Not Placed
+BA_0746,BA,Psychology,8.89,97.86,56,25,19,5,1,2,Not Placed
+BA_0747,BA,English,5.76,47.98,71,53,93,6,0,4,Not Placed
+BA_0748,BA,History,9.06,99.92,70,37,50,2,4,2,Not Placed
+BA_0749,BA,Political Science,5.16,57.37,45,73,96,0,1,0,Not Placed
+BA_0750,BA,English,7.17,62.27,65,94,30,5,2,0,Placed
+BA_0751,BA,Economics,7.5,92.09,78,29,92,1,3,5,Not Placed
+BA_0752,BA,Psychology,6.52,70.92,70,42,10,3,2,2,Not Placed
+BA_0753,BA,Economics,5.5,99.56,35,58,85,7,4,2,Not Placed
+BA_0754,BA,Psychology,7.27,64.53,75,63,62,0,2,6,Not Placed
+BA_0755,BA,Economics,4.49,84.58,99,51,88,8,2,1,Not Placed
+BA_0756,BA,History,4.5,40.2,26,46,68,4,4,5,Not Placed
+BA_0757,BA,Economics,8.22,95.22,35,93,65,7,2,3,Placed
+BA_0758,BA,Political Science,6.75,46.73,31,93,30,0,0,1,Not Placed
+BA_0759,BA,History,5.63,42.62,24,63,25,3,3,2,Not Placed
+BA_0760,BA,History,9.05,72.18,55,43,88,4,0,4,Placed
+BA_0761,BA,Economics,5.87,53.29,42,29,45,1,0,4,Not Placed
+BA_0762,BA,Political Science,9.41,42.22,90,100,46,5,2,0,Placed
+BA_0763,BA,Psychology,5.84,93.23,44,40,34,2,2,5,Not Placed
+BA_0764,BA,English,4.53,58.67,100,73,47,6,0,6,Not Placed
+BA_0765,BA,Psychology,7.68,81.3,74,89,85,2,3,4,Placed
+BA_0766,BA,History,5.89,73.54,68,43,30,0,1,3,Not Placed
+BA_0767,BA,Psychology,9.82,89.46,41,70,77,3,0,7,Not Placed
+BA_0768,BA,Political Science,4.59,97.92,60,82,97,0,1,5,Not Placed
+BA_0769,BA,English,7.55,53.93,70,81,33,7,1,2,Not Placed
+BA_0770,BA,Political Science,5.5,44.05,31,93,75,1,3,5,Not Placed
+BA_0771,BA,Political Science,6.89,96.56,67,32,66,7,2,1,Not Placed
+BA_0772,BA,Political Science,8.56,71.26,93,93,70,8,0,7,Placed
+BA_0773,BA,Psychology,7.59,55.94,36,47,98,3,1,3,Not Placed
+BA_0774,BA,Psychology,8.84,70.36,99,59,37,0,1,3,Not Placed
+BA_0775,BA,Psychology,6.65,70.25,77,98,32,4,0,5,Not Placed
+BA_0776,BA,Economics,4.13,84.56,66,78,84,3,1,2,Not Placed
+BA_0777,BA,English,9.97,86.21,25,71,28,5,4,2,Placed
+BA_0778,BA,English,8.06,95.69,55,89,36,7,3,5,Placed
+BA_0779,BA,English,8.84,98.23,58,20,20,8,1,1,Placed
+BA_0780,BA,Political Science,4.88,64.24,85,42,50,4,1,5,Not Placed
+BA_0781,BA,Psychology,9.08,90.54,38,65,44,6,4,5,Placed
+BA_0782,BA,History,9.44,47.1,54,95,17,8,2,6,Placed
+BA_0783,BA,Psychology,5.41,84.38,30,89,78,6,2,2,Not Placed
+BA_0784,BA,English,8.14,92.5,57,85,66,5,3,2,Placed
+BA_0785,BA,Political Science,8.49,88.88,43,68,78,8,2,1,Placed
+BA_0786,BA,English,8.79,43.42,68,83,14,1,2,0,Not Placed
+BA_0787,BA,English,7.85,83.5,65,77,94,7,3,5,Placed
+BA_0788,BA,Psychology,5.94,99.45,90,24,46,0,4,7,Not Placed
+BA_0789,BA,English,4.28,87.03,83,76,37,1,0,7,Not Placed
+BA_0790,BA,Psychology,8.39,59.84,56,20,28,8,0,6,Not Placed
+BA_0791,BA,History,7.82,60.05,69,39,71,4,1,3,Not Placed
+BA_0792,BA,Economics,4.93,91.9,47,56,88,2,2,4,Not Placed
+BA_0793,BA,History,6.34,49.63,44,45,22,2,1,4,Not Placed
+BA_0794,BA,Psychology,6.46,71.76,49,20,25,1,2,2,Not Placed
+BA_0795,BA,Psychology,9.68,68.74,67,59,48,3,2,6,Not Placed
+BA_0796,BA,Psychology,6.71,43.78,72,80,96,5,2,6,Not Placed
+BA_0797,BA,Economics,7.92,87.61,27,24,90,6,1,2,Not Placed
+BA_0798,BA,English,7.25,83.1,31,30,63,0,1,6,Not Placed
+BA_0799,BA,Economics,4.3,52.07,41,54,23,5,2,7,Not Placed
+BA_0800,BA,History,8.55,99.88,61,40,90,2,0,6,Not Placed
+BA_0801,BA,History,4.47,41.75,44,89,23,8,1,0,Placed
+BA_0802,BA,Psychology,4.11,52.79,80,45,88,6,1,2,Not Placed
+BA_0803,BA,Economics,8.99,91.82,39,73,82,3,0,5,Not Placed
+BA_0804,BA,History,9.3,64.1,87,40,33,2,1,2,Placed
+BA_0805,BA,Psychology,8.25,65.77,26,35,62,7,3,4,Not Placed
+BA_0806,BA,Economics,4.81,95.05,63,63,39,6,3,2,Not Placed
+BA_0807,BA,Political Science,5.3,57.18,22,97,60,1,2,4,Not Placed
+BA_0808,BA,Economics,7.62,72.45,45,21,76,3,1,1,Not Placed
+BA_0809,BA,History,8.96,64.57,22,35,13,6,4,5,Not Placed
+BA_0810,BA,English,5.83,45.76,83,86,50,7,4,6,Not Placed
+BA_0811,BA,Psychology,7.83,92.4,71,56,76,2,1,5,Not Placed
+BA_0812,BA,Political Science,9.38,55.03,20,69,45,0,0,2,Not Placed
+BA_0813,BA,Economics,5.38,99.43,63,35,20,2,1,4,Not Placed
+BA_0814,BA,Political Science,5.36,55.07,20,22,61,5,2,3,Not Placed
+BA_0815,BA,History,7.24,51.4,38,89,56,4,4,5,Placed
+BA_0816,BA,History,5.95,59.47,64,47,61,2,0,0,Not Placed
+BA_0817,BA,English,5.28,44.91,20,37,22,7,0,6,Not Placed
+BA_0818,BA,Psychology,6.67,54.18,94,97,33,7,3,4,Not Placed
+BA_0819,BA,English,9.93,53.39,30,99,62,8,2,5,Placed
+BA_0820,BA,History,9.5,42.86,24,85,90,0,3,7,Placed
+BA_0821,BA,Political Science,4.3,95.46,61,66,77,5,1,4,Not Placed
+BA_0822,BA,History,6.53,72.71,65,60,50,4,2,3,Not Placed
+BA_0823,BA,English,7.07,74.42,66,82,58,5,2,2,Not Placed
+BA_0824,BA,English,8.55,74.07,96,53,55,4,2,6,Placed
+BA_0825,BA,Political Science,9.59,67.01,80,23,14,5,3,4,Placed
+BA_0826,BA,Economics,8.51,59.37,26,87,40,7,4,7,Placed
+BA_0827,BA,Economics,5.66,58.45,70,54,71,2,4,7,Not Placed
+BA_0828,BA,Political Science,5.09,57.96,34,29,70,2,4,7,Not Placed
+BA_0829,BA,Psychology,8.94,65.27,26,91,26,6,1,2,Placed
+BA_0830,BA,Economics,5.14,48.72,62,56,54,5,4,6,Not Placed
+BA_0831,BA,Psychology,5.81,70.44,60,20,25,4,4,6,Not Placed
+BA_0832,BA,Economics,4.02,62.82,46,48,25,4,2,4,Not Placed
+BA_0833,BA,English,7.93,97.21,98,42,60,6,2,7,Placed
+BA_0834,BA,History,9.58,75.33,90,31,68,0,1,2,Placed
+BA_0835,BA,Psychology,7.11,78.8,69,40,97,2,3,7,Placed
+BA_0836,BA,Economics,7.87,86.23,51,80,63,4,3,7,Not Placed
+BA_0837,BA,Psychology,9.92,98.06,87,66,63,1,0,3,Not Placed
+BA_0838,BA,Psychology,6.83,65.08,77,76,15,3,1,0,Not Placed
+BA_0839,BA,Political Science,9.27,71.58,99,75,49,0,4,6,Not Placed
+BA_0840,BA,English,9.57,54.27,22,23,36,5,0,4,Not Placed
+BA_0841,BA,Psychology,8.09,98.58,79,55,55,6,1,3,Placed
+BA_0842,BA,Political Science,9.28,44.5,96,93,49,8,2,7,Placed
+BA_0843,BA,Economics,4.34,54.82,91,68,68,5,3,2,Not Placed
+BA_0844,BA,Economics,7.24,57.77,64,52,69,1,2,6,Not Placed
+BA_0845,BA,English,5.16,72.21,24,41,43,0,2,0,Not Placed
+BA_0846,BA,History,7.42,51.86,72,44,94,0,2,3,Not Placed
+BA_0847,BA,Political Science,8.89,64.34,36,100,76,2,1,7,Placed
+BA_0848,BA,English,6.93,51.08,65,71,83,6,1,4,Not Placed
+BA_0849,BA,English,7.08,89.28,94,56,63,5,4,3,Placed
+BA_0850,BA,English,4.78,95.8,66,58,97,4,1,2,Placed
+BA_0851,BA,Political Science,9.66,83.36,84,93,23,1,0,0,Placed
+BA_0852,BA,Political Science,5.7,82.75,97,32,22,8,2,1,Not Placed
+BA_0853,BA,Psychology,4.04,64.86,27,79,95,4,1,1,Not Placed
+BA_0854,BA,Psychology,6.46,42.55,74,80,56,5,4,7,Placed
+BA_0855,BA,Economics,6.88,55.69,30,20,92,7,2,6,Not Placed
+BA_0856,BA,Political Science,9.4,96.81,77,40,46,4,2,1,Placed
+BA_0857,BA,History,9.42,71.02,66,100,58,7,1,1,Not Placed
+BA_0858,BA,English,4.33,46.38,100,39,65,7,3,3,Not Placed
+BA_0859,BA,Psychology,8.47,64.13,80,90,37,3,2,3,Placed
+BA_0860,BA,English,7.91,91.73,63,85,28,6,4,0,Not Placed
+BA_0861,BA,English,7.17,92.12,22,44,61,7,3,7,Not Placed
+BA_0862,BA,Psychology,8.78,45.88,42,35,85,4,0,1,Not Placed
+BA_0863,BA,English,7.45,64.47,78,42,78,2,2,0,Not Placed
+BA_0864,BA,Political Science,8.74,56.41,99,58,93,8,0,7,Placed
+BA_0865,BA,History,6.66,93.65,71,87,79,2,2,1,Not Placed
+BA_0866,BA,Psychology,7.03,93.87,72,50,30,2,4,3,Not Placed
+BA_0867,BA,Political Science,6.59,95.56,92,66,94,3,3,4,Not Placed
+BA_0868,BA,History,5.62,50.55,25,85,41,4,2,7,Not Placed
+BA_0869,BA,Economics,5.84,68.61,81,79,86,3,1,0,Not Placed
+BA_0870,BA,Political Science,7.06,92.87,90,74,47,7,2,7,Placed
+BA_0871,BA,Psychology,8.39,73.43,40,39,28,0,3,3,Not Placed
+BA_0872,BA,Political Science,4.48,86.45,82,81,38,4,0,0,Not Placed
+BA_0873,BA,Psychology,7.29,67.22,74,61,12,6,3,2,Not Placed
+BA_0874,BA,English,7.85,52.34,74,28,45,8,1,3,Not Placed
+BA_0875,BA,History,8.02,63.91,92,48,86,3,2,6,Placed
+BA_0876,BA,English,5.74,93.48,47,64,74,1,2,2,Not Placed
+BA_0877,BA,Economics,5.83,83.19,85,88,24,5,0,4,Not Placed
+BA_0878,BA,Economics,7.05,48.84,70,99,91,5,0,1,Not Placed
+BA_0879,BA,Psychology,9.02,80.06,35,69,47,5,4,0,Placed
+BA_0880,BA,English,7.04,63.49,86,24,87,3,2,3,Not Placed
+BA_0881,BA,English,9.11,74.66,63,40,35,5,2,6,Not Placed
+BA_0882,BA,History,8.75,98.22,32,55,70,4,1,6,Placed
+BA_0883,BA,History,8.72,81.06,88,80,51,1,2,4,Placed
+BA_0884,BA,Economics,7.92,73.91,88,88,49,0,1,0,Not Placed
+BA_0885,BA,History,8.04,77.93,74,92,45,6,3,1,Placed
+BA_0886,BA,Economics,8.84,90.01,20,36,58,5,4,7,Placed
+BA_0887,BA,Psychology,8.59,44.37,92,69,19,7,3,4,Placed
+BA_0888,BA,English,9.05,56.64,88,76,54,0,1,6,Not Placed
+BA_0889,BA,History,6.87,62.18,64,47,62,8,4,2,Not Placed
+BA_0890,BA,Economics,7.15,93.39,41,49,93,4,3,0,Placed
+BA_0891,BA,History,4.29,91.8,64,26,54,6,1,0,Not Placed
+BA_0892,BA,Political Science,7.59,70.79,45,42,27,2,3,5,Not Placed
+BA_0893,BA,Political Science,5.07,66.82,57,50,49,4,0,1,Not Placed
+BA_0894,BA,History,4.63,48.55,85,70,39,8,2,2,Not Placed
+BA_0895,BA,Psychology,4.62,50.54,79,39,58,7,2,6,Not Placed
+BA_0896,BA,History,9.1,89.16,66,99,78,4,1,5,Placed
+BA_0897,BA,History,4.16,43.26,94,54,39,6,4,0,Not Placed
+BA_0898,BA,English,5.24,82.94,46,34,90,8,4,2,Not Placed
+BA_0899,BA,Political Science,5.21,80.37,91,73,40,5,4,2,Not Placed
+BA_0900,BA,Economics,9.88,55.08,68,84,13,8,3,2,Placed
+BA_0901,BA,Economics,6.67,98.25,37,34,29,7,1,0,Not Placed
+BA_0902,BA,History,6.68,91.93,85,69,22,1,3,2,Not Placed
+BA_0903,BA,Economics,7.86,58.18,44,94,86,4,0,7,Not Placed
+BA_0904,BA,Economics,8.17,45.2,87,23,39,8,1,5,Not Placed
+BA_0905,BA,Political Science,5.14,94.08,52,98,69,6,4,3,Not Placed
+BA_0906,BA,English,9.27,68.09,92,70,97,3,2,0,Placed
+BA_0907,BA,History,7.59,46.26,61,52,19,6,1,5,Placed
+BA_0908,BA,Economics,8.19,91.64,41,56,23,3,1,6,Not Placed
+BA_0909,BA,English,8.45,58.12,100,36,78,7,0,0,Placed
+BA_0910,BA,Political Science,7.77,49.1,59,58,65,4,0,5,Not Placed
+BA_0911,BA,Political Science,8.83,69.92,80,85,47,3,4,4,Placed
+BA_0912,BA,Psychology,5.19,92.48,45,82,96,5,0,2,Not Placed
+BA_0913,BA,Psychology,7.97,61.2,21,37,37,6,4,3,Placed
+BA_0914,BA,English,5.52,58.58,87,76,22,0,1,6,Not Placed
+BA_0915,BA,English,4.52,62.1,26,73,26,0,3,1,Not Placed
+BA_0916,BA,Political Science,4.75,84.42,59,94,63,5,3,7,Not Placed
+BA_0917,BA,Economics,7.42,84.42,57,25,54,1,2,0,Not Placed
+BA_0918,BA,English,8.44,50.73,74,80,11,1,3,1,Not Placed
+BA_0919,BA,History,8.37,94.57,21,84,75,6,3,4,Placed
+BA_0920,BA,Political Science,6.39,72.48,64,51,14,8,4,5,Not Placed
+BA_0921,BA,English,8.24,92.32,55,20,31,6,0,5,Not Placed
+BA_0922,BA,Political Science,6.79,61.99,68,43,89,6,3,6,Placed
+BA_0923,BA,History,4.92,50.01,70,83,80,7,0,4,Not Placed
+BA_0924,BA,Economics,4.26,50.53,39,72,24,5,0,5,Not Placed
+BA_0925,BA,English,9.51,79.74,27,56,91,3,3,7,Placed
+BA_0926,BA,Psychology,4.77,63.64,64,64,27,1,0,5,Not Placed
+BA_0927,BA,History,9.1,51.59,52,23,10,0,1,5,Not Placed
+BA_0928,BA,English,9.64,96.91,81,62,97,7,4,1,Placed
+BA_0929,BA,Psychology,8.39,48.08,92,94,57,6,3,7,Placed
+BA_0930,BA,English,5.53,97.1,26,61,77,4,4,1,Not Placed
+BA_0931,BA,History,6.88,76.16,63,81,45,8,1,2,Not Placed
+BA_0932,BA,English,4.39,65.42,31,44,43,6,2,0,Not Placed
+BA_0933,BA,Economics,4.47,95.28,72,100,37,0,4,1,Not Placed
+BA_0934,BA,Psychology,4.78,75.9,50,24,69,8,3,2,Not Placed
+BA_0935,BA,History,8.84,47.27,96,36,67,6,0,0,Not Placed
+BA_0936,BA,History,6.08,77.98,98,59,74,7,1,7,Not Placed
+BA_0937,BA,English,6.04,65.93,70,31,53,2,3,1,Not Placed
+BA_0938,BA,History,5.94,68.22,83,22,96,2,2,3,Not Placed
+BA_0939,BA,History,4.77,44.82,83,79,29,5,1,6,Not Placed
+BA_0940,BA,English,5.65,98.83,34,22,44,6,4,6,Not Placed
+BA_0941,BA,Psychology,4.35,47.17,28,87,92,7,3,2,Not Placed
+BA_0942,BA,Economics,8.45,95.99,81,95,23,6,2,4,Placed
+BA_0943,BA,English,7.92,70.05,75,64,49,6,0,7,Placed
+BA_0944,BA,Psychology,7.33,62.18,83,50,28,8,1,3,Not Placed
+BA_0945,BA,Political Science,8.49,79.01,69,40,18,1,1,6,Not Placed
+BA_0946,BA,Psychology,4.42,58.83,82,72,73,3,3,0,Not Placed
+BA_0947,BA,Psychology,8.37,43.06,27,30,98,6,4,6,Placed
+BA_0948,BA,Psychology,6.3,85.66,70,80,60,0,3,5,Not Placed
+BA_0949,BA,English,7.63,90.19,48,40,91,4,2,1,Placed
+BA_0950,BA,Political Science,8.5,45.1,58,99,50,2,1,0,Not Placed
+BA_0951,BA,Economics,6.43,56.7,32,89,16,4,1,3,Not Placed
+BA_0952,BA,History,8.93,98.44,32,56,53,4,1,7,Placed
+BA_0953,BA,Economics,8.87,58.51,96,94,74,7,4,1,Not Placed
+BA_0954,BA,Political Science,4.98,49.66,32,66,97,7,0,4,Not Placed
+BA_0955,BA,English,5.2,56.03,32,100,74,6,2,6,Not Placed
+BA_0956,BA,History,8.78,89.34,69,73,67,3,3,7,Placed
+BA_0957,BA,Psychology,4.25,62.54,30,43,38,4,0,7,Not Placed
+BA_0958,BA,Psychology,6.32,77.44,24,91,34,4,0,0,Not Placed
+BA_0959,BA,History,8.5,81.83,83,96,32,7,2,5,Not Placed
+BA_0960,BA,History,5.07,89.93,95,87,44,7,1,1,Not Placed
+BA_0961,BA,Economics,7.16,76.46,31,56,61,2,3,2,Not Placed
+BA_0962,BA,Economics,5.18,47.73,72,48,57,5,0,2,Not Placed
+BA_0963,BA,English,8.62,70.61,81,26,77,6,3,5,Not Placed
+BA_0964,BA,History,9.72,78.99,72,76,19,6,4,7,Placed
+BA_0965,BA,Economics,6.52,87.32,30,27,45,8,1,6,Not Placed
+BA_0966,BA,Psychology,6.28,47.79,95,46,13,3,2,4,Not Placed
+BA_0967,BA,Economics,7.35,41.86,35,31,89,6,0,2,Not Placed
+BA_0968,BA,Psychology,4.81,46.97,60,79,95,1,2,0,Not Placed
+BA_0969,BA,Psychology,9.23,64.85,23,81,34,5,4,5,Placed
+BA_0970,BA,Psychology,9.72,74.66,62,64,22,6,3,4,Placed
+BA_0971,BA,Political Science,5.48,46.41,28,25,38,6,1,6,Not Placed
+BA_0972,BA,Political Science,5.63,88.86,77,68,73,1,2,0,Not Placed
+BA_0973,BA,Economics,8.78,93.05,91,49,38,5,1,6,Not Placed
+BA_0974,BA,Psychology,5.28,83.97,81,78,87,3,4,4,Not Placed
+BA_0975,BA,Political Science,4.88,78.65,27,56,99,7,1,6,Not Placed
+BA_0976,BA,Psychology,4.48,84.5,21,68,78,1,3,2,Not Placed
+BA_0977,BA,History,4.25,82.26,84,35,67,2,2,7,Not Placed
+BA_0978,BA,Political Science,5.3,68.54,54,58,12,8,2,4,Not Placed
+BA_0979,BA,Psychology,6.14,42.65,86,96,89,1,0,5,Not Placed
+BA_0980,BA,Economics,4.15,48.2,74,83,51,4,0,6,Not Placed
+BA_0981,BA,Psychology,4.48,95.01,85,31,42,0,0,3,Not Placed
+BA_0982,BA,Political Science,8.41,98.47,35,31,61,3,1,4,Not Placed
+BA_0983,BA,English,6.4,83.87,52,61,74,7,0,5,Not Placed
+BA_0984,BA,Economics,9.22,76.51,31,50,32,0,3,0,Not Placed
+BA_0985,BA,English,8.66,89.43,31,46,77,3,1,3,Placed
+BA_0986,BA,Political Science,7.29,60.48,92,35,95,4,4,7,Placed
+BA_0987,BA,Psychology,7.25,97.06,68,58,87,6,0,2,Not Placed
+BA_0988,BA,Psychology,9.1,79.53,41,57,67,5,4,7,Placed
+BA_0989,BA,Psychology,6.84,86.27,58,25,39,8,3,0,Not Placed
+BA_0990,BA,Economics,9.76,79.19,62,75,40,0,2,4,Placed
+BA_0991,BA,Psychology,8.14,93.23,23,31,96,3,3,5,Placed
+BA_0992,BA,Political Science,5.86,61.6,82,57,18,5,4,3,Not Placed
+BA_0993,BA,Psychology,4.88,93.09,55,90,44,7,4,5,Not Placed
+BA_0994,BA,English,5.8,45.05,50,44,56,7,0,5,Placed
+BA_0995,BA,History,4.77,41.03,39,49,83,6,4,7,Not Placed
+BA_0996,BA,English,7.0,41.35,23,69,85,3,1,3,Placed
+BA_0997,BA,History,5.66,62.45,50,26,21,3,4,4,Not Placed
+BA_0998,BA,English,8.57,65.87,77,30,45,8,0,4,Not Placed
+BA_0999,BA,Political Science,7.06,83.72,20,27,53,2,0,2,Not Placed
+BA_1000,BA,Political Science,8.69,48.37,65,71,35,2,3,2,Not Placed

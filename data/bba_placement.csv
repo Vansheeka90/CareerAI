@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+BBA_0001,BBA,Business Analytics,9.7,83.92,80,40,92,6,2,2,Placed
+BBA_0002,BBA,Human Resources,4.12,98.19,49,57,11,4,0,3,Not Placed
+BBA_0003,BBA,Marketing,7.15,65.92,68,78,51,2,3,6,Not Placed
+BBA_0004,BBA,International Business,7.65,50.23,58,37,13,8,3,5,Not Placed
+BBA_0005,BBA,Marketing,6.31,40.96,21,79,80,7,2,5,Not Placed
+BBA_0006,BBA,Business Analytics,5.87,71.2,23,73,72,1,1,3,Not Placed
+BBA_0007,BBA,Marketing,6.37,95.6,67,34,81,6,3,0,Not Placed
+BBA_0008,BBA,Marketing,9.79,76.42,60,48,24,0,0,6,Placed
+BBA_0009,BBA,Finance,8.63,51.92,82,30,90,7,2,2,Not Placed
+BBA_0010,BBA,Finance,7.74,59.85,67,42,71,7,4,2,Placed
+BBA_0011,BBA,Business Analytics,7.83,93.23,84,66,87,2,0,4,Placed
+BBA_0012,BBA,Human Resources,7.14,65.65,61,96,60,6,0,3,Placed
+BBA_0013,BBA,International Business,7.05,94.45,42,34,52,3,4,7,Placed
+BBA_0014,BBA,Business Analytics,9.58,88.49,76,25,37,3,2,7,Placed
+BBA_0015,BBA,Marketing,4.73,61.38,81,20,36,8,3,4,Not Placed
+BBA_0016,BBA,International Business,8.15,56.16,43,98,68,5,0,3,Placed
+BBA_0017,BBA,Finance,4.39,55.23,31,58,11,2,0,4,Not Placed
+BBA_0018,BBA,International Business,6.07,78.06,21,72,53,5,3,6,Placed
+BBA_0019,BBA,Human Resources,6.22,54.53,57,43,78,3,1,5,Not Placed
+BBA_0020,BBA,Finance,4.9,70.49,99,22,29,3,2,1,Not Placed
+BBA_0021,BBA,Human Resources,8.86,60.92,90,71,42,7,1,7,Placed
+BBA_0022,BBA,Finance,5.25,72.49,61,26,25,8,3,3,Not Placed
+BBA_0023,BBA,Finance,5.45,45.59,31,88,46,6,0,0,Not Placed
+BBA_0024,BBA,Human Resources,9.14,64.27,52,43,84,0,3,5,Not Placed
+BBA_0025,BBA,Business Analytics,7.48,62.34,44,37,91,1,2,7,Not Placed
+BBA_0026,BBA,Business Analytics,6.2,84.65,86,36,42,2,4,2,Not Placed
+BBA_0027,BBA,Human Resources,6.61,61.0,47,83,78,2,3,2,Not Placed
+BBA_0028,BBA,International Business,9.3,84.86,56,43,55,4,2,3,Placed
+BBA_0029,BBA,Finance,4.45,58.34,51,52,76,1,0,1,Not Placed
+BBA_0030,BBA,Marketing,7.69,99.4,85,46,11,0,0,0,Not Placed
+BBA_0031,BBA,Human Resources,8.25,73.17,61,45,59,8,4,3,Placed
+BBA_0032,BBA,International Business,5.17,44.26,35,33,85,2,3,1,Placed
+BBA_0033,BBA,Marketing,6.63,80.32,70,44,67,5,1,1,Not Placed
+BBA_0034,BBA,Business Analytics,5.96,89.67,79,24,77,5,4,7,Placed
+BBA_0035,BBA,Business Analytics,6.47,81.97,59,71,25,1,3,1,Not Placed
+BBA_0036,BBA,Human Resources,6.63,44.71,81,42,18,4,0,1,Not Placed
+BBA_0037,BBA,Marketing,4.94,55.01,67,20,25,6,4,5,Not Placed
+BBA_0038,BBA,Finance,6.05,45.51,66,81,78,4,3,0,Not Placed
+BBA_0039,BBA,International Business,6.39,76.95,88,53,61,2,1,7,Not Placed
+BBA_0040,BBA,Business Analytics,7.7,96.63,21,51,100,3,3,1,Placed
+BBA_0041,BBA,Human Resources,7.86,67.5,70,62,21,2,0,0,Not Placed
+BBA_0042,BBA,International Business,4.42,46.05,21,54,96,0,1,7,Not Placed
+BBA_0043,BBA,International Business,9.07,41.4,53,26,77,4,1,4,Not Placed
+BBA_0044,BBA,Business Analytics,5.06,85.04,83,68,45,1,0,6,Not Placed
+BBA_0045,BBA,International Business,5.43,80.79,42,49,26,0,3,7,Not Placed
+BBA_0046,BBA,Human Resources,6.34,40.65,38,95,18,6,3,5,Not Placed
+BBA_0047,BBA,Business Analytics,7.44,77.91,88,31,34,3,2,4,Not Placed
+BBA_0048,BBA,Finance,4.68,95.86,77,58,23,4,2,6,Not Placed
+BBA_0049,BBA,International Business,6.11,47.02,95,28,83,0,4,5,Not Placed
+BBA_0050,BBA,Marketing,6.38,93.51,85,24,38,4,2,7,Not Placed
+BBA_0051,BBA,International Business,6.22,88.77,90,64,13,3,3,6,Not Placed
+BBA_0052,BBA,Human Resources,5.49,59.82,86,64,22,1,3,5,Not Placed
+BBA_0053,BBA,Marketing,8.45,86.03,58,20,12,8,3,0,Not Placed
+BBA_0054,BBA,International Business,9.78,40.73,51,64,70,4,4,2,Placed
+BBA_0055,BBA,Business Analytics,4.44,73.23,39,76,27,8,0,5,Not Placed
+BBA_0056,BBA,Finance,9.49,97.52,35,91,85,7,3,4,Placed
+BBA_0057,BBA,Marketing,5.13,67.82,77,79,59,4,0,3,Not Placed
+BBA_0058,BBA,Business Analytics,7.62,56.26,32,65,44,5,1,2,Not Placed
+BBA_0059,BBA,International Business,7.68,65.09,75,49,14,6,0,5,Not Placed
+BBA_0060,BBA,Finance,9.82,90.53,96,52,10,4,3,0,Not Placed
+BBA_0061,BBA,International Business,10.0,99.8,72,42,62,4,1,1,Not Placed
+BBA_0062,BBA,Finance,4.77,97.24,96,23,71,0,0,7,Not Placed
+BBA_0063,BBA,Marketing,6.15,46.81,45,53,63,5,2,2,Not Placed
+BBA_0064,BBA,Business Analytics,7.37,92.6,76,36,56,6,4,4,Not Placed
+BBA_0065,BBA,Marketing,8.83,94.19,83,57,59,1,1,5,Not Placed
+BBA_0066,BBA,Marketing,6.09,70.84,98,49,60,0,4,4,Not Placed
+BBA_0067,BBA,Business Analytics,6.76,90.53,36,88,43,5,4,1,Placed
+BBA_0068,BBA,Human Resources,4.46,47.73,74,99,84,5,3,7,Not Placed
+BBA_0069,BBA,Business Analytics,6.07,93.81,86,46,41,1,4,1,Not Placed
+BBA_0070,BBA,Marketing,5.67,50.62,40,89,10,4,0,3,Not Placed
+BBA_0071,BBA,Marketing,9.37,47.72,64,46,82,8,0,5,Placed
+BBA_0072,BBA,Finance,7.58,99.18,66,75,95,6,1,4,Placed
+BBA_0073,BBA,Marketing,4.22,55.15,26,22,32,1,1,5,Not Placed
+BBA_0074,BBA,Finance,8.42,50.94,58,76,26,6,1,5,Placed
+BBA_0075,BBA,Business Analytics,5.4,60.58,44,87,19,2,0,4,Not Placed
+BBA_0076,BBA,Marketing,7.35,75.19,61,60,15,3,1,7,Not Placed
+BBA_0077,BBA,Marketing,5.47,69.89,89,52,62,5,4,5,Not Placed
+BBA_0078,BBA,Human Resources,4.53,88.35,43,74,18,6,2,2,Not Placed
+BBA_0079,BBA,International Business,9.89,46.72,85,94,13,5,0,5,Placed
+BBA_0080,BBA,Finance,8.31,72.1,45,70,54,4,1,5,Not Placed
+BBA_0081,BBA,Business Analytics,6.55,70.46,31,66,10,5,4,5,Not Placed
+BBA_0082,BBA,Human Resources,7.56,62.15,29,24,32,1,4,7,Not Placed
+BBA_0083,BBA,Marketing,4.53,48.33,92,36,18,7,2,5,Not Placed
+BBA_0084,BBA,International Business,8.39,96.3,95,54,10,7,3,7,Placed
+BBA_0085,BBA,International Business,4.84,87.72,33,79,39,2,4,4,Not Placed
+BBA_0086,BBA,Marketing,9.45,58.97,61,37,49,7,2,4,Placed
+BBA_0087,BBA,Finance,8.49,70.16,44,36,75,4,2,6,Not Placed
+BBA_0088,BBA,Business Analytics,8.76,77.2,46,55,38,5,0,0,Placed
+BBA_0089,BBA,International Business,5.49,84.64,87,85,19,4,2,1,Not Placed
+BBA_0090,BBA,Business Analytics,6.74,76.24,34,48,17,4,4,6,Not Placed
+BBA_0091,BBA,Business Analytics,8.33,83.2,55,55,35,4,3,2,Not Placed
+BBA_0092,BBA,Marketing,9.68,49.2,32,81,91,8,0,6,Placed
+BBA_0093,BBA,Business Analytics,7.56,46.13,87,24,46,7,1,0,Placed
+BBA_0094,BBA,Human Resources,8.42,96.06,30,42,10,4,4,1,Placed
+BBA_0095,BBA,Business Analytics,4.75,95.25,82,73,64,2,4,6,Not Placed
+BBA_0096,BBA,Business Analytics,8.73,76.22,54,82,34,5,1,6,Not Placed
+BBA_0097,BBA,Marketing,6.89,95.11,62,78,60,5,0,6,Placed
+BBA_0098,BBA,Human Resources,7.79,40.79,68,90,90,3,0,0,Not Placed
+BBA_0099,BBA,Business Analytics,6.49,45.12,80,68,80,0,4,5,Not Placed
+BBA_0100,BBA,Human Resources,6.1,68.09,68,64,39,7,2,1,Not Placed
+BBA_0101,BBA,Finance,8.65,67.2,85,57,60,3,0,7,Not Placed
+BBA_0102,BBA,Marketing,6.45,41.52,51,69,16,7,0,0,Not Placed
+BBA_0103,BBA,Human Resources,5.39,80.31,91,73,76,2,0,3,Not Placed
+BBA_0104,BBA,Human Resources,9.78,96.66,73,33,64,1,1,6,Placed
+BBA_0105,BBA,Finance,5.25,41.59,38,55,38,1,1,0,Not Placed
+BBA_0106,BBA,Marketing,8.95,61.78,31,39,14,4,0,1,Not Placed
+BBA_0107,BBA,International Business,5.77,96.91,43,100,83,7,2,5,Not Placed
+BBA_0108,BBA,Marketing,4.13,56.12,59,85,34,6,0,5,Not Placed
+BBA_0109,BBA,Human Resources,6.53,47.94,48,56,84,5,1,7,Not Placed
+BBA_0110,BBA,Marketing,7.33,79.09,95,46,66,5,2,7,Not Placed
+BBA_0111,BBA,Marketing,7.6,79.9,90,29,54,0,1,4,Not Placed
+BBA_0112,BBA,Marketing,5.0,84.28,70,72,45,2,1,4,Not Placed
+BBA_0113,BBA,International Business,9.02,66.23,55,78,48,7,2,5,Placed
+BBA_0114,BBA,International Business,6.9,56.19,39,100,71,1,0,1,Not Placed
+BBA_0115,BBA,Marketing,4.64,44.51,36,20,98,7,1,0,Not Placed
+BBA_0116,BBA,International Business,4.01,98.06,31,38,53,0,4,0,Not Placed
+BBA_0117,BBA,Marketing,8.14,71.28,31,81,89,7,2,7,Placed
+BBA_0118,BBA,International Business,8.15,90.95,44,31,24,8,4,1,Placed
+BBA_0119,BBA,Marketing,7.53,99.96,45,26,23,4,0,2,Not Placed
+BBA_0120,BBA,Business Analytics,9.07,59.15,36,33,40,7,2,3,Placed
+BBA_0121,BBA,Business Analytics,6.89,93.1,62,59,99,6,3,6,Placed
+BBA_0122,BBA,International Business,7.97,84.27,52,35,51,1,2,1,Not Placed
+BBA_0123,BBA,Marketing,4.13,92.48,32,37,41,2,2,6,Not Placed
+BBA_0124,BBA,Business Analytics,9.9,86.1,44,24,74,0,2,4,Not Placed
+BBA_0125,BBA,Marketing,5.78,54.02,44,67,74,4,0,6,Not Placed
+BBA_0126,BBA,Business Analytics,9.74,87.88,62,89,48,7,2,5,Placed
+BBA_0127,BBA,International Business,9.94,84.6,23,78,81,3,4,6,Placed
+BBA_0128,BBA,Marketing,4.28,63.05,60,22,15,4,4,5,Not Placed
+BBA_0129,BBA,Finance,7.11,75.84,80,54,59,1,0,7,Not Placed
+BBA_0130,BBA,International Business,5.34,72.22,92,87,23,4,1,2,Not Placed
+BBA_0131,BBA,Finance,6.35,56.38,48,28,76,8,1,3,Not Placed
+BBA_0132,BBA,Finance,7.31,45.22,98,57,81,4,1,1,Not Placed
+BBA_0133,BBA,International Business,5.32,81.0,88,96,90,1,4,7,Placed
+BBA_0134,BBA,Human Resources,6.09,80.68,96,52,15,7,2,7,Not Placed
+BBA_0135,BBA,Business Analytics,9.1,92.04,60,32,54,8,4,1,Placed
+BBA_0136,BBA,Business Analytics,4.95,92.85,77,50,32,4,1,3,Not Placed
+BBA_0137,BBA,Marketing,8.99,70.45,58,85,22,0,0,0,Not Placed
+BBA_0138,BBA,International Business,8.68,46.42,49,90,83,8,1,6,Placed
+BBA_0139,BBA,Business Analytics,7.8,95.92,41,87,29,3,1,3,Placed
+BBA_0140,BBA,Finance,7.49,60.75,69,33,73,3,2,2,Not Placed
+BBA_0141,BBA,Business Analytics,8.55,41.48,30,52,15,2,2,1,Not Placed
+BBA_0142,BBA,Human Resources,6.71,49.82,48,48,84,3,1,6,Not Placed
+BBA_0143,BBA,Business Analytics,7.93,56.4,100,75,30,4,2,3,Not Placed
+BBA_0144,BBA,Human Resources,5.87,59.24,57,34,43,2,0,0,Not Placed
+BBA_0145,BBA,Business Analytics,7.38,68.29,46,91,69,8,0,4,Placed
+BBA_0146,BBA,Marketing,8.57,77.57,83,63,62,7,3,1,Placed
+BBA_0147,BBA,Human Resources,5.11,67.73,97,90,26,3,3,0,Not Placed
+BBA_0148,BBA,International Business,5.61,87.85,30,83,86,0,4,1,Not Placed
+BBA_0149,BBA,Marketing,6.88,76.0,51,30,54,8,0,3,Not Placed
+BBA_0150,BBA,Finance,4.62,74.25,98,99,63,5,3,3,Not Placed
+BBA_0151,BBA,Finance,7.36,40.59,21,52,86,0,4,3,Not Placed
+BBA_0152,BBA,Marketing,8.14,88.04,63,68,84,2,2,5,Not Placed
+BBA_0153,BBA,Finance,9.62,43.12,51,60,85,7,1,3,Placed
+BBA_0154,BBA,Human Resources,6.91,79.65,99,23,15,5,1,6,Not Placed
+BBA_0155,BBA,Human Resources,4.24,49.84,33,94,91,5,3,6,Not Placed
+BBA_0156,BBA,Human Resources,5.32,98.55,64,27,62,6,2,3,Placed
+BBA_0157,BBA,Marketing,4.13,79.2,56,75,68,2,3,1,Not Placed
+BBA_0158,BBA,Finance,9.04,50.45,50,77,70,7,3,4,Placed
+BBA_0159,BBA,Business Analytics,8.41,86.06,79,43,59,0,2,7,Not Placed
+BBA_0160,BBA,Marketing,6.92,92.41,53,55,15,6,1,2,Not Placed
+BBA_0161,BBA,Human Resources,5.7,61.55,22,37,49,4,0,2,Not Placed
+BBA_0162,BBA,Marketing,5.43,98.28,56,88,47,8,3,4,Placed
+BBA_0163,BBA,Finance,7.98,45.72,36,47,75,2,4,4,Placed
+BBA_0164,BBA,Business Analytics,9.82,67.23,30,29,76,5,1,4,Not Placed
+BBA_0165,BBA,Marketing,8.02,48.75,24,39,17,0,0,7,Not Placed
+BBA_0166,BBA,Human Resources,8.42,79.83,56,68,53,7,3,6,Not Placed
+BBA_0167,BBA,Business Analytics,7.24,42.05,97,21,82,4,3,1,Not Placed
+BBA_0168,BBA,International Business,4.62,75.08,31,39,62,1,2,2,Not Placed
+BBA_0169,BBA,Marketing,5.94,98.39,58,75,52,1,3,5,Not Placed
+BBA_0170,BBA,Marketing,8.4,49.74,20,27,38,5,4,6,Not Placed
+BBA_0171,BBA,Marketing,7.97,98.72,62,93,39,1,1,0,Not Placed
+BBA_0172,BBA,Finance,4.18,95.86,65,87,42,0,2,6,Not Placed
+BBA_0173,BBA,International Business,8.0,74.63,81,85,73,5,0,0,Placed
+BBA_0174,BBA,Finance,4.54,57.32,94,87,13,5,2,5,Not Placed
+BBA_0175,BBA,Marketing,8.57,87.87,94,20,97,5,0,4,Not Placed
+BBA_0176,BBA,International Business,6.28,72.91,52,68,44,5,1,2,Not Placed
+BBA_0177,BBA,Human Resources,5.01,78.55,85,65,18,2,4,1,Not Placed
+BBA_0178,BBA,Business Analytics,7.65,85.89,89,65,52,4,2,6,Placed
+BBA_0179,BBA,International Business,9.39,54.61,94,70,24,3,4,4,Placed
+BBA_0180,BBA,International Business,7.7,71.39,46,48,37,2,1,3,Not Placed
+BBA_0181,BBA,Marketing,6.4,98.6,94,26,83,6,4,6,Not Placed
+BBA_0182,BBA,Marketing,5.11,95.07,87,26,63,0,3,7,Not Placed
+BBA_0183,BBA,International Business,7.8,97.08,41,40,95,8,1,0,Not Placed
+BBA_0184,BBA,Finance,9.04,94.0,99,68,35,4,3,1,Placed
+BBA_0185,BBA,Human Resources,9.11,80.29,37,38,45,0,1,4,Not Placed
+BBA_0186,BBA,Marketing,6.84,72.12,41,67,46,2,3,6,Not Placed
+BBA_0187,BBA,Human Resources,5.39,63.45,76,44,11,2,4,1,Not Placed
+BBA_0188,BBA,Finance,8.15,99.48,79,65,28,3,1,5,Not Placed
+BBA_0189,BBA,Marketing,9.43,86.36,55,55,12,8,0,2,Placed
+BBA_0190,BBA,International Business,7.11,44.06,24,63,36,4,1,2,Not Placed
+BBA_0191,BBA,Business Analytics,5.95,59.98,89,21,96,1,0,2,Not Placed
+BBA_0192,BBA,Business Analytics,4.53,97.7,50,66,64,8,3,0,Placed
+BBA_0193,BBA,Business Analytics,9.89,68.49,49,42,14,3,3,0,Not Placed
+BBA_0194,BBA,Marketing,8.73,91.88,35,95,47,3,1,4,Placed
+BBA_0195,BBA,Business Analytics,5.82,55.79,85,21,100,8,0,0,Not Placed
+BBA_0196,BBA,Marketing,7.6,70.94,54,41,52,5,3,4,Not Placed
+BBA_0197,BBA,Business Analytics,5.25,95.84,61,57,91,2,1,5,Not Placed
+BBA_0198,BBA,Business Analytics,8.91,59.35,54,85,100,1,2,1,Placed
+BBA_0199,BBA,Business Analytics,7.44,95.96,85,44,63,0,3,6,Placed
+BBA_0200,BBA,International Business,5.91,97.17,25,44,22,4,1,7,Not Placed
+BBA_0201,BBA,International Business,4.15,48.11,87,64,69,3,1,4,Not Placed
+BBA_0202,BBA,International Business,4.11,76.15,42,50,14,2,1,1,Not Placed
+BBA_0203,BBA,Finance,4.35,99.69,50,75,88,8,2,0,Not Placed
+BBA_0204,BBA,Business Analytics,7.71,77.99,59,36,61,3,3,3,Not Placed
+BBA_0205,BBA,Marketing,4.78,93.2,81,26,36,5,4,4,Not Placed
+BBA_0206,BBA,International Business,8.56,48.23,58,24,74,4,1,1,Not Placed
+BBA_0207,BBA,International Business,9.86,88.09,64,51,45,0,2,0,Not Placed
+BBA_0208,BBA,Business Analytics,5.6,48.95,87,53,61,1,2,0,Not Placed
+BBA_0209,BBA,International Business,6.37,67.57,40,61,22,0,0,7,Not Placed
+BBA_0210,BBA,Finance,8.85,44.59,29,77,69,7,4,3,Placed
+BBA_0211,BBA,Human Resources,6.97,63.18,91,68,88,0,3,6,Not Placed
+BBA_0212,BBA,Business Analytics,7.07,80.81,96,91,96,0,4,2,Placed
+BBA_0213,BBA,Human Resources,4.07,97.39,40,77,40,3,2,3,Not Placed
+BBA_0214,BBA,Business Analytics,6.13,64.73,24,27,73,5,3,0,Not Placed
+BBA_0215,BBA,Finance,9.86,80.04,86,68,45,3,0,0,Placed
+BBA_0216,BBA,Marketing,5.93,47.51,21,32,62,1,2,1,Not Placed
+BBA_0217,BBA,Finance,9.57,53.48,44,78,87,8,1,5,Placed
+BBA_0218,BBA,Business Analytics,5.18,93.22,40,51,48,0,3,0,Not Placed
+BBA_0219,BBA,Marketing,7.82,53.26,27,65,16,6,3,7,Not Placed
+BBA_0220,BBA,Human Resources,5.62,72.37,32,21,38,4,3,2,Not Placed
+BBA_0221,BBA,Marketing,5.28,70.35,63,96,31,4,4,0,Not Placed
+BBA_0222,BBA,Human Resources,4.91,45.63,44,27,67,7,0,3,Not Placed
+BBA_0223,BBA,International Business,9.29,56.67,83,29,30,6,2,2,Not Placed
+BBA_0224,BBA,Finance,7.33,40.31,77,73,21,0,0,1,Not Placed
+BBA_0225,BBA,International Business,6.21,59.62,89,75,92,4,1,3,Placed
+BBA_0226,BBA,Marketing,9.32,75.58,56,73,30,5,3,3,Not Placed
+BBA_0227,BBA,Finance,6.33,64.14,90,23,23,2,4,7,Not Placed
+BBA_0228,BBA,Marketing,7.6,76.13,79,79,28,0,2,5,Not Placed
+BBA_0229,BBA,International Business,8.48,98.92,50,83,28,3,0,6,Not Placed
+BBA_0230,BBA,Finance,7.59,84.14,94,76,54,0,0,5,Not Placed
+BBA_0231,BBA,Business Analytics,6.98,50.7,34,89,56,6,0,1,Not Placed
+BBA_0232,BBA,International Business,9.88,49.92,89,100,60,4,2,1,Placed
+BBA_0233,BBA,Human Resources,6.58,92.36,83,56,93,0,4,1,Not Placed
+BBA_0234,BBA,Marketing,4.48,83.68,54,20,33,8,3,5,Not Placed
+BBA_0235,BBA,Finance,4.95,76.61,79,76,40,3,0,3,Not Placed
+BBA_0236,BBA,Marketing,5.63,85.56,96,89,53,8,4,3,Not Placed
+BBA_0237,BBA,Human Resources,4.38,94.39,76,40,77,1,0,2,Not Placed
+BBA_0238,BBA,Marketing,8.39,72.9,34,67,80,4,1,1,Not Placed
+BBA_0239,BBA,Business Analytics,8.73,77.47,56,77,30,1,4,2,Not Placed
+BBA_0240,BBA,Finance,6.78,98.32,31,80,50,0,1,4,Not Placed
+BBA_0241,BBA,Business Analytics,6.51,45.33,52,100,33,1,3,1,Not Placed
+BBA_0242,BBA,Finance,7.26,44.9,89,84,83,4,4,1,Placed
+BBA_0243,BBA,Finance,8.01,67.74,70,58,95,7,3,2,Placed
+BBA_0244,BBA,Finance,5.21,55.52,39,45,77,3,4,6,Not Placed
+BBA_0245,BBA,Business Analytics,9.22,54.33,59,77,37,0,1,0,Not Placed
+BBA_0246,BBA,Business Analytics,7.23,69.87,25,58,61,6,0,2,Not Placed
+BBA_0247,BBA,Marketing,4.56,66.46,30,31,83,7,3,3,Not Placed
+BBA_0248,BBA,Finance,6.38,94.91,61,79,93,5,3,1,Placed
+BBA_0249,BBA,Human Resources,6.18,93.83,59,52,10,6,4,7,Not Placed
+BBA_0250,BBA,Business Analytics,8.79,98.07,38,51,18,6,0,6,Not Placed
+BBA_0251,BBA,International Business,9.9,80.08,32,53,13,5,1,6,Not Placed
+BBA_0252,BBA,International Business,7.36,71.64,44,39,43,4,2,4,Not Placed
+BBA_0253,BBA,Business Analytics,9.15,89.14,69,25,92,8,2,1,Placed
+BBA_0254,BBA,International Business,5.53,89.16,95,49,99,4,3,7,Placed
+BBA_0255,BBA,Marketing,4.6,54.39,71,53,50,2,1,1,Not Placed
+BBA_0256,BBA,Finance,9.05,68.28,34,54,42,3,4,7,Placed
+BBA_0257,BBA,Marketing,5.95,81.18,47,66,48,5,0,3,Not Placed
+BBA_0258,BBA,Human Resources,8.16,70.76,57,34,72,4,2,0,Not Placed
+BBA_0259,BBA,International Business,6.45,85.55,95,36,48,8,2,3,Not Placed
+BBA_0260,BBA,Finance,9.25,40.01,78,65,47,3,4,7,Placed
+BBA_0261,BBA,Human Resources,6.48,88.14,44,59,97,5,0,2,Not Placed
+BBA_0262,BBA,International Business,9.78,83.6,38,66,23,7,4,4,Placed
+BBA_0263,BBA,Business Analytics,4.58,54.51,83,52,61,8,2,4,Not Placed
+BBA_0264,BBA,Finance,4.29,94.17,27,21,95,8,4,5,Not Placed
+BBA_0265,BBA,Finance,5.71,65.75,30,83,59,4,4,4,Not Placed
+BBA_0266,BBA,Business Analytics,4.69,45.63,80,28,77,2,0,1,Not Placed
+BBA_0267,BBA,Finance,4.15,81.67,59,95,63,8,2,1,Not Placed
+BBA_0268,BBA,International Business,7.79,75.5,48,70,13,6,3,3,Not Placed
+BBA_0269,BBA,Business Analytics,6.31,69.26,85,53,100,6,0,0,Not Placed
+BBA_0270,BBA,Finance,4.02,42.39,25,46,17,2,3,1,Not Placed
+BBA_0271,BBA,Finance,6.7,68.38,59,33,44,3,0,4,Not Placed
+BBA_0272,BBA,Finance,5.31,42.2,58,68,73,5,0,0,Not Placed
+BBA_0273,BBA,International Business,5.71,89.09,40,70,68,6,0,6,Placed
+BBA_0274,BBA,Human Resources,6.7,95.77,64,20,49,2,3,7,Not Placed
+BBA_0275,BBA,International Business,8.28,76.47,52,64,99,6,3,1,Placed
+BBA_0276,BBA,International Business,8.98,42.43,37,85,77,0,3,1,Placed
+BBA_0277,BBA,International Business,4.73,65.14,95,34,50,6,1,6,Not Placed
+BBA_0278,BBA,Human Resources,7.56,40.61,70,92,48,2,3,5,Placed
+BBA_0279,BBA,Human Resources,8.45,71.8,22,35,49,1,0,0,Not Placed
+BBA_0280,BBA,Finance,4.51,63.96,81,68,34,6,0,5,Not Placed
+BBA_0281,BBA,Business Analytics,6.32,91.11,55,64,82,4,1,5,Placed
+BBA_0282,BBA,Human Resources,6.7,74.76,60,82,32,7,2,7,Not Placed
+BBA_0283,BBA,Marketing,6.22,41.65,52,43,48,1,3,4,Not Placed
+BBA_0284,BBA,Finance,6.08,49.27,48,93,69,1,3,2,Not Placed
+BBA_0285,BBA,Human Resources,6.32,87.5,30,68,47,4,1,7,Placed
+BBA_0286,BBA,International Business,9.83,53.71,78,86,84,3,1,2,Placed
+BBA_0287,BBA,Human Resources,6.33,49.6,69,25,68,4,1,4,Not Placed
+BBA_0288,BBA,Business Analytics,5.88,93.3,87,37,82,0,4,4,Not Placed
+BBA_0289,BBA,Human Resources,9.77,63.37,41,87,78,4,0,0,Not Placed
+BBA_0290,BBA,International Business,9.0,66.43,61,51,60,0,4,5,Placed
+BBA_0291,BBA,Business Analytics,5.41,89.84,87,20,72,7,4,2,Not Placed
+BBA_0292,BBA,Business Analytics,6.41,99.63,43,38,46,6,4,7,Not Placed
+BBA_0293,BBA,Business Analytics,9.12,82.65,38,83,100,4,1,2,Placed
+BBA_0294,BBA,International Business,8.48,72.96,24,100,65,3,0,5,Not Placed
+BBA_0295,BBA,Marketing,9.66,48.93,38,45,57,3,1,3,Not Placed
+BBA_0296,BBA,Human Resources,7.07,69.54,100,70,62,1,3,2,Not Placed
+BBA_0297,BBA,Business Analytics,8.84,68.59,92,91,54,0,0,0,Not Placed
+BBA_0298,BBA,Human Resources,6.69,70.63,80,50,89,1,4,5,Not Placed
+BBA_0299,BBA,Human Resources,9.23,71.63,83,40,89,1,0,7,Placed
+BBA_0300,BBA,Human Resources,9.99,80.61,90,49,16,2,0,3,Placed
+BBA_0301,BBA,Finance,7.8,44.14,32,27,14,8,0,3,Not Placed
+BBA_0302,BBA,Finance,8.34,56.82,23,49,84,2,2,5,Not Placed
+BBA_0303,BBA,Business Analytics,7.46,81.87,64,80,92,5,1,7,Placed
+BBA_0304,BBA,Marketing,4.44,64.17,50,53,48,2,2,5,Not Placed
+BBA_0305,BBA,International Business,7.5,90.53,36,49,62,4,2,4,Placed
+BBA_0306,BBA,Finance,8.32,92.02,93,29,81,5,3,3,Placed
+BBA_0307,BBA,Marketing,5.45,82.84,72,43,88,5,3,4,Not Placed
+BBA_0308,BBA,Business Analytics,6.98,57.06,94,95,58,8,0,1,Placed
+BBA_0309,BBA,International Business,4.28,56.57,57,100,96,7,1,7,Not Placed
+BBA_0310,BBA,Human Resources,8.96,47.8,28,46,43,3,3,1,Not Placed
+BBA_0311,BBA,Human Resources,6.6,94.6,75,95,60,4,0,1,Not Placed
+BBA_0312,BBA,Business Analytics,7.8,82.23,29,66,32,4,4,2,Not Placed
+BBA_0313,BBA,International Business,5.1,56.71,30,36,77,8,0,4,Not Placed
+BBA_0314,BBA,International Business,4.29,61.6,67,47,50,2,1,7,Not Placed
+BBA_0315,BBA,Human Resources,6.22,43.14,32,32,40,1,0,0,Not Placed
+BBA_0316,BBA,Finance,8.78,85.24,53,28,97,7,3,1,Placed
+BBA_0317,BBA,Human Resources,5.89,78.69,40,47,63,5,0,3,Not Placed
+BBA_0318,BBA,Marketing,7.26,45.99,93,65,22,4,1,5,Not Placed
+BBA_0319,BBA,Finance,4.75,64.82,44,22,26,5,3,7,Not Placed
+BBA_0320,BBA,Marketing,7.11,80.65,47,35,56,0,3,1,Not Placed
+BBA_0321,BBA,Business Analytics,4.75,41.02,78,66,43,4,4,0,Not Placed
+BBA_0322,BBA,Business Analytics,7.85,74.24,99,62,86,6,3,6,Placed
+BBA_0323,BBA,Human Resources,4.14,93.91,91,64,95,3,2,4,Not Placed
+BBA_0324,BBA,Business Analytics,6.84,43.58,63,23,99,7,0,6,Not Placed
+BBA_0325,BBA,International Business,7.18,79.06,94,34,41,5,0,0,Not Placed
+BBA_0326,BBA,Marketing,9.38,90.83,64,30,86,4,3,6,Placed
+BBA_0327,BBA,Business Analytics,7.86,88.59,66,71,97,5,3,0,Placed
+BBA_0328,BBA,Marketing,8.14,95.84,71,94,63,0,1,5,Placed
+BBA_0329,BBA,Human Resources,8.57,61.26,40,65,78,5,1,5,Not Placed
+BBA_0330,BBA,Human Resources,4.99,66.73,63,52,90,1,2,6,Not Placed
+BBA_0331,BBA,Business Analytics,7.95,46.53,87,67,65,8,3,2,Placed
+BBA_0332,BBA,Marketing,9.89,51.41,48,78,26,4,1,1,Not Placed
+BBA_0333,BBA,International Business,9.13,86.39,84,62,48,0,2,3,Placed
+BBA_0334,BBA,Business Analytics,4.07,40.54,47,61,52,4,1,3,Not Placed
+BBA_0335,BBA,Marketing,7.09,88.5,41,46,76,3,0,5,Not Placed
+BBA_0336,BBA,Human Resources,6.97,70.76,90,86,93,3,4,5,Placed
+BBA_0337,BBA,Human Resources,4.35,66.66,97,36,27,3,4,3,Not Placed
+BBA_0338,BBA,Finance,5.44,51.5,39,29,68,8,0,4,Not Placed
+BBA_0339,BBA,Marketing,9.74,48.89,60,87,78,7,2,4,Placed
+BBA_0340,BBA,Human Resources,4.86,65.81,90,45,49,4,4,5,Not Placed
+BBA_0341,BBA,Business Analytics,8.94,93.33,27,60,28,6,3,5,Placed
+BBA_0342,BBA,Human Resources,4.57,89.6,82,80,45,1,4,7,Not Placed
+BBA_0343,BBA,Marketing,8.95,70.94,68,72,32,4,4,5,Placed
+BBA_0344,BBA,Business Analytics,7.14,43.28,29,59,16,6,4,4,Not Placed
+BBA_0345,BBA,Business Analytics,5.38,40.09,66,87,85,5,2,6,Not Placed
+BBA_0346,BBA,International Business,6.54,58.18,81,44,36,2,0,5,Not Placed
+BBA_0347,BBA,Human Resources,10.0,64.35,35,41,94,5,4,7,Placed
+BBA_0348,BBA,Marketing,8.26,50.04,28,100,20,5,0,0,Not Placed
+BBA_0349,BBA,Business Analytics,9.7,77.93,40,84,72,8,2,3,Placed
+BBA_0350,BBA,Marketing,8.18,82.86,89,20,32,6,4,5,Placed
+BBA_0351,BBA,Finance,5.64,88.42,92,32,79,5,3,3,Not Placed
+BBA_0352,BBA,International Business,9.68,69.78,86,34,41,3,1,0,Placed
+BBA_0353,BBA,Human Resources,8.69,47.46,97,77,42,1,4,6,Placed
+BBA_0354,BBA,Human Resources,8.24,72.06,59,84,78,5,4,7,Placed
+BBA_0355,BBA,Human Resources,9.71,53.6,62,93,98,3,3,3,Placed
+BBA_0356,BBA,Human Resources,7.01,44.25,97,75,76,1,2,2,Not Placed
+BBA_0357,BBA,Marketing,5.49,49.77,31,72,84,4,2,3,Not Placed
+BBA_0358,BBA,Finance,9.27,76.33,78,52,71,1,0,2,Placed
+BBA_0359,BBA,International Business,4.43,52.32,58,87,42,3,2,7,Not Placed
+BBA_0360,BBA,International Business,5.95,96.48,76,27,99,0,1,5,Not Placed
+BBA_0361,BBA,Marketing,4.68,64.22,88,60,58,0,3,6,Not Placed
+BBA_0362,BBA,Finance,8.44,77.84,43,93,47,5,1,2,Not Placed
+BBA_0363,BBA,Human Resources,4.45,97.09,60,73,29,2,3,2,Not Placed
+BBA_0364,BBA,Marketing,8.22,62.4,46,29,82,0,0,2,Not Placed
+BBA_0365,BBA,Business Analytics,5.5,40.12,87,84,92,8,1,4,Not Placed
+BBA_0366,BBA,Business Analytics,8.21,80.81,47,84,54,3,0,0,Not Placed
+BBA_0367,BBA,Business Analytics,9.64,53.23,92,65,41,5,0,1,Placed
+BBA_0368,BBA,Human Resources,9.34,45.06,44,47,24,3,4,2,Not Placed
+BBA_0369,BBA,Finance,6.63,99.78,36,62,50,1,3,4,Not Placed
+BBA_0370,BBA,Finance,5.29,56.25,67,53,49,1,2,5,Not Placed
+BBA_0371,BBA,Marketing,7.58,75.69,67,29,91,5,2,3,Not Placed
+BBA_0372,BBA,Human Resources,7.7,84.57,27,70,90,8,4,5,Placed
+BBA_0373,BBA,Human Resources,7.23,56.13,47,73,46,8,1,7,Not Placed
+BBA_0374,BBA,Marketing,5.49,82.33,59,55,46,1,1,6,Not Placed
+BBA_0375,BBA,Human Resources,7.59,52.07,26,80,63,7,3,3,Placed
+BBA_0376,BBA,Marketing,6.45,95.44,48,24,83,4,1,6,Not Placed
+BBA_0377,BBA,Human Resources,8.88,81.11,54,87,78,0,3,3,Placed
+BBA_0378,BBA,Finance,6.14,61.23,71,44,64,6,4,3,Not Placed
+BBA_0379,BBA,Marketing,6.24,56.29,99,80,18,5,2,4,Not Placed
+BBA_0380,BBA,International Business,8.06,90.27,99,86,39,8,0,4,Placed
+BBA_0381,BBA,International Business,6.47,83.32,42,64,26,6,4,1,Placed
+BBA_0382,BBA,Finance,6.07,64.85,51,61,87,2,3,1,Not Placed
+BBA_0383,BBA,Finance,5.27,58.66,58,66,28,5,3,7,Not Placed
+BBA_0384,BBA,Finance,6.57,72.45,93,59,56,0,4,1,Placed
+BBA_0385,BBA,Marketing,6.47,92.23,53,67,86,0,4,7,Not Placed
+BBA_0386,BBA,Marketing,7.07,46.86,45,68,76,6,1,0,Not Placed
+BBA_0387,BBA,International Business,8.66,76.68,62,44,12,4,2,7,Placed
+BBA_0388,BBA,Business Analytics,8.18,85.16,99,60,60,5,0,6,Placed
+BBA_0389,BBA,International Business,5.1,91.3,64,34,12,4,0,7,Not Placed
+BBA_0390,BBA,Business Analytics,9.09,72.74,68,64,91,1,4,4,Placed
+BBA_0391,BBA,Business Analytics,9.98,73.54,86,22,63,7,2,6,Placed
+BBA_0392,BBA,Business Analytics,4.27,61.0,49,21,71,0,0,3,Not Placed
+BBA_0393,BBA,Business Analytics,4.57,46.22,67,44,45,7,0,1,Not Placed
+BBA_0394,BBA,Marketing,8.55,40.88,83,63,38,6,3,0,Placed
+BBA_0395,BBA,Business Analytics,6.34,49.52,35,22,30,3,1,4,Not Placed
+BBA_0396,BBA,Business Analytics,6.84,82.98,73,35,17,7,2,0,Not Placed
+BBA_0397,BBA,International Business,5.29,65.49,95,29,53,0,1,1,Not Placed
+BBA_0398,BBA,Marketing,9.75,65.87,81,57,76,5,2,5,Placed
+BBA_0399,BBA,International Business,5.95,56.17,47,40,22,3,1,6,Not Placed
+BBA_0400,BBA,Business Analytics,8.64,84.87,52,47,17,0,4,6,Not Placed
+BBA_0401,BBA,International Business,9.28,54.6,24,79,55,1,0,7,Not Placed
+BBA_0402,BBA,International Business,6.62,80.01,37,21,17,0,4,7,Not Placed
+BBA_0403,BBA,Human Resources,9.99,59.6,50,80,83,2,4,2,Placed
+BBA_0404,BBA,Business Analytics,9.35,90.95,73,94,39,4,2,5,Placed
+BBA_0405,BBA,Marketing,8.24,58.54,74,98,67,2,2,7,Not Placed
+BBA_0406,BBA,Human Resources,7.49,99.44,38,62,75,8,3,7,Not Placed
+BBA_0407,BBA,Human Resources,9.21,62.75,74,47,78,4,2,4,Placed
+BBA_0408,BBA,Finance,7.02,96.95,80,37,36,6,1,7,Placed
+BBA_0409,BBA,Human Resources,5.0,70.02,60,78,98,8,1,5,Not Placed
+BBA_0410,BBA,Business Analytics,6.48,52.25,41,66,90,1,3,1,Not Placed
+BBA_0411,BBA,Finance,7.66,81.98,31,59,29,5,2,3,Not Placed
+BBA_0412,BBA,International Business,7.51,90.03,85,55,63,7,3,7,Placed
+BBA_0413,BBA,Human Resources,4.31,41.9,59,49,90,3,3,6,Not Placed
+BBA_0414,BBA,International Business,9.86,81.01,46,72,96,7,0,2,Placed
+BBA_0415,BBA,Human Resources,4.18,93.84,76,27,88,4,3,3,Not Placed
+BBA_0416,BBA,International Business,4.51,63.14,69,90,67,1,2,3,Not Placed
+BBA_0417,BBA,Marketing,5.61,46.06,71,34,93,2,4,5,Not Placed
+BBA_0418,BBA,International Business,5.4,47.78,58,47,58,3,4,4,Not Placed
+BBA_0419,BBA,Business Analytics,5.26,88.54,83,57,97,7,1,6,Placed
+BBA_0420,BBA,International Business,6.87,86.83,43,63,69,6,0,0,Not Placed
+BBA_0421,BBA,Marketing,8.93,43.42,75,28,31,8,1,2,Not Placed
+BBA_0422,BBA,Finance,9.64,40.95,96,99,82,5,2,3,Placed
+BBA_0423,BBA,Finance,9.16,64.41,74,58,77,8,4,4,Placed
+BBA_0424,BBA,Marketing,9.22,64.17,58,91,34,5,3,4,Placed
+BBA_0425,BBA,Human Resources,5.31,50.97,99,41,47,7,0,5,Not Placed
+BBA_0426,BBA,Human Resources,9.36,60.25,78,50,78,3,0,6,Not Placed
+BBA_0427,BBA,Finance,5.52,71.2,41,23,22,1,0,3,Not Placed
+BBA_0428,BBA,Business Analytics,6.75,61.07,36,43,67,7,1,2,Not Placed
+BBA_0429,BBA,International Business,9.67,76.6,78,78,22,6,4,0,Placed
+BBA_0430,BBA,Marketing,8.56,70.78,49,32,91,4,4,7,Placed
+BBA_0431,BBA,Finance,7.06,76.91,92,71,83,4,3,5,Not Placed
+BBA_0432,BBA,Finance,8.78,85.22,99,28,41,0,4,5,Placed
+BBA_0433,BBA,Finance,7.65,56.86,81,31,74,7,1,5,Not Placed
+BBA_0434,BBA,Finance,5.26,73.39,59,42,65,5,1,5,Not Placed
+BBA_0435,BBA,International Business,8.5,65.87,91,68,20,7,0,4,Placed
+BBA_0436,BBA,Human Resources,7.82,75.84,25,38,65,5,3,1,Not Placed
+BBA_0437,BBA,International Business,9.31,84.34,68,62,45,3,1,7,Not Placed
+BBA_0438,BBA,Business Analytics,9.94,58.71,75,47,10,1,0,6,Not Placed
+BBA_0439,BBA,Business Analytics,5.11,62.35,23,57,36,8,3,6,Not Placed
+BBA_0440,BBA,Marketing,4.03,43.61,92,45,29,7,1,2,Not Placed
+BBA_0441,BBA,Human Resources,5.77,46.89,46,99,24,2,3,0,Not Placed
+BBA_0442,BBA,Marketing,9.14,61.41,31,23,96,6,0,5,Placed
+BBA_0443,BBA,Finance,8.38,96.41,40,68,95,4,4,0,Placed
+BBA_0444,BBA,Marketing,5.8,75.76,65,44,30,7,0,1,Not Placed
+BBA_0445,BBA,International Business,6.13,42.71,66,87,100,1,4,3,Not Placed
+BBA_0446,BBA,Human Resources,6.47,73.63,71,91,84,4,1,4,Placed
+BBA_0447,BBA,International Business,6.78,47.12,88,92,68,1,0,7,Not Placed
+BBA_0448,BBA,Business Analytics,5.34,92.39,96,91,72,5,3,1,Not Placed
+BBA_0449,BBA,Finance,4.19,86.92,75,53,40,3,0,3,Not Placed
+BBA_0450,BBA,International Business,7.68,55.17,82,73,51,4,0,5,Not Placed
+BBA_0451,BBA,Human Resources,6.1,61.75,66,36,26,5,1,4,Not Placed
+BBA_0452,BBA,International Business,9.05,53.27,91,80,24,5,4,2,Placed
+BBA_0453,BBA,International Business,6.75,58.2,54,79,15,4,1,0,Not Placed
+BBA_0454,BBA,International Business,5.87,54.99,78,83,27,3,0,0,Not Placed
+BBA_0455,BBA,International Business,5.34,54.35,34,38,72,2,0,2,Not Placed
+BBA_0456,BBA,Marketing,9.0,88.88,80,36,80,1,0,2,Not Placed
+BBA_0457,BBA,Business Analytics,6.48,80.55,33,56,88,3,2,7,Not Placed
+BBA_0458,BBA,International Business,8.26,45.74,27,43,24,8,4,1,Not Placed
+BBA_0459,BBA,Business Analytics,9.5,78.12,76,99,39,5,1,1,Placed
+BBA_0460,BBA,Business Analytics,6.66,93.62,42,88,15,7,1,4,Placed
+BBA_0461,BBA,Business Analytics,6.27,94.9,51,37,24,7,1,7,Not Placed
+BBA_0462,BBA,Human Resources,7.36,89.71,62,36,13,3,0,0,Not Placed
+BBA_0463,BBA,Human Resources,6.07,80.27,89,54,31,0,3,5,Not Placed
+BBA_0464,BBA,Human Resources,8.68,99.86,95,33,27,0,2,0,Placed
+BBA_0465,BBA,Finance,5.09,77.37,66,88,56,3,0,3,Not Placed
+BBA_0466,BBA,Finance,8.78,83.45,77,60,34,2,3,7,Not Placed
+BBA_0467,BBA,Marketing,4.46,54.1,40,64,16,6,0,7,Not Placed
+BBA_0468,BBA,Finance,6.52,43.04,94,35,27,2,4,2,Not Placed
+BBA_0469,BBA,Marketing,9.68,86.9,66,67,51,3,1,1,Placed
+BBA_0470,BBA,Business Analytics,6.56,89.94,36,82,90,7,3,4,Not Placed
+BBA_0471,BBA,International Business,4.54,51.59,66,95,39,6,1,6,Not Placed
+BBA_0472,BBA,International Business,8.37,69.06,66,65,61,2,4,1,Not Placed
+BBA_0473,BBA,International Business,8.83,85.61,48,39,34,5,3,1,Placed
+BBA_0474,BBA,International Business,8.96,75.09,38,53,22,5,4,3,Not Placed
+BBA_0475,BBA,Business Analytics,9.37,57.84,38,57,79,3,0,3,Placed
+BBA_0476,BBA,Marketing,4.27,79.38,94,56,31,3,4,3,Not Placed
+BBA_0477,BBA,Marketing,4.18,66.67,26,87,28,2,0,4,Not Placed
+BBA_0478,BBA,International Business,8.61,66.06,29,21,75,7,0,7,Not Placed
+BBA_0479,BBA,International Business,6.58,56.74,30,23,80,1,3,6,Not Placed
+BBA_0480,BBA,Finance,7.91,86.86,90,21,33,3,3,2,Not Placed
+BBA_0481,BBA,Marketing,5.73,45.6,94,86,21,2,1,2,Not Placed
+BBA_0482,BBA,Marketing,7.45,65.74,57,47,34,7,0,4,Placed
+BBA_0483,BBA,Finance,7.91,55.06,99,41,66,3,1,2,Not Placed
+BBA_0484,BBA,Business Analytics,5.99,67.92,92,29,57,3,3,1,Not Placed
+BBA_0485,BBA,Finance,8.04,83.46,46,21,40,8,1,4,Not Placed
+BBA_0486,BBA,Business Analytics,7.38,70.02,29,97,27,7,1,7,Placed
+BBA_0487,BBA,Marketing,6.44,48.6,55,64,45,5,4,3,Not Placed
+BBA_0488,BBA,International Business,8.08,96.76,86,42,25,4,3,4,Placed
+BBA_0489,BBA,Human Resources,7.56,40.97,89,31,25,0,4,6,Not Placed
+BBA_0490,BBA,Business Analytics,9.55,67.64,63,24,36,3,2,5,Placed
+BBA_0491,BBA,Human Resources,4.0,82.73,36,73,71,6,4,2,Not Placed
+BBA_0492,BBA,Marketing,7.64,63.32,91,20,93,6,2,6,Placed
+BBA_0493,BBA,Human Resources,7.19,92.42,39,65,76,0,1,4,Not Placed
+BBA_0494,BBA,International Business,9.16,75.54,70,52,12,2,4,2,Not Placed
+BBA_0495,BBA,Business Analytics,8.16,82.04,92,58,13,2,2,5,Not Placed
+BBA_0496,BBA,International Business,4.15,57.07,71,72,95,2,3,7,Not Placed
+BBA_0497,BBA,Marketing,7.14,56.94,42,62,86,8,3,7,Placed
+BBA_0498,BBA,Human Resources,7.83,89.2,57,62,28,5,3,5,Placed
+BBA_0499,BBA,Finance,7.68,93.88,91,78,61,5,2,6,Not Placed
+BBA_0500,BBA,Marketing,8.62,60.24,70,56,55,4,0,4,Not Placed
+BBA_0501,BBA,Finance,9.0,58.18,23,94,58,6,1,2,Placed
+BBA_0502,BBA,International Business,4.72,75.07,76,45,34,5,4,2,Not Placed
+BBA_0503,BBA,Finance,7.04,49.72,49,36,76,3,4,4,Not Placed
+BBA_0504,BBA,International Business,6.65,78.89,57,83,96,8,1,6,Not Placed
+BBA_0505,BBA,Finance,9.73,49.09,29,76,16,1,2,3,Not Placed
+BBA_0506,BBA,Business Analytics,4.98,84.06,62,23,10,6,1,0,Not Placed
+BBA_0507,BBA,International Business,7.46,60.73,55,69,52,8,1,3,Not Placed
+BBA_0508,BBA,Human Resources,6.6,75.74,36,58,57,6,0,3,Not Placed
+BBA_0509,BBA,Human Resources,8.75,94.95,55,37,99,4,4,0,Not Placed
+BBA_0510,BBA,Business Analytics,4.24,64.33,37,49,51,0,1,4,Not Placed
+BBA_0511,BBA,Business Analytics,9.7,41.32,28,40,85,6,4,0,Not Placed
+BBA_0512,BBA,Marketing,7.86,62.86,73,37,12,6,2,1,Not Placed
+BBA_0513,BBA,Business Analytics,8.51,94.33,78,30,77,1,3,0,Not Placed
+BBA_0514,BBA,Marketing,8.96,77.89,44,76,94,6,2,7,Placed
+BBA_0515,BBA,Business Analytics,6.49,40.86,68,28,67,5,4,6,Not Placed
+BBA_0516,BBA,Human Resources,5.36,79.99,34,90,38,2,2,1,Not Placed
+BBA_0517,BBA,Business Analytics,5.46,75.88,31,57,86,2,2,7,Not Placed
+BBA_0518,BBA,Business Analytics,4.04,41.55,27,35,86,2,0,3,Not Placed
+BBA_0519,BBA,International Business,4.68,95.05,90,60,31,7,0,4,Not Placed
+BBA_0520,BBA,Finance,4.46,50.19,100,79,35,8,3,0,Not Placed
+BBA_0521,BBA,Human Resources,8.14,83.73,44,37,71,1,2,3,Not Placed
+BBA_0522,BBA,Finance,6.49,41.44,87,65,76,7,4,4,Not Placed
+BBA_0523,BBA,International Business,4.58,50.74,85,93,54,1,3,6,Placed
+BBA_0524,BBA,Human Resources,9.06,59.5,45,33,54,7,0,0,Not Placed
+BBA_0525,BBA,Human Resources,8.44,76.74,75,38,91,6,3,3,Placed
+BBA_0526,BBA,Business Analytics,8.82,91.99,68,56,35,2,1,6,Placed
+BBA_0527,BBA,Human Resources,6.76,80.55,73,41,25,2,3,4,Not Placed
+BBA_0528,BBA,Human Resources,8.2,75.34,96,37,96,0,4,0,Not Placed
+BBA_0529,BBA,Human Resources,7.42,52.61,66,59,60,6,1,7,Not Placed
+BBA_0530,BBA,Finance,8.47,64.74,40,59,54,0,3,4,Not Placed
+BBA_0531,BBA,International Business,4.37,81.64,85,44,67,1,0,5,Not Placed
+BBA_0532,BBA,International Business,5.91,46.28,22,43,28,1,0,3,Not Placed
+BBA_0533,BBA,International Business,4.75,55.22,20,44,54,0,3,5,Not Placed
+BBA_0534,BBA,Marketing,7.76,88.5,44,35,63,2,0,0,Not Placed
+BBA_0535,BBA,Marketing,5.08,56.13,74,37,43,8,4,4,Not Placed
+BBA_0536,BBA,Finance,4.49,45.27,29,49,27,7,3,4,Not Placed
+BBA_0537,BBA,Finance,7.63,63.25,59,28,18,3,0,7,Not Placed
+BBA_0538,BBA,International Business,6.75,73.88,37,21,22,3,1,4,Not Placed
+BBA_0539,BBA,Marketing,5.25,47.98,86,82,18,4,2,2,Not Placed
+BBA_0540,BBA,International Business,5.43,85.48,71,90,11,5,3,6,Not Placed
+BBA_0541,BBA,International Business,9.61,58.2,70,88,98,1,3,3,Placed
+BBA_0542,BBA,Business Analytics,5.24,70.27,77,94,93,4,2,5,Not Placed
+BBA_0543,BBA,Human Resources,4.04,71.4,81,35,97,8,3,6,Not Placed
+BBA_0544,BBA,Finance,7.95,78.49,49,68,98,5,2,7,Placed
+BBA_0545,BBA,Marketing,5.9,88.53,61,36,72,6,2,1,Not Placed
+BBA_0546,BBA,Marketing,9.67,80.95,44,74,90,7,2,1,Placed
+BBA_0547,BBA,Human Resources,5.84,43.82,94,57,70,2,1,7,Not Placed
+BBA_0548,BBA,Human Resources,8.87,96.74,78,90,18,0,4,6,Not Placed
+BBA_0549,BBA,Business Analytics,7.75,78.3,26,46,10,5,3,6,Not Placed
+BBA_0550,BBA,International Business,7.82,64.11,56,78,90,2,4,7,Placed
+BBA_0551,BBA,Human Resources,8.26,46.32,33,82,70,0,3,7,Not Placed
+BBA_0552,BBA,Marketing,4.28,97.68,34,69,45,6,2,5,Not Placed
+BBA_0553,BBA,International Business,5.79,86.53,80,51,22,0,1,5,Not Placed
+BBA_0554,BBA,International Business,7.12,66.44,50,83,34,5,2,5,Not Placed
+BBA_0555,BBA,Marketing,4.44,79.79,75,80,31,2,4,7,Not Placed
+BBA_0556,BBA,Human Resources,6.75,55.4,21,23,94,6,1,5,Not Placed
+BBA_0557,BBA,Finance,9.97,66.12,39,83,25,2,0,4,Not Placed
+BBA_0558,BBA,Finance,4.63,73.23,83,41,43,6,4,5,Not Placed
+BBA_0559,BBA,Human Resources,4.41,83.44,84,20,97,3,3,4,Not Placed
+BBA_0560,BBA,Finance,8.31,46.64,79,89,71,1,1,1,Not Placed
+BBA_0561,BBA,Finance,6.35,88.14,96,62,48,0,1,6,Not Placed
+BBA_0562,BBA,Marketing,6.76,99.33,37,26,49,5,1,0,Not Placed
+BBA_0563,BBA,Business Analytics,9.95,91.45,48,40,99,8,2,6,Placed
+BBA_0564,BBA,Human Resources,4.11,94.25,46,57,81,0,0,0,Not Placed
+BBA_0565,BBA,Human Resources,6.57,43.69,79,81,39,5,2,3,Not Placed
+BBA_0566,BBA,Marketing,4.64,97.2,37,36,47,6,0,6,Not Placed
+BBA_0567,BBA,Human Resources,7.81,47.43,63,54,10,3,4,4,Placed
+BBA_0568,BBA,Business Analytics,6.64,68.97,45,99,74,3,1,7,Not Placed
+BBA_0569,BBA,Human Resources,4.09,88.18,26,63,62,6,3,6,Not Placed
+BBA_0570,BBA,Human Resources,8.21,51.66,100,31,79,5,0,3,Placed
+BBA_0571,BBA,Finance,4.93,72.82,89,37,15,0,1,4,Not Placed
+BBA_0572,BBA,International Business,9.12,46.95,88,80,11,6,1,0,Placed
+BBA_0573,BBA,International Business,6.06,77.66,48,53,50,8,2,1,Not Placed
+BBA_0574,BBA,Finance,6.01,58.82,25,29,80,1,3,4,Not Placed
+BBA_0575,BBA,Business Analytics,4.79,51.8,82,61,60,7,0,7,Not Placed
+BBA_0576,BBA,Finance,5.16,68.28,77,21,45,1,4,6,Not Placed
+BBA_0577,BBA,Finance,8.1,41.52,82,94,83,8,4,7,Placed
+BBA_0578,BBA,International Business,7.27,52.42,36,76,11,8,3,5,Not Placed
+BBA_0579,BBA,Finance,6.06,46.69,69,59,67,4,4,1,Not Placed
+BBA_0580,BBA,International Business,9.26,83.73,64,36,82,0,4,6,Placed
+BBA_0581,BBA,Business Analytics,9.71,84.28,66,28,86,4,2,1,Placed
+BBA_0582,BBA,Marketing,5.57,77.45,72,22,75,0,1,2,Not Placed
+BBA_0583,BBA,Finance,5.8,65.85,75,82,12,0,1,2,Not Placed
+BBA_0584,BBA,Business Analytics,8.83,90.7,81,20,58,8,1,5,Placed
+BBA_0585,BBA,Marketing,7.5,67.85,25,35,29,6,0,5,Not Placed
+BBA_0586,BBA,Finance,8.49,68.96,82,86,61,3,4,1,Placed
+BBA_0587,BBA,Human Resources,7.68,88.34,68,31,99,0,4,5,Not Placed
+BBA_0588,BBA,Marketing,7.07,65.73,59,85,82,6,4,6,Not Placed
+BBA_0589,BBA,Finance,9.03,73.04,39,78,55,2,3,7,Not Placed
+BBA_0590,BBA,International Business,7.09,69.84,41,37,21,3,2,5,Not Placed
+BBA_0591,BBA,International Business,6.36,68.41,67,38,15,3,2,4,Not Placed
+BBA_0592,BBA,Human Resources,8.08,56.45,22,88,32,4,4,0,Not Placed
+BBA_0593,BBA,Human Resources,5.18,52.7,40,91,30,8,2,5,Not Placed
+BBA_0594,BBA,Human Resources,5.84,55.9,29,31,47,6,1,0,Not Placed
+BBA_0595,BBA,Marketing,8.36,47.28,81,20,21,6,3,1,Not Placed
+BBA_0596,BBA,Finance,9.82,83.66,21,31,90,1,4,2,Not Placed
+BBA_0597,BBA,Human Resources,7.74,76.15,92,21,17,4,3,1,Not Placed
+BBA_0598,BBA,Business Analytics,4.51,66.17,33,73,94,5,4,3,Not Placed
+BBA_0599,BBA,Marketing,4.42,93.6,26,28,10,5,4,3,Not Placed
+BBA_0600,BBA,Marketing,4.3,77.41,57,43,60,7,4,7,Not Placed
+BBA_0601,BBA,International Business,5.69,67.45,52,78,27,7,3,0,Not Placed
+BBA_0602,BBA,Marketing,5.17,70.29,71,61,41,8,2,6,Not Placed
+BBA_0603,BBA,Marketing,6.41,65.5,50,83,80,7,0,4,Not Placed
+BBA_0604,BBA,International Business,4.24,66.94,37,91,39,4,1,6,Not Placed
+BBA_0605,BBA,Business Analytics,9.96,92.11,55,52,56,7,0,3,Placed
+BBA_0606,BBA,Human Resources,5.21,55.91,99,84,21,7,1,4,Not Placed
+BBA_0607,BBA,Finance,6.91,94.77,24,45,39,5,4,2,Not Placed
+BBA_0608,BBA,Human Resources,4.61,85.11,21,94,37,1,4,4,Not Placed
+BBA_0609,BBA,Business Analytics,4.48,80.99,45,95,25,6,3,0,Not Placed
+BBA_0610,BBA,International Business,5.15,83.15,60,72,59,7,3,7,Not Placed
+BBA_0611,BBA,Human Resources,5.81,51.04,89,84,13,4,4,4,Not Placed
+BBA_0612,BBA,Human Resources,9.08,52.36,35,80,77,7,4,1,Placed
+BBA_0613,BBA,Finance,4.05,62.93,28,31,78,5,3,5,Not Placed
+BBA_0614,BBA,Marketing,9.61,85.09,77,97,84,5,3,4,Placed
+BBA_0615,BBA,Finance,5.29,77.65,70,93,52,8,4,4,Not Placed
+BBA_0616,BBA,Business Analytics,9.73,95.11,99,55,34,6,3,1,Placed
+BBA_0617,BBA,Business Analytics,7.77,78.42,72,37,52,2,0,6,Not Placed
+BBA_0618,BBA,International Business,7.65,66.67,98,47,51,3,4,1,Not Placed
+BBA_0619,BBA,Marketing,6.22,79.82,36,54,55,5,1,0,Not Placed
+BBA_0620,BBA,Business Analytics,8.21,64.64,90,21,58,7,2,2,Not Placed
+BBA_0621,BBA,Marketing,9.14,68.01,99,76,86,3,3,5,Placed
+BBA_0622,BBA,International Business,6.5,92.66,50,77,96,5,4,3,Placed
+BBA_0623,BBA,Business Analytics,5.87,64.1,36,56,86,2,4,1,Not Placed
+BBA_0624,BBA,Business Analytics,8.68,68.3,26,63,77,1,1,4,Not Placed
+BBA_0625,BBA,Marketing,6.74,59.75,88,29,19,5,2,3,Not Placed
+BBA_0626,BBA,Finance,8.32,56.91,49,68,18,0,4,1,Placed
+BBA_0627,BBA,Finance,5.13,64.86,59,57,52,2,3,1,Not Placed
+BBA_0628,BBA,Finance,9.92,55.05,25,76,10,6,1,2,Placed
+BBA_0629,BBA,International Business,9.67,43.43,39,73,34,4,4,1,Placed
+BBA_0630,BBA,Human Resources,6.43,99.93,22,61,30,2,0,7,Not Placed
+BBA_0631,BBA,Human Resources,8.38,61.47,74,71,53,1,4,7,Placed
+BBA_0632,BBA,Finance,4.04,88.64,26,82,51,3,0,0,Not Placed
+BBA_0633,BBA,Human Resources,5.55,67.0,38,36,78,6,1,4,Not Placed
+BBA_0634,BBA,International Business,7.09,99.42,31,36,39,7,2,2,Not Placed
+BBA_0635,BBA,Finance,9.37,41.74,28,34,37,7,3,4,Placed
+BBA_0636,BBA,International Business,8.86,54.3,68,20,19,6,3,5,Not Placed
+BBA_0637,BBA,Marketing,9.07,44.78,37,58,58,1,3,7,Placed
+BBA_0638,BBA,Business Analytics,4.55,67.47,28,92,81,2,2,1,Not Placed
+BBA_0639,BBA,International Business,7.08,81.41,58,83,34,1,2,5,Not Placed
+BBA_0640,BBA,Business Analytics,5.38,46.38,98,20,16,8,3,1,Not Placed
+BBA_0641,BBA,International Business,8.27,40.41,31,37,75,0,3,6,Not Placed
+BBA_0642,BBA,Business Analytics,6.29,69.76,53,89,54,2,1,3,Not Placed
+BBA_0643,BBA,Marketing,6.5,58.58,22,93,60,2,4,3,Not Placed
+BBA_0644,BBA,International Business,7.27,47.54,36,71,15,2,4,7,Not Placed
+BBA_0645,BBA,Marketing,4.04,70.55,40,43,13,7,2,2,Not Placed
+BBA_0646,BBA,Human Resources,5.6,70.36,59,96,77,5,0,3,Not Placed
+BBA_0647,BBA,Finance,4.37,82.09,96,71,75,3,3,2,Not Placed
+BBA_0648,BBA,Human Resources,8.87,57.64,77,31,97,4,3,6,Placed
+BBA_0649,BBA,International Business,5.35,79.74,31,32,83,0,0,7,Not Placed
+BBA_0650,BBA,Human Resources,6.85,60.03,30,90,65,3,1,2,Not Placed
+BBA_0651,BBA,Human Resources,6.7,57.79,89,60,72,3,0,1,Not Placed
+BBA_0652,BBA,Finance,6.73,49.81,42,89,47,1,3,0,Not Placed
+BBA_0653,BBA,Business Analytics,4.23,69.97,68,71,42,5,1,6,Not Placed
+BBA_0654,BBA,International Business,9.2,69.95,83,29,88,1,0,7,Not Placed
+BBA_0655,BBA,Human Resources,6.93,71.45,32,60,89,4,3,4,Not Placed
+BBA_0656,BBA,International Business,4.45,46.74,46,45,16,4,2,5,Not Placed
+BBA_0657,BBA,International Business,9.66,76.62,34,45,57,2,0,7,Placed
+BBA_0658,BBA,Human Resources,6.62,67.84,83,48,20,0,1,2,Not Placed
+BBA_0659,BBA,Human Resources,5.34,64.47,65,85,100,3,2,6,Placed
+BBA_0660,BBA,Human Resources,7.24,55.31,20,44,52,5,3,2,Not Placed
+BBA_0661,BBA,Human Resources,4.58,43.85,83,93,78,8,1,1,Not Placed
+BBA_0662,BBA,Marketing,5.65,63.88,68,89,58,2,1,4,Not Placed
+BBA_0663,BBA,Marketing,8.1,79.73,45,91,14,0,4,2,Not Placed
+BBA_0664,BBA,International Business,9.22,84.21,77,81,55,8,2,7,Placed
+BBA_0665,BBA,Finance,7.3,51.55,40,91,72,4,3,7,Not Placed
+BBA_0666,BBA,Finance,7.16,74.95,45,29,38,5,3,3,Not Placed
+BBA_0667,BBA,International Business,5.11,43.42,42,60,89,5,3,7,Not Placed
+BBA_0668,BBA,Finance,7.25,57.04,96,48,60,0,2,3,Not Placed
+BBA_0669,BBA,Business Analytics,8.29,81.22,61,26,51,3,0,2,Not Placed
+BBA_0670,BBA,Finance,9.15,97.76,93,61,61,8,4,2,Placed
+BBA_0671,BBA,International Business,5.93,86.61,77,21,85,5,4,3,Not Placed
+BBA_0672,BBA,Finance,4.12,65.92,22,65,64,7,3,4,Not Placed
+BBA_0673,BBA,Marketing,6.9,40.88,93,54,33,3,2,0,Not Placed
+BBA_0674,BBA,Finance,6.1,89.96,87,62,78,2,4,1,Not Placed
+BBA_0675,BBA,Human Resources,5.75,57.69,69,90,68,6,2,3,Not Placed
+BBA_0676,BBA,International Business,9.68,52.34,90,51,13,3,1,4,Not Placed
+BBA_0677,BBA,Business Analytics,5.14,71.25,79,75,44,5,3,0,Not Placed
+BBA_0678,BBA,Human Resources,8.77,48.48,41,72,45,3,3,3,Placed
+BBA_0679,BBA,International Business,4.99,47.48,37,41,75,4,3,7,Not Placed
+BBA_0680,BBA,Human Resources,8.99,99.5,21,67,23,0,2,1,Not Placed
+BBA_0681,BBA,Marketing,5.46,87.91,60,35,13,6,3,2,Not Placed
+BBA_0682,BBA,Marketing,9.64,97.17,28,68,42,3,3,1,Placed
+BBA_0683,BBA,Finance,5.63,40.22,97,44,24,5,1,4,Not Placed
+BBA_0684,BBA,Marketing,4.88,89.38,99,94,23,2,2,1,Not Placed
+BBA_0685,BBA,Marketing,4.64,41.01,77,39,67,8,0,5,Not Placed
+BBA_0686,BBA,Finance,9.79,94.95,63,24,78,8,1,7,Placed
+BBA_0687,BBA,Finance,5.8,46.01,95,48,12,8,4,5,Not Placed
+BBA_0688,BBA,Human Resources,7.78,64.97,32,63,44,6,0,1,Not Placed
+BBA_0689,BBA,International Business,4.86,79.48,50,66,11,1,4,5,Not Placed
+BBA_0690,BBA,Marketing,8.39,50.44,53,49,80,5,2,4,Not Placed
+BBA_0691,BBA,Human Resources,6.85,88.96,72,89,52,0,1,3,Placed
+BBA_0692,BBA,Marketing,6.5,48.66,71,65,53,5,4,2,Not Placed
+BBA_0693,BBA,Marketing,6.07,50.37,49,27,66,8,2,3,Not Placed
+BBA_0694,BBA,Human Resources,8.57,48.63,46,59,35,2,1,1,Not Placed
+BBA_0695,BBA,International Business,6.54,83.08,35,42,16,7,4,1,Not Placed
+BBA_0696,BBA,Marketing,7.59,84.34,47,52,32,0,2,1,Not Placed
+BBA_0697,BBA,Marketing,4.33,94.7,96,58,42,0,0,5,Not Placed
+BBA_0698,BBA,Marketing,6.71,83.12,46,60,81,0,4,1,Not Placed
+BBA_0699,BBA,Marketing,7.2,77.89,41,70,32,6,1,0,Not Placed
+BBA_0700,BBA,International Business,5.81,43.05,71,21,34,1,2,1,Not Placed
+BBA_0701,BBA,Marketing,4.75,62.92,78,89,57,0,2,2,Not Placed
+BBA_0702,BBA,Business Analytics,7.89,54.73,87,88,10,1,3,4,Not Placed
+BBA_0703,BBA,Finance,5.99,54.9,67,43,31,3,2,6,Not Placed
+BBA_0704,BBA,Business Analytics,5.24,95.5,99,93,58,2,1,7,Not Placed
+BBA_0705,BBA,Marketing,8.08,89.53,45,48,76,8,0,4,Not Placed
+BBA_0706,BBA,Finance,7.74,48.04,84,40,36,5,3,3,Placed
+BBA_0707,BBA,Business Analytics,9.39,94.47,59,22,85,6,3,1,Placed
+BBA_0708,BBA,International Business,5.73,97.14,85,50,42,6,4,2,Not Placed
+BBA_0709,BBA,Business Analytics,7.22,70.16,21,46,11,6,4,4,Not Placed
+BBA_0710,BBA,International Business,6.76,69.94,57,39,34,1,0,7,Not Placed
+BBA_0711,BBA,Marketing,6.91,48.96,20,70,14,2,3,7,Not Placed
+BBA_0712,BBA,International Business,4.19,47.17,72,50,78,7,0,7,Not Placed
+BBA_0713,BBA,Marketing,8.02,88.9,95,96,48,8,3,0,Placed
+BBA_0714,BBA,Marketing,8.18,45.8,88,99,50,7,1,0,Placed
+BBA_0715,BBA,Marketing,9.2,75.61,79,74,25,2,1,1,Placed
+BBA_0716,BBA,Finance,4.47,51.5,42,76,90,3,2,4,Not Placed
+BBA_0717,BBA,International Business,8.83,60.32,52,37,82,0,4,5,Not Placed
+BBA_0718,BBA,Human Resources,7.63,71.67,44,87,83,7,4,2,Placed
+BBA_0719,BBA,Human Resources,8.67,50.23,99,26,25,2,1,7,Not Placed
+BBA_0720,BBA,Finance,8.03,59.73,36,51,50,5,2,3,Not Placed
+BBA_0721,BBA,Finance,5.24,82.56,80,57,12,3,0,6,Not Placed
+BBA_0722,BBA,Marketing,7.5,67.76,33,73,80,7,2,6,Placed
+BBA_0723,BBA,International Business,4.76,50.71,55,77,33,5,2,0,Not Placed
+BBA_0724,BBA,Marketing,9.49,69.61,83,91,29,5,1,5,Placed
+BBA_0725,BBA,Human Resources,5.21,46.6,82,30,40,0,3,5,Not Placed
+BBA_0726,BBA,Human Resources,6.26,85.38,45,21,93,3,3,5,Not Placed
+BBA_0727,BBA,Marketing,4.67,90.97,94,47,75,7,4,2,Not Placed
+BBA_0728,BBA,Marketing,4.16,64.22,28,30,72,2,4,6,Not Placed
+BBA_0729,BBA,Business Analytics,8.08,52.17,29,62,24,2,4,3,Not Placed
+BBA_0730,BBA,Business Analytics,6.93,64.44,54,40,67,1,0,7,Not Placed
+BBA_0731,BBA,Human Resources,5.68,62.16,25,97,76,3,3,4,Not Placed
+BBA_0732,BBA,International Business,5.26,46.98,47,33,53,0,2,7,Not Placed
+BBA_0733,BBA,Human Resources,4.87,81.85,43,53,49,5,0,1,Not Placed
+BBA_0734,BBA,Business Analytics,7.67,40.08,53,30,95,2,3,4,Not Placed
+BBA_0735,BBA,Marketing,5.55,60.23,43,27,62,7,3,2,Not Placed
+BBA_0736,BBA,Marketing,4.91,87.91,59,58,71,6,3,6,Not Placed
+BBA_0737,BBA,International Business,4.73,99.16,44,26,37,4,2,3,Not Placed
+BBA_0738,BBA,Business Analytics,4.95,61.25,86,26,32,6,1,1,Not Placed
+BBA_0739,BBA,Human Resources,8.44,85.42,60,67,54,8,3,5,Placed
+BBA_0740,BBA,Human Resources,4.11,64.02,38,47,94,0,1,2,Not Placed
+BBA_0741,BBA,Human Resources,5.14,67.72,67,21,85,5,2,2,Not Placed
+BBA_0742,BBA,Marketing,9.57,43.94,93,74,81,4,3,0,Placed
+BBA_0743,BBA,Business Analytics,7.25,88.23,46,20,42,7,4,0,Not Placed
+BBA_0744,BBA,Marketing,5.82,84.68,90,98,62,5,3,1,Placed
+BBA_0745,BBA,Finance,5.76,80.32,65,43,55,5,2,7,Not Placed
+BBA_0746,BBA,Finance,4.98,73.94,56,59,43,0,0,6,Not Placed
+BBA_0747,BBA,Business Analytics,8.37,58.99,52,79,86,4,1,4,Placed
+BBA_0748,BBA,Human Resources,7.06,72.74,76,65,17,8,0,0,Not Placed
+BBA_0749,BBA,Human Resources,8.1,92.29,68,68,98,5,3,6,Placed
+BBA_0750,BBA,Finance,5.14,67.64,49,31,44,3,2,6,Not Placed
+BBA_0751,BBA,Business Analytics,8.95,92.09,94,75,67,6,3,6,Placed
+BBA_0752,BBA,Marketing,6.68,66.85,92,96,64,6,3,0,Placed
+BBA_0753,BBA,Business Analytics,5.44,68.19,47,79,36,7,0,3,Not Placed
+BBA_0754,BBA,Human Resources,7.15,83.09,50,73,14,8,2,2,Placed
+BBA_0755,BBA,Human Resources,9.95,55.97,27,100,61,0,0,1,Placed
+BBA_0756,BBA,Human Resources,5.98,66.44,83,39,25,0,2,7,Not Placed
+BBA_0757,BBA,International Business,5.8,84.89,50,63,69,6,0,6,Not Placed
+BBA_0758,BBA,Business Analytics,8.65,84.12,98,25,52,3,2,1,Not Placed
+BBA_0759,BBA,Finance,4.94,96.85,27,50,19,7,0,3,Not Placed
+BBA_0760,BBA,Business Analytics,7.32,46.88,78,99,63,5,2,3,Not Placed
+BBA_0761,BBA,Human Resources,5.19,48.64,53,94,42,5,3,1,Not Placed
+BBA_0762,BBA,Finance,8.33,53.82,53,63,39,0,2,1,Not Placed
+BBA_0763,BBA,Human Resources,8.87,43.32,78,81,68,0,3,6,Placed
+BBA_0764,BBA,Human Resources,7.28,79.0,36,73,85,4,2,2,Not Placed
+BBA_0765,BBA,Marketing,6.16,64.35,66,25,25,7,1,3,Not Placed
+BBA_0766,BBA,Finance,5.66,43.95,90,74,10,0,3,4,Not Placed
+BBA_0767,BBA,International Business,9.35,64.68,26,100,80,0,1,7,Placed
+BBA_0768,BBA,Finance,5.68,60.93,58,99,21,1,2,6,Not Placed
+BBA_0769,BBA,International Business,5.4,90.72,21,34,66,1,3,2,Not Placed
+BBA_0770,BBA,International Business,9.45,83.79,38,90,17,4,1,0,Not Placed
+BBA_0771,BBA,Human Resources,9.56,40.55,90,89,38,6,1,2,Placed
+BBA_0772,BBA,Finance,9.8,56.12,90,92,34,0,0,2,Placed
+BBA_0773,BBA,Marketing,8.46,85.02,84,96,93,0,3,2,Placed
+BBA_0774,BBA,Human Resources,7.32,40.1,55,45,62,0,4,0,Not Placed
+BBA_0775,BBA,Marketing,7.46,49.29,55,25,30,5,4,6,Placed
+BBA_0776,BBA,Business Analytics,6.71,50.17,100,40,55,7,3,4,Not Placed
+BBA_0777,BBA,Business Analytics,9.55,70.18,38,85,88,5,3,1,Placed
+BBA_0778,BBA,Human Resources,8.31,57.22,96,46,87,7,2,6,Placed
+BBA_0779,BBA,Human Resources,9.13,84.94,67,82,87,0,0,4,Not Placed
+BBA_0780,BBA,Human Resources,7.12,68.48,93,89,97,6,2,1,Placed
+BBA_0781,BBA,Finance,5.49,42.18,25,69,31,8,0,4,Not Placed
+BBA_0782,BBA,International Business,7.91,86.77,84,79,55,3,1,3,Not Placed
+BBA_0783,BBA,Human Resources,6.07,84.6,90,30,45,3,0,4,Placed
+BBA_0784,BBA,Finance,9.44,75.24,29,79,11,5,2,2,Placed
+BBA_0785,BBA,Human Resources,4.54,69.85,29,57,56,8,1,1,Not Placed
+BBA_0786,BBA,Business Analytics,6.51,55.07,57,61,14,0,1,7,Not Placed
+BBA_0787,BBA,Finance,8.85,63.28,80,40,97,3,3,5,Placed
+BBA_0788,BBA,Finance,7.88,92.4,94,43,69,6,4,7,Placed
+BBA_0789,BBA,International Business,5.52,73.32,99,57,74,0,2,2,Not Placed
+BBA_0790,BBA,Finance,4.1,62.36,47,48,52,2,3,1,Not Placed
+BBA_0791,BBA,Human Resources,8.82,64.92,61,51,41,2,0,7,Not Placed
+BBA_0792,BBA,Finance,7.43,84.72,71,28,31,1,0,0,Not Placed
+BBA_0793,BBA,Finance,5.6,54.67,59,64,77,8,0,7,Not Placed
+BBA_0794,BBA,Human Resources,4.08,49.24,67,26,89,4,0,2,Not Placed
+BBA_0795,BBA,International Business,9.33,84.74,100,83,99,5,4,4,Placed
+BBA_0796,BBA,Finance,6.5,49.3,56,23,86,8,4,1,Not Placed
+BBA_0797,BBA,International Business,5.43,96.31,52,77,92,8,3,2,Not Placed
+BBA_0798,BBA,Finance,9.29,66.03,34,76,78,8,1,5,Placed
+BBA_0799,BBA,Finance,7.52,50.45,44,25,43,8,3,4,Not Placed
+BBA_0800,BBA,International Business,5.71,87.57,77,33,45,3,4,6,Not Placed
+BBA_0801,BBA,Marketing,5.72,70.68,87,81,89,5,3,7,Not Placed
+BBA_0802,BBA,International Business,6.72,99.36,58,20,48,4,0,6,Not Placed
+BBA_0803,BBA,Business Analytics,5.65,64.0,53,67,42,1,4,1,Not Placed
+BBA_0804,BBA,Finance,8.13,55.59,47,42,26,0,1,4,Not Placed
+BBA_0805,BBA,Human Resources,7.77,61.91,80,83,40,0,0,1,Not Placed
+BBA_0806,BBA,Marketing,8.64,43.12,36,94,29,8,1,4,Placed
+BBA_0807,BBA,Finance,5.41,95.95,44,22,18,5,3,1,Not Placed
+BBA_0808,BBA,Marketing,7.11,47.47,20,91,57,1,4,6,Not Placed
+BBA_0809,BBA,International Business,5.94,96.11,88,38,47,4,2,3,Placed
+BBA_0810,BBA,Marketing,4.73,45.12,92,50,51,6,3,4,Not Placed
+BBA_0811,BBA,International Business,6.41,91.3,36,38,60,0,4,2,Not Placed
+BBA_0812,BBA,Finance,9.75,44.66,60,42,56,8,1,1,Placed
+BBA_0813,BBA,Finance,9.75,70.18,96,50,94,5,1,7,Placed
+BBA_0814,BBA,Marketing,5.59,86.03,93,74,13,2,1,6,Not Placed
+BBA_0815,BBA,Human Resources,9.62,46.38,36,99,44,1,2,4,Not Placed
+BBA_0816,BBA,Business Analytics,6.3,69.5,73,50,67,7,1,1,Placed
+BBA_0817,BBA,Marketing,6.53,53.78,38,91,17,2,2,3,Not Placed
+BBA_0818,BBA,International Business,4.42,43.49,39,54,62,3,3,2,Not Placed
+BBA_0819,BBA,Business Analytics,7.69,64.72,63,67,100,4,3,3,Placed
+BBA_0820,BBA,International Business,6.42,78.95,96,67,35,5,1,4,Placed
+BBA_0821,BBA,Business Analytics,4.95,43.21,96,96,67,4,1,1,Not Placed
+BBA_0822,BBA,Finance,9.2,80.38,34,52,26,7,4,5,Placed
+BBA_0823,BBA,Human Resources,9.84,87.43,100,62,17,3,2,4,Placed
+BBA_0824,BBA,Human Resources,8.06,82.16,68,70,42,1,3,5,Placed
+BBA_0825,BBA,Finance,9.1,64.86,34,65,73,5,0,5,Not Placed
+BBA_0826,BBA,Finance,6.12,47.95,85,41,29,0,0,5,Not Placed
+BBA_0827,BBA,Finance,9.06,58.19,74,80,98,7,4,3,Placed
+BBA_0828,BBA,Human Resources,4.5,95.71,86,29,58,6,0,2,Not Placed
+BBA_0829,BBA,Finance,5.12,89.87,90,76,24,2,4,6,Not Placed
+BBA_0830,BBA,Human Resources,4.09,50.01,45,21,32,6,2,4,Not Placed
+BBA_0831,BBA,Finance,9.42,44.4,83,71,90,5,3,0,Placed
+BBA_0832,BBA,International Business,7.62,69.6,62,63,77,0,3,2,Not Placed
+BBA_0833,BBA,Finance,5.71,75.15,94,31,71,1,3,7,Placed
+BBA_0834,BBA,Business Analytics,7.54,70.35,92,69,71,8,2,3,Placed
+BBA_0835,BBA,Finance,8.77,48.13,78,91,78,4,0,2,Not Placed
+BBA_0836,BBA,Marketing,9.33,67.31,20,77,98,7,2,7,Placed
+BBA_0837,BBA,Marketing,5.45,95.47,91,42,77,4,1,4,Not Placed
+BBA_0838,BBA,Finance,7.34,84.3,83,51,88,1,3,2,Not Placed
+BBA_0839,BBA,International Business,7.92,77.12,34,29,50,8,3,7,Not Placed
+BBA_0840,BBA,Business Analytics,5.86,59.21,66,57,79,7,3,4,Not Placed
+BBA_0841,BBA,Business Analytics,9.98,51.47,98,50,16,8,1,1,Placed
+BBA_0842,BBA,International Business,9.51,64.48,98,71,65,3,0,6,Placed
+BBA_0843,BBA,Marketing,8.21,46.8,80,59,53,5,2,1,Not Placed
+BBA_0844,BBA,Finance,6.87,50.34,90,91,79,6,1,2,Placed
+BBA_0845,BBA,Finance,5.18,99.05,28,32,67,2,2,0,Not Placed
+BBA_0846,BBA,Marketing,9.6,83.2,25,51,61,2,0,3,Not Placed
+BBA_0847,BBA,International Business,9.34,56.22,97,38,24,5,3,0,Placed
+BBA_0848,BBA,Marketing,9.19,69.97,70,92,62,7,2,5,Placed
+BBA_0849,BBA,Business Analytics,5.66,94.3,62,95,60,2,4,2,Not Placed
+BBA_0850,BBA,International Business,9.95,86.23,48,36,77,3,1,0,Not Placed
+BBA_0851,BBA,Human Resources,7.56,62.8,68,89,35,7,2,2,Placed
+BBA_0852,BBA,International Business,8.86,93.2,87,60,46,2,1,2,Not Placed
+BBA_0853,BBA,Marketing,9.25,44.96,68,60,92,4,2,6,Placed
+BBA_0854,BBA,Marketing,5.02,56.03,59,25,47,8,3,2,Not Placed
+BBA_0855,BBA,Human Resources,4.64,46.07,90,66,88,5,3,7,Not Placed
+BBA_0856,BBA,Finance,9.68,65.4,99,52,19,8,2,6,Placed
+BBA_0857,BBA,Business Analytics,6.84,76.79,74,33,67,8,1,7,Placed
+BBA_0858,BBA,International Business,4.28,80.11,82,98,35,0,3,4,Not Placed
+BBA_0859,BBA,Finance,9.49,55.92,30,93,68,0,3,7,Not Placed
+BBA_0860,BBA,Finance,8.02,40.02,75,50,95,4,2,1,Not Placed
+BBA_0861,BBA,Business Analytics,6.91,61.3,88,77,45,1,1,7,Not Placed
+BBA_0862,BBA,International Business,4.57,85.5,52,57,34,0,4,6,Not Placed
+BBA_0863,BBA,Finance,7.02,72.69,91,68,56,7,0,3,Not Placed
+BBA_0864,BBA,Finance,4.39,78.57,22,68,28,1,1,0,Not Placed
+BBA_0865,BBA,Finance,6.58,56.48,36,68,85,3,1,2,Not Placed
+BBA_0866,BBA,Finance,4.19,98.01,34,52,89,6,3,5,Not Placed
+BBA_0867,BBA,International Business,9.84,76.41,84,92,95,0,0,3,Placed
+BBA_0868,BBA,Human Resources,8.46,79.7,50,31,55,8,2,4,Placed
+BBA_0869,BBA,Human Resources,7.11,61.14,93,99,16,3,2,3,Placed
+BBA_0870,BBA,Business Analytics,6.38,81.63,36,94,39,2,0,5,Placed
+BBA_0871,BBA,International Business,8.24,96.44,56,65,44,3,4,1,Placed
+BBA_0872,BBA,Finance,9.67,51.83,77,82,37,0,3,3,Not Placed
+BBA_0873,BBA,Human Resources,9.1,68.81,57,80,18,1,1,3,Not Placed
+BBA_0874,BBA,International Business,4.73,44.72,86,49,22,2,0,2,Not Placed
+BBA_0875,BBA,International Business,7.01,86.68,80,21,59,1,2,6,Not Placed
+BBA_0876,BBA,International Business,5.1,75.36,97,72,89,2,0,2,Not Placed
+BBA_0877,BBA,Marketing,8.12,54.99,69,100,21,6,4,2,Placed
+BBA_0878,BBA,Marketing,6.0,44.27,58,87,64,0,4,2,Not Placed
+BBA_0879,BBA,International Business,8.13,91.84,86,63,41,7,4,3,Placed
+BBA_0880,BBA,Human Resources,7.33,71.63,86,93,56,7,1,0,Not Placed
+BBA_0881,BBA,Human Resources,5.1,65.9,78,20,12,2,4,2,Not Placed
+BBA_0882,BBA,International Business,9.47,86.52,33,52,31,2,4,0,Not Placed
+BBA_0883,BBA,Business Analytics,7.9,46.98,45,60,47,7,2,0,Not Placed
+BBA_0884,BBA,Human Resources,6.43,53.51,38,65,58,5,0,0,Not Placed
+BBA_0885,BBA,Human Resources,6.21,62.41,96,31,64,2,0,0,Not Placed
+BBA_0886,BBA,Finance,6.98,80.04,93,60,86,2,2,1,Placed
+BBA_0887,BBA,Business Analytics,4.83,66.37,32,88,76,6,4,4,Not Placed
+BBA_0888,BBA,International Business,4.44,91.02,91,98,61,3,1,4,Not Placed
+BBA_0889,BBA,Finance,5.66,87.54,45,20,13,6,1,0,Not Placed
+BBA_0890,BBA,Business Analytics,7.3,84.9,92,22,99,8,1,2,Not Placed
+BBA_0891,BBA,Marketing,6.13,76.76,43,92,22,1,4,2,Not Placed
+BBA_0892,BBA,Finance,9.04,82.08,58,91,51,4,0,0,Placed
+BBA_0893,BBA,Finance,9.25,86.31,39,89,26,8,3,5,Placed
+BBA_0894,BBA,Marketing,6.45,79.72,27,100,46,8,0,2,Not Placed
+BBA_0895,BBA,International Business,5.4,74.42,56,90,42,6,4,3,Placed
+BBA_0896,BBA,Finance,8.92,42.26,38,75,23,0,1,7,Not Placed
+BBA_0897,BBA,Business Analytics,7.48,82.86,99,78,61,0,2,4,Placed
+BBA_0898,BBA,Human Resources,7.21,80.51,27,99,27,0,0,3,Not Placed
+BBA_0899,BBA,Finance,9.04,83.49,37,68,91,0,2,5,Not Placed
+BBA_0900,BBA,International Business,5.88,94.87,76,35,89,5,0,6,Not Placed
+BBA_0901,BBA,Human Resources,5.77,93.29,51,57,31,3,4,7,Not Placed
+BBA_0902,BBA,Human Resources,8.14,70.81,69,75,18,8,1,1,Placed
+BBA_0903,BBA,International Business,8.5,69.32,36,75,55,2,4,5,Placed
+BBA_0904,BBA,International Business,6.0,66.3,80,100,96,5,3,0,Placed
+BBA_0905,BBA,Finance,8.11,86.74,69,62,86,7,2,0,Placed
+BBA_0906,BBA,International Business,8.33,49.39,26,88,78,0,0,5,Not Placed
+BBA_0907,BBA,Finance,4.19,83.59,29,35,46,7,2,1,Not Placed
+BBA_0908,BBA,Finance,9.79,44.41,22,86,80,3,2,6,Placed
+BBA_0909,BBA,Human Resources,4.56,86.09,94,62,69,5,0,4,Not Placed
+BBA_0910,BBA,Finance,8.07,64.87,99,55,93,0,4,4,Not Placed
+BBA_0911,BBA,Human Resources,7.36,81.69,66,73,13,2,0,4,Not Placed
+BBA_0912,BBA,Marketing,4.43,97.25,46,89,99,1,4,4,Not Placed
+BBA_0913,BBA,International Business,4.33,64.44,20,59,41,5,4,1,Not Placed
+BBA_0914,BBA,Human Resources,8.84,50.78,94,91,18,1,4,4,Placed
+BBA_0915,BBA,Marketing,5.25,79.92,33,43,53,4,1,6,Not Placed
+BBA_0916,BBA,Finance,6.67,42.79,80,85,51,0,3,0,Not Placed
+BBA_0917,BBA,Business Analytics,8.13,47.69,57,52,51,5,0,4,Placed
+BBA_0918,BBA,International Business,6.35,82.8,76,90,26,1,2,0,Placed
+BBA_0919,BBA,International Business,8.31,70.23,48,41,74,4,1,2,Not Placed
+BBA_0920,BBA,International Business,9.6,77.95,44,63,69,7,2,5,Placed
+BBA_0921,BBA,International Business,4.15,74.89,38,79,42,3,1,2,Not Placed
+BBA_0922,BBA,Finance,4.23,47.38,60,96,56,4,4,6,Not Placed
+BBA_0923,BBA,Business Analytics,5.49,70.39,46,45,69,1,0,0,Not Placed
+BBA_0924,BBA,Business Analytics,7.75,79.2,82,37,26,1,1,5,Not Placed
+BBA_0925,BBA,International Business,9.13,95.77,30,80,53,8,3,0,Placed
+BBA_0926,BBA,Business Analytics,4.21,71.69,66,20,12,4,0,5,Not Placed
+BBA_0927,BBA,Finance,7.41,66.37,54,62,11,7,4,7,Placed
+BBA_0928,BBA,Marketing,4.71,40.82,61,26,24,7,2,2,Not Placed
+BBA_0929,BBA,International Business,6.53,64.63,96,99,65,8,3,7,Placed
+BBA_0930,BBA,Business Analytics,6.15,40.51,27,83,16,8,2,0,Not Placed
+BBA_0931,BBA,Marketing,9.23,40.93,71,41,13,8,3,5,Placed
+BBA_0932,BBA,Finance,7.08,73.85,96,54,25,1,4,7,Not Placed
+BBA_0933,BBA,Finance,7.02,88.1,64,54,37,6,4,5,Not Placed
+BBA_0934,BBA,Business Analytics,6.45,59.47,74,96,53,0,2,4,Not Placed
+BBA_0935,BBA,Finance,8.87,45.25,99,75,47,2,0,6,Not Placed
+BBA_0936,BBA,Human Resources,7.86,46.48,90,31,41,5,3,6,Placed
+BBA_0937,BBA,Human Resources,5.88,78.01,46,59,93,3,4,6,Not Placed
+BBA_0938,BBA,Finance,4.73,70.59,48,80,79,7,1,5,Not Placed
+BBA_0939,BBA,Finance,5.26,48.71,75,64,39,6,2,4,Not Placed
+BBA_0940,BBA,Marketing,7.62,43.43,22,99,75,6,2,1,Not Placed
+BBA_0941,BBA,Business Analytics,5.89,47.74,87,63,14,6,4,5,Not Placed
+BBA_0942,BBA,Marketing,5.4,45.06,72,49,12,6,4,0,Not Placed
+BBA_0943,BBA,Finance,6.46,41.1,96,98,63,4,4,2,Not Placed
+BBA_0944,BBA,Business Analytics,6.9,59.38,54,80,63,7,4,6,Placed
+BBA_0945,BBA,Finance,8.12,94.8,30,21,59,8,1,1,Not Placed
+BBA_0946,BBA,Finance,8.23,84.13,30,36,35,7,0,6,Not Placed
+BBA_0947,BBA,Business Analytics,8.54,55.44,50,46,11,8,3,0,Not Placed
+BBA_0948,BBA,Marketing,8.82,56.32,40,93,32,2,3,1,Placed
+BBA_0949,BBA,International Business,6.73,84.71,53,80,81,6,2,7,Not Placed
+BBA_0950,BBA,Finance,4.66,87.66,22,29,36,6,0,0,Not Placed
+BBA_0951,BBA,Marketing,4.25,82.3,52,81,56,2,0,7,Not Placed
+BBA_0952,BBA,Human Resources,5.05,97.62,31,82,86,0,2,5,Not Placed
+BBA_0953,BBA,Business Analytics,7.86,59.67,58,42,77,3,3,5,Placed
+BBA_0954,BBA,Finance,4.06,54.29,35,36,93,6,1,2,Not Placed
+BBA_0955,BBA,Marketing,8.29,44.15,82,60,95,1,3,6,Placed
+BBA_0956,BBA,Finance,5.88,48.51,28,55,82,3,2,0,Not Placed
+BBA_0957,BBA,Marketing,5.38,54.38,96,99,15,7,4,2,Placed
+BBA_0958,BBA,Human Resources,8.84,85.78,91,87,37,6,1,2,Not Placed
+BBA_0959,BBA,Finance,6.97,84.54,69,33,25,5,2,1,Not Placed
+BBA_0960,BBA,Human Resources,8.44,58.77,38,35,63,8,1,6,Placed
+BBA_0961,BBA,International Business,8.07,99.1,87,44,72,8,4,3,Placed
+BBA_0962,BBA,Marketing,7.37,68.52,71,24,68,3,4,0,Not Placed
+BBA_0963,BBA,International Business,7.23,57.27,80,70,19,5,0,4,Not Placed
+BBA_0964,BBA,Finance,5.45,80.33,23,67,41,7,2,3,Not Placed
+BBA_0965,BBA,Human Resources,8.27,63.1,62,35,68,4,2,1,Placed
+BBA_0966,BBA,Finance,6.26,61.79,74,38,71,2,4,2,Not Placed
+BBA_0967,BBA,Finance,8.9,88.15,38,74,66,5,0,7,Not Placed
+BBA_0968,BBA,Finance,9.21,57.68,29,75,21,0,0,4,Not Placed
+BBA_0969,BBA,International Business,7.12,61.89,79,89,26,1,4,1,Not Placed
+BBA_0970,BBA,International Business,5.74,74.63,30,25,44,0,1,4,Not Placed
+BBA_0971,BBA,International Business,6.44,86.26,100,83,10,8,1,6,Not Placed
+BBA_0972,BBA,International Business,9.39,83.9,67,45,92,4,1,4,Placed
+BBA_0973,BBA,Marketing,8.83,49.79,54,34,74,2,0,1,Not Placed
+BBA_0974,BBA,International Business,7.54,45.82,51,72,68,4,3,5,Not Placed
+BBA_0975,BBA,Marketing,4.03,59.68,75,43,75,5,4,2,Not Placed
+BBA_0976,BBA,Human Resources,8.79,95.29,37,55,42,7,0,7,Not Placed
+BBA_0977,BBA,Finance,5.97,52.61,50,78,67,2,1,6,Not Placed
+BBA_0978,BBA,Finance,8.18,60.55,97,94,80,8,3,7,Placed
+BBA_0979,BBA,Marketing,7.06,65.35,28,53,54,7,0,6,Not Placed
+BBA_0980,BBA,Marketing,8.78,47.65,80,61,22,4,1,3,Placed
+BBA_0981,BBA,Marketing,8.71,45.6,56,31,49,5,1,1,Not Placed
+BBA_0982,BBA,Finance,7.08,54.42,24,95,10,5,2,2,Not Placed
+BBA_0983,BBA,Human Resources,7.05,68.61,45,32,67,1,2,1,Not Placed
+BBA_0984,BBA,Finance,8.48,91.47,71,43,81,8,4,5,Placed
+BBA_0985,BBA,International Business,8.95,47.56,40,59,71,5,4,5,Placed
+BBA_0986,BBA,International Business,6.77,96.46,94,36,94,8,1,2,Not Placed
+BBA_0987,BBA,Business Analytics,4.75,41.6,52,50,56,5,3,7,Not Placed
+BBA_0988,BBA,Human Resources,9.0,69.38,100,31,79,2,2,0,Not Placed
+BBA_0989,BBA,International Business,6.82,71.67,83,43,98,3,4,4,Placed
+BBA_0990,BBA,Finance,8.74,77.1,70,84,61,8,1,2,Placed
+BBA_0991,BBA,Marketing,6.33,50.25,46,43,48,7,2,1,Not Placed
+BBA_0992,BBA,Business Analytics,8.98,73.74,41,63,73,8,3,2,Not Placed
+BBA_0993,BBA,International Business,4.54,97.55,28,55,49,7,4,4,Not Placed
+BBA_0994,BBA,International Business,7.23,67.27,25,26,46,4,1,6,Not Placed
+BBA_0995,BBA,Business Analytics,6.28,66.91,63,66,44,6,2,3,Not Placed
+BBA_0996,BBA,Finance,4.9,74.31,33,45,79,3,2,2,Not Placed
+BBA_0997,BBA,International Business,4.01,92.29,96,73,20,4,0,7,Not Placed
+BBA_0998,BBA,International Business,6.7,41.33,98,81,36,4,4,0,Not Placed
+BBA_0999,BBA,Business Analytics,6.5,50.78,65,33,17,0,1,6,Not Placed
+BBA_1000,BBA,Human Resources,6.65,96.7,75,34,66,2,0,7,Not Placed

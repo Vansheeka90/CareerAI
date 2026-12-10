@@ -1,0 +1,1001 @@
+Student_ID,Stream,Specialization,CGPA,Attendance,Aptitude,Communication,Coding,Projects,Internships,Certifications,Placement_Status
+B.Com_0001,B.Com,Accounting,4.86,88.74,73,83,31,8,0,2,Not Placed
+B.Com_0002,B.Com,Accounting,4.18,41.25,96,59,100,4,1,7,Not Placed
+B.Com_0003,B.Com,Finance,5.02,81.18,62,82,52,2,1,1,Not Placed
+B.Com_0004,B.Com,Taxation,7.14,77.1,21,21,19,6,3,7,Not Placed
+B.Com_0005,B.Com,Taxation,5.86,99.95,98,95,25,6,1,1,Not Placed
+B.Com_0006,B.Com,Accounting,7.31,99.07,90,37,77,0,4,6,Placed
+B.Com_0007,B.Com,Business Management,5.78,74.63,98,65,73,0,1,1,Not Placed
+B.Com_0008,B.Com,Taxation,8.7,79.83,43,85,95,0,4,5,Placed
+B.Com_0009,B.Com,Accounting,4.33,48.92,24,84,63,2,0,1,Not Placed
+B.Com_0010,B.Com,Business Management,8.38,88.09,53,55,39,2,0,1,Placed
+B.Com_0011,B.Com,Taxation,5.57,53.95,52,99,84,5,3,1,Not Placed
+B.Com_0012,B.Com,Banking,8.41,88.87,57,81,34,1,3,5,Not Placed
+B.Com_0013,B.Com,Accounting,7.47,43.16,46,74,90,4,3,4,Not Placed
+B.Com_0014,B.Com,Finance,6.58,99.7,32,87,56,5,0,2,Not Placed
+B.Com_0015,B.Com,Finance,9.05,46.67,28,78,54,5,2,2,Not Placed
+B.Com_0016,B.Com,Business Management,7.8,65.63,35,82,60,8,4,0,Not Placed
+B.Com_0017,B.Com,Accounting,5.29,71.64,69,20,59,2,1,2,Not Placed
+B.Com_0018,B.Com,Finance,9.82,98.72,75,71,12,6,0,6,Placed
+B.Com_0019,B.Com,Finance,6.99,69.66,65,89,40,8,2,0,Placed
+B.Com_0020,B.Com,Banking,4.45,66.94,77,83,39,6,1,7,Not Placed
+B.Com_0021,B.Com,Banking,5.86,70.4,100,94,74,0,3,3,Placed
+B.Com_0022,B.Com,Banking,6.63,97.02,70,27,79,3,4,1,Not Placed
+B.Com_0023,B.Com,Business Management,6.24,75.09,68,36,63,2,0,5,Not Placed
+B.Com_0024,B.Com,Finance,7.07,44.75,27,47,89,3,3,1,Not Placed
+B.Com_0025,B.Com,Banking,9.39,86.41,23,60,82,2,3,4,Not Placed
+B.Com_0026,B.Com,Taxation,9.44,91.03,88,93,37,6,4,7,Placed
+B.Com_0027,B.Com,Accounting,6.26,93.82,77,67,58,8,1,0,Not Placed
+B.Com_0028,B.Com,Business Management,5.61,65.88,82,68,65,6,4,2,Not Placed
+B.Com_0029,B.Com,Banking,4.1,91.18,70,47,66,0,3,6,Not Placed
+B.Com_0030,B.Com,Taxation,8.54,56.39,79,85,96,6,3,1,Placed
+B.Com_0031,B.Com,Business Management,8.78,91.09,50,41,26,3,3,2,Placed
+B.Com_0032,B.Com,Business Management,9.18,57.13,91,30,56,1,1,0,Placed
+B.Com_0033,B.Com,Accounting,9.8,61.78,40,90,70,3,2,7,Not Placed
+B.Com_0034,B.Com,Business Management,9.75,89.36,94,61,96,6,1,7,Placed
+B.Com_0035,B.Com,Accounting,6.55,95.49,45,22,68,3,2,5,Not Placed
+B.Com_0036,B.Com,Banking,8.46,68.65,92,21,94,1,2,4,Placed
+B.Com_0037,B.Com,Banking,6.66,96.88,84,98,87,8,4,4,Placed
+B.Com_0038,B.Com,Banking,7.86,98.33,98,34,26,1,3,2,Not Placed
+B.Com_0039,B.Com,Taxation,6.98,81.89,34,54,83,6,1,3,Not Placed
+B.Com_0040,B.Com,Banking,8.46,68.41,22,89,41,1,4,2,Placed
+B.Com_0041,B.Com,Banking,7.9,54.65,33,70,20,3,3,1,Not Placed
+B.Com_0042,B.Com,Business Management,4.05,57.8,26,64,54,6,0,2,Not Placed
+B.Com_0043,B.Com,Banking,7.29,45.57,47,63,89,7,1,6,Not Placed
+B.Com_0044,B.Com,Taxation,8.07,93.34,81,74,48,3,3,6,Placed
+B.Com_0045,B.Com,Finance,6.29,95.97,71,94,66,2,0,0,Not Placed
+B.Com_0046,B.Com,Finance,8.02,61.74,23,46,95,5,0,4,Not Placed
+B.Com_0047,B.Com,Finance,5.14,59.96,27,72,14,4,1,7,Not Placed
+B.Com_0048,B.Com,Accounting,9.0,87.08,68,73,27,7,2,4,Placed
+B.Com_0049,B.Com,Finance,7.85,62.82,41,78,56,4,3,7,Placed
+B.Com_0050,B.Com,Accounting,5.71,78.83,27,51,39,8,3,7,Placed
+B.Com_0051,B.Com,Accounting,4.51,68.16,59,80,53,0,0,3,Not Placed
+B.Com_0052,B.Com,Business Management,5.43,55.25,53,26,71,8,2,4,Placed
+B.Com_0053,B.Com,Business Management,5.42,48.6,54,56,69,0,0,1,Not Placed
+B.Com_0054,B.Com,Accounting,4.1,71.52,96,22,46,2,3,2,Not Placed
+B.Com_0055,B.Com,Accounting,7.19,88.07,59,69,82,2,1,4,Not Placed
+B.Com_0056,B.Com,Taxation,5.52,76.91,70,35,23,3,1,2,Not Placed
+B.Com_0057,B.Com,Taxation,6.16,73.33,38,80,72,2,2,7,Not Placed
+B.Com_0058,B.Com,Banking,8.8,69.06,53,26,84,3,3,6,Placed
+B.Com_0059,B.Com,Business Management,5.34,76.97,41,80,30,4,2,5,Not Placed
+B.Com_0060,B.Com,Banking,8.02,83.98,68,49,31,2,3,6,Placed
+B.Com_0061,B.Com,Taxation,7.67,87.19,91,73,36,6,0,1,Not Placed
+B.Com_0062,B.Com,Finance,9.49,93.9,93,85,44,2,4,6,Placed
+B.Com_0063,B.Com,Taxation,6.6,97.78,90,25,15,1,2,2,Not Placed
+B.Com_0064,B.Com,Finance,5.18,80.81,42,73,24,5,3,2,Not Placed
+B.Com_0065,B.Com,Taxation,6.46,99.51,68,40,45,6,4,1,Not Placed
+B.Com_0066,B.Com,Finance,4.16,93.14,96,37,90,2,0,5,Not Placed
+B.Com_0067,B.Com,Business Management,6.81,84.43,77,20,22,0,3,6,Not Placed
+B.Com_0068,B.Com,Taxation,4.01,92.35,81,45,76,6,3,3,Not Placed
+B.Com_0069,B.Com,Accounting,5.17,90.47,27,33,71,1,4,2,Not Placed
+B.Com_0070,B.Com,Taxation,8.22,45.58,35,32,95,6,3,2,Placed
+B.Com_0071,B.Com,Finance,9.72,44.74,32,49,66,6,1,2,Placed
+B.Com_0072,B.Com,Finance,5.4,67.05,57,33,73,6,1,7,Not Placed
+B.Com_0073,B.Com,Taxation,5.19,53.09,94,82,74,3,3,3,Placed
+B.Com_0074,B.Com,Business Management,5.06,57.54,36,41,100,7,2,3,Not Placed
+B.Com_0075,B.Com,Accounting,6.17,54.86,65,67,36,6,4,0,Not Placed
+B.Com_0076,B.Com,Accounting,6.35,87.61,73,46,93,6,1,5,Not Placed
+B.Com_0077,B.Com,Finance,5.44,68.0,71,88,61,4,3,6,Not Placed
+B.Com_0078,B.Com,Business Management,6.21,68.63,34,63,51,2,1,2,Not Placed
+B.Com_0079,B.Com,Accounting,6.37,83.06,63,95,16,1,3,0,Not Placed
+B.Com_0080,B.Com,Banking,4.88,81.91,29,80,68,4,1,7,Not Placed
+B.Com_0081,B.Com,Accounting,5.62,87.17,29,42,25,4,3,6,Not Placed
+B.Com_0082,B.Com,Accounting,7.71,81.66,82,69,21,4,0,3,Not Placed
+B.Com_0083,B.Com,Banking,8.18,78.04,29,65,67,4,3,7,Not Placed
+B.Com_0084,B.Com,Finance,8.91,77.77,30,100,14,5,1,4,Not Placed
+B.Com_0085,B.Com,Accounting,9.51,51.47,46,22,69,1,4,0,Not Placed
+B.Com_0086,B.Com,Taxation,4.04,80.9,37,53,10,4,4,5,Not Placed
+B.Com_0087,B.Com,Finance,5.45,83.28,89,61,75,6,4,0,Placed
+B.Com_0088,B.Com,Accounting,5.41,85.22,97,21,94,3,3,2,Not Placed
+B.Com_0089,B.Com,Business Management,6.92,48.48,36,39,85,8,1,2,Not Placed
+B.Com_0090,B.Com,Finance,8.03,57.51,22,95,35,7,4,2,Placed
+B.Com_0091,B.Com,Finance,6.33,73.33,38,67,62,6,4,7,Placed
+B.Com_0092,B.Com,Finance,4.39,92.29,91,65,64,5,1,0,Not Placed
+B.Com_0093,B.Com,Business Management,9.94,56.73,90,58,51,0,1,5,Placed
+B.Com_0094,B.Com,Taxation,9.6,72.08,37,31,50,6,1,7,Placed
+B.Com_0095,B.Com,Banking,6.71,65.16,43,80,64,3,0,6,Not Placed
+B.Com_0096,B.Com,Finance,9.62,51.77,72,80,55,2,0,4,Not Placed
+B.Com_0097,B.Com,Accounting,4.4,67.88,59,26,84,4,2,5,Not Placed
+B.Com_0098,B.Com,Finance,5.88,93.14,94,76,44,7,3,2,Not Placed
+B.Com_0099,B.Com,Finance,9.34,81.42,72,73,56,2,0,6,Not Placed
+B.Com_0100,B.Com,Accounting,9.98,61.34,35,73,42,8,0,7,Placed
+B.Com_0101,B.Com,Banking,4.51,48.36,79,55,12,5,0,1,Not Placed
+B.Com_0102,B.Com,Business Management,5.44,56.44,77,76,16,6,1,7,Placed
+B.Com_0103,B.Com,Banking,6.88,45.35,53,65,97,7,4,7,Not Placed
+B.Com_0104,B.Com,Business Management,9.65,84.36,32,68,98,1,3,5,Not Placed
+B.Com_0105,B.Com,Finance,4.29,60.07,90,66,69,0,2,1,Not Placed
+B.Com_0106,B.Com,Banking,6.81,94.38,44,98,42,2,0,6,Not Placed
+B.Com_0107,B.Com,Accounting,5.48,76.11,41,62,41,5,1,3,Not Placed
+B.Com_0108,B.Com,Accounting,6.01,62.12,67,37,15,1,4,1,Not Placed
+B.Com_0109,B.Com,Business Management,5.51,61.31,85,59,65,5,2,3,Placed
+B.Com_0110,B.Com,Business Management,9.66,72.6,71,67,97,8,2,6,Placed
+B.Com_0111,B.Com,Accounting,8.69,95.63,23,28,10,3,2,2,Not Placed
+B.Com_0112,B.Com,Finance,4.34,44.03,98,91,91,8,4,6,Not Placed
+B.Com_0113,B.Com,Business Management,5.59,79.14,26,46,98,5,4,0,Not Placed
+B.Com_0114,B.Com,Accounting,7.57,90.44,45,87,25,4,3,5,Placed
+B.Com_0115,B.Com,Finance,5.96,79.49,100,80,27,1,1,0,Not Placed
+B.Com_0116,B.Com,Banking,7.48,77.95,86,64,83,0,2,4,Not Placed
+B.Com_0117,B.Com,Taxation,9.7,46.53,96,89,83,4,4,5,Not Placed
+B.Com_0118,B.Com,Banking,9.71,82.59,77,56,25,5,4,7,Placed
+B.Com_0119,B.Com,Accounting,7.84,67.34,37,38,53,1,1,1,Not Placed
+B.Com_0120,B.Com,Business Management,7.14,60.7,64,53,11,0,2,3,Not Placed
+B.Com_0121,B.Com,Banking,4.07,43.68,46,90,98,5,1,0,Not Placed
+B.Com_0122,B.Com,Banking,4.49,94.85,54,42,98,0,1,6,Not Placed
+B.Com_0123,B.Com,Accounting,4.76,70.37,76,94,86,8,3,7,Not Placed
+B.Com_0124,B.Com,Banking,7.54,92.24,89,62,38,2,1,0,Not Placed
+B.Com_0125,B.Com,Taxation,5.52,61.06,71,83,49,8,1,4,Not Placed
+B.Com_0126,B.Com,Finance,9.99,97.18,68,72,97,7,3,1,Placed
+B.Com_0127,B.Com,Accounting,4.95,63.91,50,91,12,7,4,0,Not Placed
+B.Com_0128,B.Com,Accounting,9.03,68.22,87,55,76,4,0,6,Placed
+B.Com_0129,B.Com,Taxation,5.57,45.71,79,29,59,6,4,6,Not Placed
+B.Com_0130,B.Com,Accounting,7.25,76.87,20,72,56,0,2,1,Not Placed
+B.Com_0131,B.Com,Accounting,7.95,65.96,73,27,63,3,3,7,Placed
+B.Com_0132,B.Com,Finance,8.01,90.71,100,92,63,6,3,0,Placed
+B.Com_0133,B.Com,Banking,6.22,84.31,79,24,78,5,4,0,Not Placed
+B.Com_0134,B.Com,Business Management,4.72,49.8,32,31,45,7,2,7,Not Placed
+B.Com_0135,B.Com,Banking,8.61,64.06,46,64,94,4,0,4,Not Placed
+B.Com_0136,B.Com,Business Management,7.33,88.47,25,54,59,4,4,0,Not Placed
+B.Com_0137,B.Com,Taxation,7.4,65.74,72,71,63,7,2,3,Placed
+B.Com_0138,B.Com,Business Management,9.83,47.66,38,44,76,3,4,4,Not Placed
+B.Com_0139,B.Com,Taxation,5.91,86.34,66,61,11,5,1,1,Not Placed
+B.Com_0140,B.Com,Finance,4.97,80.28,31,68,97,4,2,4,Not Placed
+B.Com_0141,B.Com,Business Management,6.83,77.64,87,60,90,2,4,3,Not Placed
+B.Com_0142,B.Com,Taxation,8.78,50.4,55,100,43,4,2,3,Placed
+B.Com_0143,B.Com,Business Management,6.83,65.72,57,99,66,5,0,6,Not Placed
+B.Com_0144,B.Com,Business Management,4.06,97.99,21,22,65,7,2,3,Not Placed
+B.Com_0145,B.Com,Banking,7.76,92.69,35,100,95,6,1,4,Placed
+B.Com_0146,B.Com,Banking,9.65,78.28,95,38,61,1,4,4,Placed
+B.Com_0147,B.Com,Business Management,7.09,64.38,26,60,11,8,1,5,Not Placed
+B.Com_0148,B.Com,Banking,6.95,65.15,91,73,89,5,3,2,Not Placed
+B.Com_0149,B.Com,Finance,5.94,45.26,78,47,97,6,1,0,Not Placed
+B.Com_0150,B.Com,Business Management,9.23,71.0,93,70,54,7,2,5,Placed
+B.Com_0151,B.Com,Finance,6.02,63.86,44,40,10,4,4,5,Not Placed
+B.Com_0152,B.Com,Business Management,4.64,52.66,28,69,37,3,2,7,Not Placed
+B.Com_0153,B.Com,Accounting,9.11,86.49,38,50,90,6,1,6,Placed
+B.Com_0154,B.Com,Finance,8.53,71.03,45,53,28,7,2,0,Not Placed
+B.Com_0155,B.Com,Accounting,8.6,82.6,88,86,41,0,4,1,Placed
+B.Com_0156,B.Com,Taxation,5.84,64.42,36,32,100,0,1,1,Not Placed
+B.Com_0157,B.Com,Banking,7.61,88.8,87,35,13,8,0,0,Not Placed
+B.Com_0158,B.Com,Business Management,4.46,97.67,26,63,42,0,3,3,Not Placed
+B.Com_0159,B.Com,Accounting,5.57,97.2,93,46,60,2,0,6,Not Placed
+B.Com_0160,B.Com,Accounting,5.1,66.32,69,43,97,1,2,6,Not Placed
+B.Com_0161,B.Com,Business Management,5.12,84.31,44,46,41,4,3,0,Not Placed
+B.Com_0162,B.Com,Accounting,5.42,51.37,53,31,97,7,4,6,Not Placed
+B.Com_0163,B.Com,Business Management,7.33,95.97,52,27,51,4,0,1,Not Placed
+B.Com_0164,B.Com,Taxation,9.94,89.41,72,71,16,0,3,5,Not Placed
+B.Com_0165,B.Com,Taxation,4.37,68.56,85,46,92,4,2,6,Not Placed
+B.Com_0166,B.Com,Finance,7.47,80.52,33,79,45,7,0,1,Placed
+B.Com_0167,B.Com,Accounting,7.56,42.16,23,75,67,7,0,7,Not Placed
+B.Com_0168,B.Com,Business Management,9.07,80.44,87,98,93,3,4,4,Placed
+B.Com_0169,B.Com,Finance,6.88,46.39,71,57,76,7,4,6,Not Placed
+B.Com_0170,B.Com,Accounting,5.16,53.2,31,35,87,4,2,3,Not Placed
+B.Com_0171,B.Com,Accounting,9.87,81.9,86,33,82,2,1,3,Not Placed
+B.Com_0172,B.Com,Taxation,6.9,62.47,82,25,76,7,2,0,Placed
+B.Com_0173,B.Com,Banking,8.61,63.36,56,99,94,7,3,4,Placed
+B.Com_0174,B.Com,Accounting,5.88,69.55,59,70,59,3,4,3,Not Placed
+B.Com_0175,B.Com,Finance,7.74,46.71,59,20,28,6,1,0,Not Placed
+B.Com_0176,B.Com,Taxation,9.34,94.82,85,46,15,6,2,5,Placed
+B.Com_0177,B.Com,Accounting,4.47,74.96,60,37,96,5,3,3,Not Placed
+B.Com_0178,B.Com,Accounting,6.59,64.62,84,82,94,7,0,1,Not Placed
+B.Com_0179,B.Com,Banking,9.65,99.07,54,85,55,7,3,4,Placed
+B.Com_0180,B.Com,Business Management,7.24,82.62,31,85,71,2,4,4,Not Placed
+B.Com_0181,B.Com,Business Management,6.59,82.83,68,86,35,5,4,4,Placed
+B.Com_0182,B.Com,Banking,9.8,62.67,54,27,61,7,0,0,Placed
+B.Com_0183,B.Com,Banking,8.14,74.07,89,92,25,6,2,5,Placed
+B.Com_0184,B.Com,Taxation,4.68,43.94,86,31,37,6,4,6,Not Placed
+B.Com_0185,B.Com,Banking,8.02,53.52,30,48,98,6,4,2,Not Placed
+B.Com_0186,B.Com,Banking,4.67,67.55,60,54,85,2,3,0,Not Placed
+B.Com_0187,B.Com,Business Management,5.29,71.17,93,49,81,8,2,4,Not Placed
+B.Com_0188,B.Com,Accounting,4.56,63.99,46,46,86,1,4,6,Not Placed
+B.Com_0189,B.Com,Accounting,8.71,53.69,83,67,31,3,3,6,Not Placed
+B.Com_0190,B.Com,Business Management,5.8,49.98,32,53,68,8,4,5,Not Placed
+B.Com_0191,B.Com,Finance,5.74,79.58,70,27,64,8,3,3,Not Placed
+B.Com_0192,B.Com,Finance,8.99,45.93,80,45,21,8,2,4,Placed
+B.Com_0193,B.Com,Finance,6.45,58.1,88,57,20,7,3,1,Not Placed
+B.Com_0194,B.Com,Business Management,5.03,70.75,86,62,25,2,0,2,Not Placed
+B.Com_0195,B.Com,Taxation,5.47,84.39,29,93,29,0,4,5,Not Placed
+B.Com_0196,B.Com,Taxation,6.42,89.25,64,41,77,0,4,4,Not Placed
+B.Com_0197,B.Com,Accounting,6.23,67.66,49,61,16,0,3,6,Not Placed
+B.Com_0198,B.Com,Finance,5.13,50.24,25,93,34,1,1,1,Not Placed
+B.Com_0199,B.Com,Finance,7.09,84.35,90,69,26,4,1,7,Placed
+B.Com_0200,B.Com,Accounting,4.33,99.94,95,48,53,0,2,6,Not Placed
+B.Com_0201,B.Com,Banking,4.51,58.83,76,83,85,2,0,5,Not Placed
+B.Com_0202,B.Com,Taxation,8.61,52.49,85,73,38,7,0,2,Not Placed
+B.Com_0203,B.Com,Accounting,7.03,91.27,97,64,98,5,2,0,Placed
+B.Com_0204,B.Com,Business Management,6.03,67.6,86,25,37,2,4,6,Not Placed
+B.Com_0205,B.Com,Business Management,4.93,47.68,59,56,40,3,0,0,Not Placed
+B.Com_0206,B.Com,Business Management,9.65,59.2,97,76,80,7,0,3,Placed
+B.Com_0207,B.Com,Finance,7.82,96.77,60,22,99,0,2,4,Not Placed
+B.Com_0208,B.Com,Taxation,7.21,62.7,51,64,60,4,2,5,Not Placed
+B.Com_0209,B.Com,Finance,9.53,72.19,35,67,37,5,2,7,Not Placed
+B.Com_0210,B.Com,Finance,7.41,62.47,22,99,90,2,3,7,Not Placed
+B.Com_0211,B.Com,Taxation,5.84,62.32,21,87,100,8,3,3,Placed
+B.Com_0212,B.Com,Accounting,7.43,45.11,59,43,21,2,4,4,Not Placed
+B.Com_0213,B.Com,Finance,4.57,83.59,40,79,84,6,3,0,Not Placed
+B.Com_0214,B.Com,Accounting,7.64,67.17,78,83,95,7,0,5,Placed
+B.Com_0215,B.Com,Finance,5.45,83.06,94,34,44,6,4,4,Not Placed
+B.Com_0216,B.Com,Banking,7.6,87.81,59,89,30,2,2,4,Not Placed
+B.Com_0217,B.Com,Taxation,5.97,81.64,39,91,92,4,2,4,Not Placed
+B.Com_0218,B.Com,Accounting,4.82,85.54,94,32,18,3,1,6,Not Placed
+B.Com_0219,B.Com,Accounting,7.4,55.71,71,100,92,6,2,4,Placed
+B.Com_0220,B.Com,Taxation,4.17,88.63,56,64,54,7,3,4,Not Placed
+B.Com_0221,B.Com,Business Management,4.89,70.5,42,81,63,6,4,1,Placed
+B.Com_0222,B.Com,Banking,4.78,80.87,86,48,70,6,3,0,Not Placed
+B.Com_0223,B.Com,Accounting,6.43,98.89,65,32,54,4,0,6,Not Placed
+B.Com_0224,B.Com,Business Management,6.37,53.96,60,55,100,3,0,0,Not Placed
+B.Com_0225,B.Com,Banking,9.41,53.73,52,86,23,0,1,5,Not Placed
+B.Com_0226,B.Com,Business Management,8.28,70.67,95,70,89,7,1,7,Placed
+B.Com_0227,B.Com,Accounting,6.99,76.95,79,72,80,5,4,6,Placed
+B.Com_0228,B.Com,Finance,7.04,69.41,86,84,28,3,1,0,Not Placed
+B.Com_0229,B.Com,Taxation,9.61,86.81,35,71,93,8,2,6,Placed
+B.Com_0230,B.Com,Finance,7.04,49.0,65,66,95,4,0,0,Not Placed
+B.Com_0231,B.Com,Taxation,6.76,48.11,37,56,52,1,0,6,Not Placed
+B.Com_0232,B.Com,Taxation,5.12,83.15,38,31,20,4,3,2,Not Placed
+B.Com_0233,B.Com,Banking,5.79,84.17,66,86,40,7,0,4,Not Placed
+B.Com_0234,B.Com,Finance,4.61,78.56,88,43,58,6,0,3,Not Placed
+B.Com_0235,B.Com,Taxation,9.54,52.46,48,81,62,4,3,2,Placed
+B.Com_0236,B.Com,Finance,7.65,77.44,78,90,66,8,3,2,Placed
+B.Com_0237,B.Com,Accounting,4.66,52.73,49,34,83,6,2,0,Not Placed
+B.Com_0238,B.Com,Finance,5.86,84.84,55,97,40,7,1,0,Not Placed
+B.Com_0239,B.Com,Taxation,6.29,89.88,95,69,70,7,2,1,Placed
+B.Com_0240,B.Com,Business Management,9.74,86.61,34,40,71,2,3,3,Not Placed
+B.Com_0241,B.Com,Business Management,6.43,49.3,58,86,67,3,1,1,Not Placed
+B.Com_0242,B.Com,Accounting,7.67,99.86,54,38,62,8,1,7,Not Placed
+B.Com_0243,B.Com,Banking,7.96,56.74,25,32,95,6,4,4,Placed
+B.Com_0244,B.Com,Taxation,5.7,98.02,80,84,32,7,2,6,Not Placed
+B.Com_0245,B.Com,Taxation,8.11,70.93,90,52,53,6,2,1,Not Placed
+B.Com_0246,B.Com,Banking,8.21,42.71,82,94,80,8,4,0,Placed
+B.Com_0247,B.Com,Taxation,8.95,81.98,78,40,65,4,0,2,Not Placed
+B.Com_0248,B.Com,Finance,6.02,85.58,81,91,86,2,2,1,Not Placed
+B.Com_0249,B.Com,Accounting,5.17,49.71,24,60,71,8,3,2,Not Placed
+B.Com_0250,B.Com,Banking,9.33,67.24,99,73,14,8,1,1,Placed
+B.Com_0251,B.Com,Banking,5.97,79.77,82,86,39,4,1,5,Not Placed
+B.Com_0252,B.Com,Banking,7.32,57.7,71,55,88,8,3,1,Placed
+B.Com_0253,B.Com,Business Management,7.52,79.58,67,96,31,2,0,5,Not Placed
+B.Com_0254,B.Com,Business Management,4.26,51.86,58,73,57,4,3,2,Not Placed
+B.Com_0255,B.Com,Business Management,8.47,52.41,91,82,61,1,4,2,Placed
+B.Com_0256,B.Com,Taxation,9.32,79.05,91,52,85,2,1,7,Placed
+B.Com_0257,B.Com,Banking,7.57,86.63,36,39,94,3,1,0,Not Placed
+B.Com_0258,B.Com,Taxation,8.98,65.64,66,49,65,6,1,3,Not Placed
+B.Com_0259,B.Com,Taxation,5.54,43.37,56,21,21,4,4,6,Not Placed
+B.Com_0260,B.Com,Business Management,5.34,46.37,20,91,42,3,2,3,Not Placed
+B.Com_0261,B.Com,Business Management,6.76,62.24,68,36,77,2,4,0,Not Placed
+B.Com_0262,B.Com,Accounting,8.36,40.96,29,34,49,7,4,6,Not Placed
+B.Com_0263,B.Com,Business Management,6.15,40.55,80,32,21,4,3,3,Not Placed
+B.Com_0264,B.Com,Accounting,5.46,75.74,51,30,46,2,2,3,Not Placed
+B.Com_0265,B.Com,Finance,9.69,72.29,72,31,71,1,0,7,Placed
+B.Com_0266,B.Com,Banking,8.76,45.6,74,53,79,2,3,4,Not Placed
+B.Com_0267,B.Com,Accounting,4.63,99.44,37,57,52,6,4,1,Not Placed
+B.Com_0268,B.Com,Finance,5.52,46.04,77,41,83,5,0,1,Not Placed
+B.Com_0269,B.Com,Accounting,5.8,80.04,47,54,69,6,3,2,Not Placed
+B.Com_0270,B.Com,Business Management,4.67,46.98,76,98,72,3,1,5,Not Placed
+B.Com_0271,B.Com,Business Management,6.58,79.3,84,41,20,5,4,2,Not Placed
+B.Com_0272,B.Com,Business Management,6.62,45.19,42,28,55,5,4,6,Not Placed
+B.Com_0273,B.Com,Taxation,8.44,69.65,86,60,38,4,4,7,Not Placed
+B.Com_0274,B.Com,Accounting,8.57,83.26,37,38,60,1,2,5,Not Placed
+B.Com_0275,B.Com,Accounting,6.74,40.02,57,47,41,2,0,3,Not Placed
+B.Com_0276,B.Com,Finance,9.83,47.78,82,41,29,0,1,1,Placed
+B.Com_0277,B.Com,Finance,9.11,78.2,94,82,30,7,4,4,Placed
+B.Com_0278,B.Com,Taxation,5.63,54.62,27,81,27,6,1,2,Not Placed
+B.Com_0279,B.Com,Business Management,7.97,79.13,53,32,16,6,0,7,Not Placed
+B.Com_0280,B.Com,Business Management,8.82,78.83,59,30,87,7,0,1,Placed
+B.Com_0281,B.Com,Finance,4.39,44.77,54,91,41,3,4,4,Not Placed
+B.Com_0282,B.Com,Finance,7.86,56.87,85,43,27,7,4,2,Placed
+B.Com_0283,B.Com,Finance,4.98,84.23,23,52,87,7,1,7,Not Placed
+B.Com_0284,B.Com,Banking,7.1,55.79,81,77,56,3,4,6,Placed
+B.Com_0285,B.Com,Banking,8.24,73.95,63,61,38,4,2,2,Placed
+B.Com_0286,B.Com,Business Management,9.89,96.78,40,97,31,6,4,6,Placed
+B.Com_0287,B.Com,Business Management,9.82,96.61,71,84,48,0,2,1,Placed
+B.Com_0288,B.Com,Business Management,6.69,42.91,23,36,43,5,3,2,Not Placed
+B.Com_0289,B.Com,Finance,8.1,45.56,99,84,68,6,1,3,Placed
+B.Com_0290,B.Com,Taxation,4.99,99.47,97,80,78,3,4,5,Not Placed
+B.Com_0291,B.Com,Finance,9.08,54.13,20,96,76,0,1,0,Not Placed
+B.Com_0292,B.Com,Banking,5.83,80.08,66,99,85,3,1,5,Not Placed
+B.Com_0293,B.Com,Banking,7.58,60.51,94,53,22,5,3,6,Not Placed
+B.Com_0294,B.Com,Business Management,6.45,89.58,50,21,91,4,1,6,Placed
+B.Com_0295,B.Com,Business Management,7.34,90.57,33,33,38,0,1,1,Not Placed
+B.Com_0296,B.Com,Banking,6.67,99.0,22,27,52,8,2,3,Not Placed
+B.Com_0297,B.Com,Taxation,7.6,56.1,64,67,59,0,3,2,Not Placed
+B.Com_0298,B.Com,Finance,9.89,69.58,34,80,20,3,4,5,Placed
+B.Com_0299,B.Com,Finance,4.66,56.14,62,69,69,1,0,5,Not Placed
+B.Com_0300,B.Com,Taxation,8.81,87.05,23,55,28,7,0,0,Not Placed
+B.Com_0301,B.Com,Finance,4.29,87.54,97,26,21,5,4,2,Not Placed
+B.Com_0302,B.Com,Banking,6.67,60.13,26,62,67,0,1,3,Not Placed
+B.Com_0303,B.Com,Business Management,8.52,84.08,40,34,14,5,0,7,Placed
+B.Com_0304,B.Com,Finance,8.99,78.78,56,58,19,2,4,5,Placed
+B.Com_0305,B.Com,Finance,5.02,41.33,74,87,56,5,3,5,Not Placed
+B.Com_0306,B.Com,Taxation,6.53,97.02,51,48,72,5,1,2,Not Placed
+B.Com_0307,B.Com,Taxation,4.78,92.3,73,99,27,8,1,4,Not Placed
+B.Com_0308,B.Com,Taxation,5.18,97.25,95,50,89,1,0,1,Not Placed
+B.Com_0309,B.Com,Banking,5.99,73.82,79,42,56,3,3,4,Placed
+B.Com_0310,B.Com,Accounting,9.71,79.73,34,95,62,4,4,6,Placed
+B.Com_0311,B.Com,Business Management,8.81,64.43,84,79,19,5,1,6,Placed
+B.Com_0312,B.Com,Accounting,4.91,47.51,44,90,45,8,3,0,Not Placed
+B.Com_0313,B.Com,Banking,8.51,79.33,22,38,62,7,4,6,Not Placed
+B.Com_0314,B.Com,Banking,6.5,97.93,26,68,81,0,0,6,Not Placed
+B.Com_0315,B.Com,Banking,8.84,94.22,41,66,57,1,2,6,Not Placed
+B.Com_0316,B.Com,Accounting,7.48,59.76,52,97,46,7,0,6,Placed
+B.Com_0317,B.Com,Finance,5.56,84.13,74,26,93,1,4,2,Not Placed
+B.Com_0318,B.Com,Accounting,6.03,62.89,43,24,51,5,3,1,Not Placed
+B.Com_0319,B.Com,Taxation,4.33,91.02,25,93,76,6,4,1,Not Placed
+B.Com_0320,B.Com,Business Management,7.28,44.54,96,100,81,8,0,7,Placed
+B.Com_0321,B.Com,Banking,9.41,81.3,24,100,10,0,2,4,Placed
+B.Com_0322,B.Com,Business Management,7.9,51.98,79,46,11,4,2,4,Not Placed
+B.Com_0323,B.Com,Banking,9.01,50.94,42,69,88,8,3,4,Placed
+B.Com_0324,B.Com,Business Management,9.26,47.13,52,51,53,4,2,3,Not Placed
+B.Com_0325,B.Com,Taxation,8.46,59.85,70,27,59,1,0,4,Not Placed
+B.Com_0326,B.Com,Banking,8.5,43.09,60,61,69,1,0,2,Not Placed
+B.Com_0327,B.Com,Banking,9.37,87.29,44,26,17,7,0,3,Not Placed
+B.Com_0328,B.Com,Business Management,7.0,74.23,84,68,44,0,2,2,Placed
+B.Com_0329,B.Com,Finance,9.2,55.75,48,65,84,3,1,1,Placed
+B.Com_0330,B.Com,Banking,9.76,69.51,86,24,69,4,3,5,Placed
+B.Com_0331,B.Com,Finance,8.71,90.07,87,54,97,8,4,0,Placed
+B.Com_0332,B.Com,Taxation,5.55,61.83,52,26,14,6,3,0,Not Placed
+B.Com_0333,B.Com,Finance,5.32,54.11,75,66,80,3,2,2,Not Placed
+B.Com_0334,B.Com,Finance,6.64,63.55,56,52,18,4,4,3,Not Placed
+B.Com_0335,B.Com,Taxation,4.55,60.18,70,58,64,3,1,0,Not Placed
+B.Com_0336,B.Com,Taxation,6.41,64.32,20,85,72,3,0,4,Not Placed
+B.Com_0337,B.Com,Business Management,8.81,83.72,68,77,84,8,2,4,Placed
+B.Com_0338,B.Com,Banking,7.53,48.12,27,46,89,1,0,1,Not Placed
+B.Com_0339,B.Com,Accounting,5.89,64.21,97,48,39,2,3,2,Placed
+B.Com_0340,B.Com,Finance,9.23,68.34,75,82,16,8,1,7,Placed
+B.Com_0341,B.Com,Accounting,10.0,75.39,26,35,31,3,4,2,Not Placed
+B.Com_0342,B.Com,Banking,8.15,52.1,63,40,86,0,4,7,Not Placed
+B.Com_0343,B.Com,Taxation,8.74,52.86,49,37,72,2,2,0,Not Placed
+B.Com_0344,B.Com,Taxation,4.66,66.78,81,22,92,7,1,4,Not Placed
+B.Com_0345,B.Com,Finance,7.66,65.21,95,58,35,2,4,3,Placed
+B.Com_0346,B.Com,Business Management,6.64,79.6,70,62,75,0,1,6,Not Placed
+B.Com_0347,B.Com,Finance,8.99,68.77,70,23,36,6,1,5,Not Placed
+B.Com_0348,B.Com,Business Management,8.32,57.35,89,39,29,1,0,3,Placed
+B.Com_0349,B.Com,Finance,8.31,69.41,57,65,98,7,2,6,Placed
+B.Com_0350,B.Com,Banking,5.51,93.81,88,82,86,8,4,1,Placed
+B.Com_0351,B.Com,Taxation,5.23,43.51,64,91,65,4,0,4,Not Placed
+B.Com_0352,B.Com,Taxation,4.62,56.16,21,25,40,5,0,4,Not Placed
+B.Com_0353,B.Com,Finance,9.51,65.14,79,60,29,7,0,7,Placed
+B.Com_0354,B.Com,Taxation,5.12,57.39,24,35,40,6,0,6,Not Placed
+B.Com_0355,B.Com,Taxation,6.74,65.5,52,75,11,7,4,1,Placed
+B.Com_0356,B.Com,Accounting,9.4,64.49,68,30,87,2,1,6,Not Placed
+B.Com_0357,B.Com,Business Management,7.21,81.08,43,29,70,7,3,4,Placed
+B.Com_0358,B.Com,Accounting,7.54,54.44,81,97,43,2,1,3,Not Placed
+B.Com_0359,B.Com,Business Management,7.59,52.18,28,72,79,5,1,7,Not Placed
+B.Com_0360,B.Com,Accounting,9.01,81.0,41,50,49,3,4,6,Not Placed
+B.Com_0361,B.Com,Banking,5.02,98.32,97,49,56,8,3,2,Not Placed
+B.Com_0362,B.Com,Finance,8.11,68.0,45,90,47,4,3,1,Placed
+B.Com_0363,B.Com,Accounting,6.35,67.86,33,88,31,1,3,6,Not Placed
+B.Com_0364,B.Com,Finance,5.25,72.36,40,89,89,2,4,3,Not Placed
+B.Com_0365,B.Com,Finance,4.76,43.18,33,36,34,8,4,7,Placed
+B.Com_0366,B.Com,Banking,7.57,55.06,80,32,56,4,3,1,Not Placed
+B.Com_0367,B.Com,Finance,8.25,98.26,52,87,16,0,1,7,Not Placed
+B.Com_0368,B.Com,Accounting,6.51,52.72,31,81,44,4,4,1,Not Placed
+B.Com_0369,B.Com,Finance,9.85,93.82,94,93,91,6,1,4,Placed
+B.Com_0370,B.Com,Business Management,5.0,91.02,21,66,84,2,0,0,Not Placed
+B.Com_0371,B.Com,Taxation,7.32,74.71,100,35,61,7,2,6,Not Placed
+B.Com_0372,B.Com,Banking,6.98,43.62,74,22,78,2,2,2,Not Placed
+B.Com_0373,B.Com,Business Management,6.06,96.79,44,52,71,0,2,5,Not Placed
+B.Com_0374,B.Com,Banking,9.02,71.69,88,43,33,1,4,6,Not Placed
+B.Com_0375,B.Com,Business Management,7.25,58.99,54,82,15,5,4,5,Not Placed
+B.Com_0376,B.Com,Accounting,7.06,68.04,71,97,20,1,4,5,Not Placed
+B.Com_0377,B.Com,Banking,8.07,89.6,28,97,72,4,2,7,Not Placed
+B.Com_0378,B.Com,Taxation,6.1,68.41,55,35,88,1,0,5,Not Placed
+B.Com_0379,B.Com,Taxation,6.14,85.57,74,46,16,2,0,0,Not Placed
+B.Com_0380,B.Com,Business Management,9.47,86.09,27,69,10,4,2,3,Not Placed
+B.Com_0381,B.Com,Taxation,7.72,82.3,66,44,15,0,1,3,Not Placed
+B.Com_0382,B.Com,Taxation,8.28,46.19,37,98,98,5,1,2,Not Placed
+B.Com_0383,B.Com,Accounting,5.87,56.19,32,82,23,3,1,4,Not Placed
+B.Com_0384,B.Com,Business Management,5.63,76.38,84,22,52,1,0,3,Not Placed
+B.Com_0385,B.Com,Finance,6.37,60.26,31,51,33,5,2,7,Not Placed
+B.Com_0386,B.Com,Taxation,4.52,56.42,96,21,45,1,3,3,Not Placed
+B.Com_0387,B.Com,Banking,7.76,63.23,30,21,92,7,3,3,Not Placed
+B.Com_0388,B.Com,Business Management,5.61,85.25,86,45,15,5,1,0,Not Placed
+B.Com_0389,B.Com,Finance,7.44,56.91,89,54,85,2,3,0,Not Placed
+B.Com_0390,B.Com,Business Management,6.78,71.32,28,36,100,0,0,3,Not Placed
+B.Com_0391,B.Com,Accounting,9.26,64.86,32,50,86,5,1,6,Placed
+B.Com_0392,B.Com,Business Management,9.83,73.13,90,56,17,4,3,3,Placed
+B.Com_0393,B.Com,Taxation,5.84,91.48,91,98,100,0,2,3,Not Placed
+B.Com_0394,B.Com,Finance,7.2,85.0,98,48,18,3,3,2,Not Placed
+B.Com_0395,B.Com,Business Management,9.69,74.47,39,36,60,6,0,4,Not Placed
+B.Com_0396,B.Com,Banking,8.38,51.07,32,74,41,5,0,2,Not Placed
+B.Com_0397,B.Com,Accounting,7.83,77.86,27,80,19,1,2,7,Not Placed
+B.Com_0398,B.Com,Accounting,9.38,56.97,25,53,74,2,0,7,Not Placed
+B.Com_0399,B.Com,Business Management,5.92,59.59,85,50,92,5,3,0,Not Placed
+B.Com_0400,B.Com,Finance,7.39,47.51,21,81,92,5,3,7,Not Placed
+B.Com_0401,B.Com,Accounting,8.51,82.56,65,52,88,1,0,5,Placed
+B.Com_0402,B.Com,Taxation,9.46,42.61,23,95,100,0,3,6,Placed
+B.Com_0403,B.Com,Business Management,9.37,94.34,88,71,81,4,2,7,Placed
+B.Com_0404,B.Com,Finance,9.7,60.33,35,84,69,1,2,7,Placed
+B.Com_0405,B.Com,Business Management,8.15,42.06,91,48,86,8,0,4,Placed
+B.Com_0406,B.Com,Finance,5.25,44.02,29,66,13,1,3,3,Not Placed
+B.Com_0407,B.Com,Banking,7.69,42.54,54,66,67,0,2,0,Not Placed
+B.Com_0408,B.Com,Banking,5.73,77.58,85,45,66,3,0,5,Not Placed
+B.Com_0409,B.Com,Finance,9.92,58.01,27,30,97,3,4,3,Not Placed
+B.Com_0410,B.Com,Taxation,6.99,64.57,45,71,97,5,4,6,Not Placed
+B.Com_0411,B.Com,Banking,5.11,81.72,68,74,81,8,4,2,Not Placed
+B.Com_0412,B.Com,Accounting,7.13,98.65,88,74,78,3,0,0,Not Placed
+B.Com_0413,B.Com,Finance,8.13,79.12,93,98,42,2,1,4,Placed
+B.Com_0414,B.Com,Business Management,4.09,98.79,41,81,57,7,2,4,Not Placed
+B.Com_0415,B.Com,Business Management,6.2,56.34,21,32,75,8,2,4,Not Placed
+B.Com_0416,B.Com,Taxation,4.22,53.47,27,62,57,1,3,4,Not Placed
+B.Com_0417,B.Com,Banking,9.83,69.83,22,60,51,7,4,0,Placed
+B.Com_0418,B.Com,Accounting,4.16,68.88,88,43,80,1,1,1,Not Placed
+B.Com_0419,B.Com,Accounting,9.91,94.19,38,95,12,6,2,0,Placed
+B.Com_0420,B.Com,Taxation,5.15,53.24,53,26,53,6,2,7,Not Placed
+B.Com_0421,B.Com,Finance,6.64,87.09,46,79,17,4,2,1,Placed
+B.Com_0422,B.Com,Accounting,4.42,72.13,95,100,32,2,1,1,Not Placed
+B.Com_0423,B.Com,Taxation,9.27,77.44,87,66,85,8,1,1,Placed
+B.Com_0424,B.Com,Business Management,5.4,88.48,27,47,63,3,3,0,Not Placed
+B.Com_0425,B.Com,Banking,7.79,55.27,57,70,85,4,4,6,Placed
+B.Com_0426,B.Com,Accounting,9.52,77.68,21,48,60,4,3,6,Placed
+B.Com_0427,B.Com,Business Management,9.98,87.21,99,34,62,2,4,7,Placed
+B.Com_0428,B.Com,Business Management,9.43,78.39,70,20,36,8,0,4,Placed
+B.Com_0429,B.Com,Banking,9.01,86.26,30,85,93,7,0,4,Placed
+B.Com_0430,B.Com,Banking,5.62,41.42,50,72,93,7,3,5,Placed
+B.Com_0431,B.Com,Taxation,8.3,62.13,36,31,27,6,3,3,Not Placed
+B.Com_0432,B.Com,Accounting,8.2,47.71,94,25,96,8,3,7,Placed
+B.Com_0433,B.Com,Finance,9.39,54.64,32,51,18,0,4,6,Not Placed
+B.Com_0434,B.Com,Finance,6.15,88.08,20,80,12,6,0,0,Not Placed
+B.Com_0435,B.Com,Finance,9.5,95.39,50,91,72,6,1,0,Placed
+B.Com_0436,B.Com,Taxation,7.18,56.98,72,25,26,7,1,0,Not Placed
+B.Com_0437,B.Com,Business Management,4.69,76.09,89,87,95,7,2,4,Placed
+B.Com_0438,B.Com,Finance,7.07,40.15,74,25,12,0,3,7,Not Placed
+B.Com_0439,B.Com,Finance,6.63,65.92,48,42,45,5,0,1,Not Placed
+B.Com_0440,B.Com,Banking,6.16,46.01,61,44,83,6,3,2,Placed
+B.Com_0441,B.Com,Accounting,5.88,74.67,41,23,17,3,3,7,Not Placed
+B.Com_0442,B.Com,Banking,8.42,60.95,36,91,19,3,4,5,Not Placed
+B.Com_0443,B.Com,Accounting,8.24,65.02,47,64,77,5,2,2,Not Placed
+B.Com_0444,B.Com,Business Management,6.6,66.69,80,31,36,5,2,0,Not Placed
+B.Com_0445,B.Com,Business Management,9.12,68.0,76,72,22,7,2,0,Placed
+B.Com_0446,B.Com,Banking,9.0,49.95,55,42,28,7,1,2,Placed
+B.Com_0447,B.Com,Finance,5.31,80.6,83,81,45,1,0,7,Not Placed
+B.Com_0448,B.Com,Accounting,7.74,48.83,88,33,75,1,4,4,Not Placed
+B.Com_0449,B.Com,Business Management,9.42,79.56,68,81,46,0,3,0,Placed
+B.Com_0450,B.Com,Business Management,8.84,75.16,54,58,19,7,4,6,Placed
+B.Com_0451,B.Com,Finance,6.71,47.02,35,87,63,4,3,1,Not Placed
+B.Com_0452,B.Com,Taxation,8.7,47.88,100,28,79,3,1,0,Not Placed
+B.Com_0453,B.Com,Banking,4.63,42.44,52,83,57,1,1,6,Not Placed
+B.Com_0454,B.Com,Accounting,4.17,71.28,32,79,89,8,1,6,Not Placed
+B.Com_0455,B.Com,Banking,8.15,98.51,38,30,87,8,2,6,Placed
+B.Com_0456,B.Com,Business Management,5.78,61.29,55,53,30,5,2,0,Not Placed
+B.Com_0457,B.Com,Banking,7.77,82.45,56,94,28,5,0,0,Not Placed
+B.Com_0458,B.Com,Finance,9.72,54.87,40,26,100,3,0,5,Placed
+B.Com_0459,B.Com,Finance,4.8,48.38,77,71,65,2,2,3,Not Placed
+B.Com_0460,B.Com,Accounting,7.53,48.22,23,84,22,2,3,4,Not Placed
+B.Com_0461,B.Com,Business Management,7.66,86.98,41,41,50,3,4,5,Not Placed
+B.Com_0462,B.Com,Taxation,9.31,60.71,64,30,18,6,1,2,Not Placed
+B.Com_0463,B.Com,Banking,5.0,87.95,74,34,57,3,0,0,Not Placed
+B.Com_0464,B.Com,Finance,6.36,82.1,70,97,46,5,1,5,Not Placed
+B.Com_0465,B.Com,Finance,9.05,94.53,84,28,22,3,4,1,Not Placed
+B.Com_0466,B.Com,Finance,4.56,56.55,45,96,26,7,3,6,Not Placed
+B.Com_0467,B.Com,Taxation,9.69,96.62,64,56,78,2,2,0,Not Placed
+B.Com_0468,B.Com,Accounting,5.59,58.18,96,96,36,5,0,7,Not Placed
+B.Com_0469,B.Com,Finance,8.59,44.89,58,34,63,2,4,4,Placed
+B.Com_0470,B.Com,Taxation,8.87,48.32,68,28,28,6,0,0,Not Placed
+B.Com_0471,B.Com,Banking,4.74,48.33,44,88,80,6,0,0,Not Placed
+B.Com_0472,B.Com,Finance,4.47,64.06,87,94,13,0,1,0,Not Placed
+B.Com_0473,B.Com,Accounting,6.35,54.69,83,44,81,1,0,3,Not Placed
+B.Com_0474,B.Com,Business Management,7.14,70.54,41,84,59,3,3,7,Not Placed
+B.Com_0475,B.Com,Accounting,9.68,90.71,62,65,13,5,4,0,Placed
+B.Com_0476,B.Com,Accounting,8.75,45.08,81,65,86,6,2,5,Placed
+B.Com_0477,B.Com,Accounting,6.56,74.66,96,73,80,4,1,4,Not Placed
+B.Com_0478,B.Com,Taxation,6.43,88.28,51,81,54,3,2,1,Not Placed
+B.Com_0479,B.Com,Business Management,4.23,92.35,48,62,51,6,4,6,Not Placed
+B.Com_0480,B.Com,Banking,8.36,62.87,47,96,40,6,1,5,Placed
+B.Com_0481,B.Com,Business Management,7.59,85.82,34,70,79,6,0,6,Not Placed
+B.Com_0482,B.Com,Accounting,7.36,57.53,84,59,27,3,0,6,Not Placed
+B.Com_0483,B.Com,Banking,5.67,57.69,93,75,56,2,1,5,Not Placed
+B.Com_0484,B.Com,Taxation,4.87,46.19,97,31,99,4,0,0,Placed
+B.Com_0485,B.Com,Banking,6.72,82.7,55,91,83,6,1,5,Placed
+B.Com_0486,B.Com,Accounting,7.01,86.85,85,74,95,4,3,4,Placed
+B.Com_0487,B.Com,Accounting,7.54,50.5,76,44,31,7,2,4,Placed
+B.Com_0488,B.Com,Taxation,8.25,88.82,43,32,74,3,0,1,Not Placed
+B.Com_0489,B.Com,Accounting,8.89,67.05,87,33,39,3,1,4,Not Placed
+B.Com_0490,B.Com,Business Management,8.05,56.9,34,20,31,3,1,7,Not Placed
+B.Com_0491,B.Com,Business Management,5.72,90.72,36,70,46,1,0,2,Not Placed
+B.Com_0492,B.Com,Business Management,8.56,75.06,69,95,56,4,0,3,Placed
+B.Com_0493,B.Com,Finance,9.73,96.43,31,60,40,1,0,3,Not Placed
+B.Com_0494,B.Com,Taxation,9.82,95.12,75,90,66,7,0,3,Placed
+B.Com_0495,B.Com,Finance,6.01,85.63,63,92,43,3,4,4,Not Placed
+B.Com_0496,B.Com,Business Management,7.38,44.17,38,56,13,4,2,7,Not Placed
+B.Com_0497,B.Com,Business Management,5.5,58.87,99,33,63,0,3,6,Not Placed
+B.Com_0498,B.Com,Banking,4.09,44.23,79,90,90,0,3,3,Not Placed
+B.Com_0499,B.Com,Finance,5.33,70.22,26,51,98,6,0,1,Not Placed
+B.Com_0500,B.Com,Banking,4.67,82.58,62,74,54,6,0,7,Not Placed
+B.Com_0501,B.Com,Accounting,8.32,73.49,37,25,93,3,2,3,Not Placed
+B.Com_0502,B.Com,Banking,4.29,57.04,24,97,59,2,1,0,Not Placed
+B.Com_0503,B.Com,Taxation,4.95,41.53,74,24,73,2,4,6,Not Placed
+B.Com_0504,B.Com,Finance,9.96,50.99,24,65,20,0,1,0,Not Placed
+B.Com_0505,B.Com,Banking,8.77,77.74,75,31,11,0,0,0,Not Placed
+B.Com_0506,B.Com,Banking,4.53,98.23,66,20,47,6,3,6,Not Placed
+B.Com_0507,B.Com,Taxation,8.15,55.08,61,89,37,7,2,4,Not Placed
+B.Com_0508,B.Com,Business Management,4.4,58.9,60,28,38,5,3,7,Not Placed
+B.Com_0509,B.Com,Finance,5.43,76.17,52,36,84,4,3,6,Not Placed
+B.Com_0510,B.Com,Banking,5.27,94.1,83,38,17,6,4,4,Placed
+B.Com_0511,B.Com,Banking,7.85,63.94,21,35,23,0,3,5,Not Placed
+B.Com_0512,B.Com,Banking,4.75,96.63,25,79,58,4,2,6,Not Placed
+B.Com_0513,B.Com,Banking,9.39,46.43,25,40,80,8,4,6,Placed
+B.Com_0514,B.Com,Banking,7.97,46.79,90,51,81,8,1,2,Placed
+B.Com_0515,B.Com,Accounting,9.86,61.55,57,61,46,7,0,5,Placed
+B.Com_0516,B.Com,Finance,9.22,74.36,62,25,93,6,0,1,Not Placed
+B.Com_0517,B.Com,Business Management,5.67,62.79,83,44,95,3,4,0,Not Placed
+B.Com_0518,B.Com,Business Management,4.07,93.11,87,27,82,0,0,4,Not Placed
+B.Com_0519,B.Com,Accounting,7.77,87.83,43,92,20,2,4,7,Not Placed
+B.Com_0520,B.Com,Finance,5.17,52.0,30,100,68,6,2,3,Not Placed
+B.Com_0521,B.Com,Taxation,5.26,84.34,37,39,94,7,1,1,Not Placed
+B.Com_0522,B.Com,Business Management,7.98,71.3,24,34,82,3,1,4,Not Placed
+B.Com_0523,B.Com,Accounting,7.49,50.86,46,40,69,5,0,6,Not Placed
+B.Com_0524,B.Com,Banking,9.08,60.31,79,62,78,5,2,0,Placed
+B.Com_0525,B.Com,Taxation,7.89,82.11,34,94,27,3,2,5,Not Placed
+B.Com_0526,B.Com,Business Management,6.36,86.43,78,44,80,4,3,4,Not Placed
+B.Com_0527,B.Com,Banking,5.34,72.11,85,53,90,7,0,5,Placed
+B.Com_0528,B.Com,Business Management,4.82,77.35,85,65,18,1,1,1,Not Placed
+B.Com_0529,B.Com,Accounting,9.67,74.48,88,83,53,3,1,7,Placed
+B.Com_0530,B.Com,Banking,4.92,90.39,46,70,57,7,3,2,Not Placed
+B.Com_0531,B.Com,Business Management,5.81,96.02,66,40,50,5,4,3,Not Placed
+B.Com_0532,B.Com,Banking,4.52,41.3,20,53,22,2,0,2,Not Placed
+B.Com_0533,B.Com,Accounting,8.33,50.35,51,91,64,7,4,3,Placed
+B.Com_0534,B.Com,Taxation,8.1,99.05,78,42,27,7,3,1,Placed
+B.Com_0535,B.Com,Banking,4.17,81.41,100,60,54,4,0,0,Not Placed
+B.Com_0536,B.Com,Banking,8.35,52.14,99,48,84,1,3,6,Not Placed
+B.Com_0537,B.Com,Finance,9.01,63.42,60,90,90,6,4,2,Placed
+B.Com_0538,B.Com,Finance,9.3,60.28,30,99,51,6,0,2,Not Placed
+B.Com_0539,B.Com,Accounting,5.65,70.67,23,65,20,1,4,1,Not Placed
+B.Com_0540,B.Com,Taxation,4.53,82.75,96,87,87,1,2,4,Placed
+B.Com_0541,B.Com,Business Management,7.91,41.56,94,94,92,4,4,2,Placed
+B.Com_0542,B.Com,Accounting,6.17,92.96,66,34,76,0,4,2,Not Placed
+B.Com_0543,B.Com,Accounting,5.14,88.41,97,91,28,8,2,6,Not Placed
+B.Com_0544,B.Com,Accounting,8.79,46.07,30,79,77,4,3,0,Not Placed
+B.Com_0545,B.Com,Finance,6.92,88.27,40,59,51,7,1,0,Not Placed
+B.Com_0546,B.Com,Taxation,5.89,61.52,48,42,94,8,4,4,Not Placed
+B.Com_0547,B.Com,Banking,5.13,54.89,25,56,42,8,1,5,Not Placed
+B.Com_0548,B.Com,Taxation,7.8,73.13,49,79,62,0,3,5,Not Placed
+B.Com_0549,B.Com,Banking,7.4,93.22,87,63,22,4,0,7,Not Placed
+B.Com_0550,B.Com,Business Management,6.44,43.76,22,43,43,3,1,3,Not Placed
+B.Com_0551,B.Com,Accounting,8.02,99.9,76,61,34,8,0,2,Placed
+B.Com_0552,B.Com,Taxation,7.34,78.35,92,34,97,3,1,6,Not Placed
+B.Com_0553,B.Com,Banking,7.39,73.11,50,85,54,8,2,1,Not Placed
+B.Com_0554,B.Com,Accounting,9.03,89.97,55,86,86,8,3,6,Placed
+B.Com_0555,B.Com,Business Management,8.38,45.66,39,48,62,4,0,2,Not Placed
+B.Com_0556,B.Com,Taxation,5.95,83.97,25,87,47,0,4,0,Not Placed
+B.Com_0557,B.Com,Banking,5.26,84.5,50,48,94,2,1,1,Not Placed
+B.Com_0558,B.Com,Banking,9.28,69.0,35,50,57,6,2,3,Not Placed
+B.Com_0559,B.Com,Banking,5.86,51.41,35,96,78,0,4,5,Not Placed
+B.Com_0560,B.Com,Business Management,7.04,53.96,85,59,100,5,0,6,Not Placed
+B.Com_0561,B.Com,Banking,4.19,48.02,68,86,86,8,1,0,Not Placed
+B.Com_0562,B.Com,Finance,6.99,91.01,23,92,73,4,2,1,Placed
+B.Com_0563,B.Com,Banking,8.48,60.68,92,70,86,1,2,5,Placed
+B.Com_0564,B.Com,Banking,6.69,51.88,40,73,58,5,4,7,Not Placed
+B.Com_0565,B.Com,Banking,5.47,74.36,67,95,27,5,2,6,Placed
+B.Com_0566,B.Com,Accounting,8.16,55.7,49,45,94,4,2,0,Not Placed
+B.Com_0567,B.Com,Business Management,8.96,40.15,43,23,18,1,2,2,Not Placed
+B.Com_0568,B.Com,Finance,5.89,45.71,60,76,51,4,0,7,Not Placed
+B.Com_0569,B.Com,Taxation,9.64,78.75,51,100,63,4,1,2,Placed
+B.Com_0570,B.Com,Finance,9.1,42.87,61,56,89,4,2,7,Placed
+B.Com_0571,B.Com,Banking,8.38,61.37,47,34,10,1,2,7,Not Placed
+B.Com_0572,B.Com,Finance,8.68,55.87,44,79,95,1,1,4,Placed
+B.Com_0573,B.Com,Banking,4.74,59.31,46,61,61,8,2,5,Not Placed
+B.Com_0574,B.Com,Accounting,6.85,91.8,96,41,87,1,2,0,Placed
+B.Com_0575,B.Com,Taxation,6.38,66.05,34,82,38,7,0,0,Not Placed
+B.Com_0576,B.Com,Finance,9.11,67.25,70,79,27,4,3,2,Placed
+B.Com_0577,B.Com,Banking,7.69,45.88,41,68,59,3,1,2,Not Placed
+B.Com_0578,B.Com,Finance,7.37,95.46,21,85,25,8,4,4,Placed
+B.Com_0579,B.Com,Accounting,4.53,91.69,96,34,37,2,3,6,Not Placed
+B.Com_0580,B.Com,Finance,7.99,57.83,65,44,34,8,2,4,Not Placed
+B.Com_0581,B.Com,Finance,9.48,90.69,54,48,47,4,2,5,Placed
+B.Com_0582,B.Com,Accounting,4.95,92.83,75,25,41,0,4,4,Not Placed
+B.Com_0583,B.Com,Business Management,9.08,41.57,55,30,36,1,1,3,Not Placed
+B.Com_0584,B.Com,Finance,5.92,87.27,23,77,65,4,0,5,Not Placed
+B.Com_0585,B.Com,Taxation,4.35,90.42,79,35,82,0,2,3,Not Placed
+B.Com_0586,B.Com,Banking,6.11,93.46,55,32,71,3,4,7,Not Placed
+B.Com_0587,B.Com,Banking,6.88,57.31,45,43,48,8,3,4,Not Placed
+B.Com_0588,B.Com,Accounting,9.99,89.42,35,40,24,6,1,4,Placed
+B.Com_0589,B.Com,Banking,6.28,85.31,32,73,91,7,2,1,Placed
+B.Com_0590,B.Com,Banking,8.57,52.98,64,27,94,2,3,1,Not Placed
+B.Com_0591,B.Com,Accounting,9.07,42.82,81,91,96,2,3,4,Placed
+B.Com_0592,B.Com,Taxation,8.33,67.56,27,24,34,6,4,4,Not Placed
+B.Com_0593,B.Com,Accounting,7.87,94.58,60,79,63,5,2,4,Placed
+B.Com_0594,B.Com,Accounting,7.28,67.58,63,28,81,4,4,6,Not Placed
+B.Com_0595,B.Com,Accounting,9.9,57.5,89,21,12,6,3,0,Placed
+B.Com_0596,B.Com,Taxation,6.11,77.65,82,20,34,0,4,0,Not Placed
+B.Com_0597,B.Com,Business Management,6.19,97.32,29,100,66,0,4,7,Not Placed
+B.Com_0598,B.Com,Accounting,8.65,64.26,31,41,10,0,2,4,Not Placed
+B.Com_0599,B.Com,Banking,7.8,41.69,32,52,15,8,4,1,Not Placed
+B.Com_0600,B.Com,Accounting,7.17,92.23,41,81,10,3,2,5,Placed
+B.Com_0601,B.Com,Accounting,6.82,50.01,41,69,75,5,4,0,Not Placed
+B.Com_0602,B.Com,Business Management,6.79,93.21,67,40,43,3,2,6,Not Placed
+B.Com_0603,B.Com,Accounting,5.32,40.67,39,46,70,4,3,3,Not Placed
+B.Com_0604,B.Com,Banking,4.08,40.77,81,83,38,6,2,6,Not Placed
+B.Com_0605,B.Com,Accounting,5.56,64.98,39,92,47,2,1,1,Not Placed
+B.Com_0606,B.Com,Accounting,5.33,51.7,79,43,48,4,3,5,Not Placed
+B.Com_0607,B.Com,Business Management,4.18,76.78,67,27,90,2,2,3,Not Placed
+B.Com_0608,B.Com,Business Management,7.91,76.57,60,48,15,7,1,5,Not Placed
+B.Com_0609,B.Com,Business Management,4.7,68.23,31,43,46,3,3,4,Not Placed
+B.Com_0610,B.Com,Business Management,8.09,87.42,34,58,13,0,2,3,Not Placed
+B.Com_0611,B.Com,Taxation,7.76,48.73,92,62,12,6,4,6,Not Placed
+B.Com_0612,B.Com,Finance,9.9,91.47,39,34,94,4,1,3,Placed
+B.Com_0613,B.Com,Finance,9.73,40.07,60,88,99,6,2,1,Placed
+B.Com_0614,B.Com,Banking,8.78,75.18,50,54,36,6,0,2,Not Placed
+B.Com_0615,B.Com,Accounting,8.39,95.65,39,90,46,6,4,4,Placed
+B.Com_0616,B.Com,Accounting,8.77,86.66,97,86,48,8,3,2,Placed
+B.Com_0617,B.Com,Accounting,9.32,40.02,62,34,88,5,4,0,Placed
+B.Com_0618,B.Com,Banking,6.35,60.76,69,66,38,3,0,3,Not Placed
+B.Com_0619,B.Com,Finance,6.23,95.47,51,52,86,2,0,7,Not Placed
+B.Com_0620,B.Com,Finance,9.48,80.9,75,56,58,1,3,3,Placed
+B.Com_0621,B.Com,Finance,7.78,88.41,47,39,58,8,1,0,Not Placed
+B.Com_0622,B.Com,Taxation,9.72,48.11,58,51,23,0,2,4,Placed
+B.Com_0623,B.Com,Banking,8.49,69.53,100,54,41,2,3,3,Placed
+B.Com_0624,B.Com,Finance,7.63,66.34,34,81,40,4,0,3,Not Placed
+B.Com_0625,B.Com,Taxation,7.78,68.44,82,70,93,4,3,2,Placed
+B.Com_0626,B.Com,Banking,4.22,62.47,99,61,10,6,2,0,Not Placed
+B.Com_0627,B.Com,Accounting,6.51,69.16,66,54,87,8,2,5,Not Placed
+B.Com_0628,B.Com,Banking,4.33,75.5,24,78,70,0,0,5,Not Placed
+B.Com_0629,B.Com,Finance,7.13,49.69,20,32,57,1,4,5,Not Placed
+B.Com_0630,B.Com,Finance,4.98,49.77,85,20,67,3,0,2,Not Placed
+B.Com_0631,B.Com,Banking,9.5,75.16,48,93,93,0,4,4,Placed
+B.Com_0632,B.Com,Banking,5.01,95.22,40,26,70,3,2,7,Not Placed
+B.Com_0633,B.Com,Taxation,5.82,91.62,90,21,26,1,4,3,Not Placed
+B.Com_0634,B.Com,Taxation,7.73,97.38,74,55,60,0,3,0,Not Placed
+B.Com_0635,B.Com,Business Management,7.74,66.81,84,99,96,0,0,5,Placed
+B.Com_0636,B.Com,Accounting,8.72,91.45,77,87,93,5,4,7,Placed
+B.Com_0637,B.Com,Taxation,6.76,49.24,49,76,39,2,0,4,Not Placed
+B.Com_0638,B.Com,Banking,9.9,51.41,53,54,59,0,1,1,Not Placed
+B.Com_0639,B.Com,Banking,8.89,75.11,91,89,18,0,4,6,Placed
+B.Com_0640,B.Com,Banking,5.12,66.18,22,42,82,2,2,1,Not Placed
+B.Com_0641,B.Com,Taxation,5.26,50.37,59,37,36,6,2,0,Not Placed
+B.Com_0642,B.Com,Business Management,8.65,67.32,96,76,29,4,2,5,Not Placed
+B.Com_0643,B.Com,Banking,4.28,57.16,61,54,43,6,0,3,Not Placed
+B.Com_0644,B.Com,Finance,9.61,53.65,56,80,88,4,2,7,Placed
+B.Com_0645,B.Com,Business Management,4.02,51.84,32,31,75,4,0,0,Not Placed
+B.Com_0646,B.Com,Taxation,8.26,94.26,35,51,25,1,0,3,Not Placed
+B.Com_0647,B.Com,Business Management,5.11,53.82,98,29,51,8,0,0,Not Placed
+B.Com_0648,B.Com,Accounting,6.65,92.13,56,79,86,7,1,1,Not Placed
+B.Com_0649,B.Com,Accounting,4.39,63.46,26,64,95,4,3,4,Not Placed
+B.Com_0650,B.Com,Banking,9.66,43.52,99,74,35,4,4,3,Placed
+B.Com_0651,B.Com,Accounting,5.74,62.04,44,66,31,5,3,4,Not Placed
+B.Com_0652,B.Com,Taxation,4.27,82.95,88,66,30,7,3,0,Not Placed
+B.Com_0653,B.Com,Accounting,8.78,56.32,29,42,27,0,1,5,Not Placed
+B.Com_0654,B.Com,Business Management,7.5,89.27,32,36,76,0,4,4,Not Placed
+B.Com_0655,B.Com,Accounting,7.48,45.52,95,53,70,6,0,5,Placed
+B.Com_0656,B.Com,Banking,4.97,40.91,45,100,72,8,0,7,Not Placed
+B.Com_0657,B.Com,Accounting,6.61,47.47,32,64,55,8,0,5,Not Placed
+B.Com_0658,B.Com,Banking,6.45,73.59,54,52,67,5,4,2,Not Placed
+B.Com_0659,B.Com,Banking,8.33,91.29,96,49,41,3,2,5,Placed
+B.Com_0660,B.Com,Taxation,5.95,82.08,75,37,14,7,2,5,Not Placed
+B.Com_0661,B.Com,Taxation,6.21,45.5,94,58,68,0,0,6,Not Placed
+B.Com_0662,B.Com,Business Management,7.08,99.11,82,39,67,4,4,5,Not Placed
+B.Com_0663,B.Com,Business Management,5.83,59.87,49,82,53,2,1,3,Not Placed
+B.Com_0664,B.Com,Business Management,6.26,84.63,94,78,47,2,0,6,Placed
+B.Com_0665,B.Com,Business Management,6.48,86.23,57,77,97,3,3,0,Not Placed
+B.Com_0666,B.Com,Business Management,6.37,67.59,79,76,67,2,1,7,Not Placed
+B.Com_0667,B.Com,Business Management,4.64,95.05,68,68,51,7,1,4,Not Placed
+B.Com_0668,B.Com,Taxation,5.11,49.48,73,35,33,6,0,6,Not Placed
+B.Com_0669,B.Com,Business Management,7.26,42.41,67,37,72,7,4,7,Placed
+B.Com_0670,B.Com,Accounting,9.39,67.48,98,76,84,6,2,4,Placed
+B.Com_0671,B.Com,Finance,5.18,76.39,47,20,72,0,4,5,Not Placed
+B.Com_0672,B.Com,Taxation,6.47,93.42,45,29,86,5,2,5,Not Placed
+B.Com_0673,B.Com,Taxation,4.28,72.29,22,24,94,4,2,4,Not Placed
+B.Com_0674,B.Com,Accounting,4.09,85.05,25,26,53,1,2,5,Not Placed
+B.Com_0675,B.Com,Business Management,9.0,56.95,32,51,36,2,1,3,Not Placed
+B.Com_0676,B.Com,Business Management,4.3,76.56,57,41,40,2,1,5,Not Placed
+B.Com_0677,B.Com,Finance,7.1,41.16,63,82,49,7,0,0,Not Placed
+B.Com_0678,B.Com,Banking,7.68,58.66,71,25,16,8,4,4,Placed
+B.Com_0679,B.Com,Finance,8.5,57.07,79,73,44,6,3,1,Placed
+B.Com_0680,B.Com,Accounting,7.37,48.94,42,34,14,7,1,4,Not Placed
+B.Com_0681,B.Com,Business Management,9.79,60.33,98,72,29,4,1,0,Placed
+B.Com_0682,B.Com,Taxation,8.07,51.23,56,90,47,7,1,2,Not Placed
+B.Com_0683,B.Com,Accounting,7.77,88.01,65,90,76,3,4,5,Placed
+B.Com_0684,B.Com,Business Management,9.21,98.54,33,77,53,1,0,2,Not Placed
+B.Com_0685,B.Com,Business Management,8.45,55.25,44,28,64,8,3,1,Not Placed
+B.Com_0686,B.Com,Finance,5.92,51.62,51,67,17,7,2,6,Not Placed
+B.Com_0687,B.Com,Banking,8.63,67.39,92,69,54,6,0,2,Placed
+B.Com_0688,B.Com,Banking,4.62,73.72,97,51,39,1,4,6,Not Placed
+B.Com_0689,B.Com,Banking,7.44,99.76,86,62,39,6,0,6,Not Placed
+B.Com_0690,B.Com,Banking,6.34,61.04,91,44,47,8,2,1,Not Placed
+B.Com_0691,B.Com,Taxation,4.12,77.81,39,95,47,4,3,5,Placed
+B.Com_0692,B.Com,Banking,6.63,54.13,50,56,69,2,1,4,Not Placed
+B.Com_0693,B.Com,Taxation,8.91,96.13,35,64,43,3,3,4,Not Placed
+B.Com_0694,B.Com,Finance,8.08,46.64,49,72,67,5,1,4,Not Placed
+B.Com_0695,B.Com,Taxation,7.04,42.38,37,77,35,7,3,1,Not Placed
+B.Com_0696,B.Com,Banking,6.3,69.61,77,21,97,3,0,1,Not Placed
+B.Com_0697,B.Com,Banking,8.27,86.46,56,20,69,2,0,1,Not Placed
+B.Com_0698,B.Com,Banking,8.15,63.91,59,25,89,2,4,4,Not Placed
+B.Com_0699,B.Com,Business Management,5.37,56.4,30,59,74,7,3,7,Not Placed
+B.Com_0700,B.Com,Business Management,4.16,83.16,24,32,51,4,0,1,Not Placed
+B.Com_0701,B.Com,Finance,7.1,91.28,22,83,60,1,0,6,Not Placed
+B.Com_0702,B.Com,Business Management,5.48,78.38,54,55,73,5,1,1,Not Placed
+B.Com_0703,B.Com,Taxation,8.62,40.32,83,86,90,6,4,5,Placed
+B.Com_0704,B.Com,Business Management,5.68,80.49,83,76,44,4,4,6,Placed
+B.Com_0705,B.Com,Accounting,6.07,66.08,59,69,86,5,4,1,Not Placed
+B.Com_0706,B.Com,Finance,9.58,63.78,83,51,18,4,2,7,Placed
+B.Com_0707,B.Com,Finance,6.2,51.76,76,83,63,6,2,5,Not Placed
+B.Com_0708,B.Com,Accounting,5.47,55.3,73,36,95,6,4,5,Not Placed
+B.Com_0709,B.Com,Taxation,7.26,60.32,61,51,23,1,4,1,Not Placed
+B.Com_0710,B.Com,Taxation,7.18,83.5,41,87,86,7,4,6,Placed
+B.Com_0711,B.Com,Finance,9.98,98.16,21,36,99,6,4,6,Placed
+B.Com_0712,B.Com,Banking,9.35,98.11,74,39,14,6,3,7,Placed
+B.Com_0713,B.Com,Finance,8.51,98.97,92,51,32,1,0,7,Placed
+B.Com_0714,B.Com,Taxation,7.04,56.65,71,33,46,7,1,5,Placed
+B.Com_0715,B.Com,Business Management,7.0,66.82,47,78,82,4,1,1,Not Placed
+B.Com_0716,B.Com,Finance,5.57,78.26,35,57,58,0,2,1,Not Placed
+B.Com_0717,B.Com,Accounting,8.18,92.0,89,90,81,2,0,4,Placed
+B.Com_0718,B.Com,Business Management,7.45,77.12,59,80,76,4,3,6,Placed
+B.Com_0719,B.Com,Taxation,4.57,68.38,96,62,46,7,4,4,Not Placed
+B.Com_0720,B.Com,Taxation,7.38,41.01,75,83,98,0,0,0,Not Placed
+B.Com_0721,B.Com,Accounting,4.6,73.32,28,87,82,5,4,0,Not Placed
+B.Com_0722,B.Com,Banking,7.98,45.9,70,67,89,0,1,1,Not Placed
+B.Com_0723,B.Com,Business Management,8.81,72.39,30,59,56,5,4,3,Not Placed
+B.Com_0724,B.Com,Taxation,4.66,70.96,74,43,32,6,2,6,Not Placed
+B.Com_0725,B.Com,Finance,5.01,59.58,92,31,45,6,2,7,Not Placed
+B.Com_0726,B.Com,Business Management,6.61,76.56,63,63,70,6,0,0,Not Placed
+B.Com_0727,B.Com,Business Management,8.35,99.61,37,57,76,3,2,4,Not Placed
+B.Com_0728,B.Com,Finance,4.66,92.99,97,53,86,7,4,1,Not Placed
+B.Com_0729,B.Com,Taxation,8.1,57.7,73,21,46,2,0,6,Not Placed
+B.Com_0730,B.Com,Banking,8.58,75.52,63,66,22,4,1,4,Not Placed
+B.Com_0731,B.Com,Finance,5.33,80.21,25,28,29,4,3,5,Not Placed
+B.Com_0732,B.Com,Taxation,4.41,58.12,50,31,73,4,0,1,Not Placed
+B.Com_0733,B.Com,Business Management,6.98,79.95,41,72,30,2,1,2,Not Placed
+B.Com_0734,B.Com,Banking,5.63,99.56,76,53,50,7,2,1,Not Placed
+B.Com_0735,B.Com,Accounting,5.85,60.31,45,72,56,7,0,0,Not Placed
+B.Com_0736,B.Com,Taxation,5.49,91.88,35,57,20,2,0,4,Not Placed
+B.Com_0737,B.Com,Taxation,9.77,75.38,48,99,49,7,1,5,Placed
+B.Com_0738,B.Com,Banking,6.43,72.32,95,25,72,5,4,3,Not Placed
+B.Com_0739,B.Com,Banking,8.84,56.57,91,23,67,4,4,2,Placed
+B.Com_0740,B.Com,Taxation,4.35,64.07,32,53,69,2,4,7,Not Placed
+B.Com_0741,B.Com,Finance,9.05,56.62,73,73,50,2,1,5,Placed
+B.Com_0742,B.Com,Banking,6.52,92.9,95,41,11,2,4,0,Not Placed
+B.Com_0743,B.Com,Finance,5.74,73.44,52,46,54,1,2,0,Not Placed
+B.Com_0744,B.Com,Taxation,4.75,56.62,23,77,99,8,0,0,Not Placed
+B.Com_0745,B.Com,Accounting,8.11,74.34,37,72,68,2,0,0,Not Placed
+B.Com_0746,B.Com,Banking,7.45,45.38,42,82,74,8,0,6,Not Placed
+B.Com_0747,B.Com,Banking,5.94,68.71,70,84,63,7,1,7,Placed
+B.Com_0748,B.Com,Taxation,6.15,94.33,50,35,89,3,2,2,Not Placed
+B.Com_0749,B.Com,Accounting,6.01,77.82,34,49,57,7,2,2,Not Placed
+B.Com_0750,B.Com,Business Management,4.94,82.07,25,52,94,7,3,0,Not Placed
+B.Com_0751,B.Com,Business Management,5.83,67.27,83,95,12,7,0,5,Not Placed
+B.Com_0752,B.Com,Banking,7.08,83.86,99,76,56,3,3,3,Not Placed
+B.Com_0753,B.Com,Taxation,6.6,82.27,81,21,24,7,0,7,Not Placed
+B.Com_0754,B.Com,Taxation,4.58,40.79,42,31,50,5,2,7,Not Placed
+B.Com_0755,B.Com,Business Management,8.09,52.67,28,41,13,1,2,4,Not Placed
+B.Com_0756,B.Com,Business Management,4.03,63.8,27,67,97,3,3,3,Not Placed
+B.Com_0757,B.Com,Business Management,9.37,90.38,98,76,46,2,1,6,Placed
+B.Com_0758,B.Com,Business Management,6.37,93.95,58,42,61,3,3,2,Not Placed
+B.Com_0759,B.Com,Finance,7.45,53.31,34,75,63,6,3,4,Placed
+B.Com_0760,B.Com,Accounting,8.22,91.09,46,63,14,3,0,1,Not Placed
+B.Com_0761,B.Com,Business Management,5.9,88.04,21,73,93,2,3,0,Not Placed
+B.Com_0762,B.Com,Taxation,5.3,58.28,82,66,16,4,1,7,Not Placed
+B.Com_0763,B.Com,Banking,7.59,64.95,30,72,79,4,1,2,Placed
+B.Com_0764,B.Com,Taxation,4.4,67.45,72,58,81,1,4,0,Not Placed
+B.Com_0765,B.Com,Accounting,9.55,53.94,37,44,50,3,1,2,Not Placed
+B.Com_0766,B.Com,Taxation,4.63,48.54,70,44,26,7,4,5,Placed
+B.Com_0767,B.Com,Taxation,4.49,83.77,31,59,57,8,1,7,Not Placed
+B.Com_0768,B.Com,Business Management,9.96,59.63,39,40,89,0,4,7,Placed
+B.Com_0769,B.Com,Finance,4.83,44.74,37,37,47,0,2,0,Not Placed
+B.Com_0770,B.Com,Banking,6.75,83.28,44,95,85,8,0,3,Not Placed
+B.Com_0771,B.Com,Business Management,9.8,79.7,28,33,12,4,1,6,Not Placed
+B.Com_0772,B.Com,Finance,9.3,94.08,72,64,36,3,1,5,Placed
+B.Com_0773,B.Com,Accounting,4.67,67.72,70,94,20,2,2,7,Not Placed
+B.Com_0774,B.Com,Taxation,7.07,43.49,99,29,26,0,3,6,Not Placed
+B.Com_0775,B.Com,Accounting,4.85,76.7,36,95,26,7,2,2,Not Placed
+B.Com_0776,B.Com,Banking,9.69,65.11,95,50,90,4,2,1,Placed
+B.Com_0777,B.Com,Banking,6.91,78.38,97,49,57,7,1,7,Not Placed
+B.Com_0778,B.Com,Banking,8.13,87.66,32,69,91,2,3,0,Not Placed
+B.Com_0779,B.Com,Taxation,7.88,43.33,55,57,48,6,0,7,Placed
+B.Com_0780,B.Com,Finance,4.09,93.38,56,78,30,3,0,2,Not Placed
+B.Com_0781,B.Com,Taxation,7.96,77.86,28,84,45,1,1,0,Not Placed
+B.Com_0782,B.Com,Finance,7.1,63.69,70,43,21,8,2,2,Placed
+B.Com_0783,B.Com,Accounting,6.15,53.99,57,74,79,1,4,0,Not Placed
+B.Com_0784,B.Com,Accounting,9.98,83.63,32,70,62,3,4,6,Placed
+B.Com_0785,B.Com,Accounting,5.42,40.86,53,73,55,5,2,0,Not Placed
+B.Com_0786,B.Com,Taxation,4.93,72.41,61,57,35,2,2,6,Not Placed
+B.Com_0787,B.Com,Banking,5.96,78.94,39,25,76,0,4,7,Not Placed
+B.Com_0788,B.Com,Banking,5.59,83.63,93,69,19,6,3,0,Not Placed
+B.Com_0789,B.Com,Taxation,6.48,69.48,53,85,33,8,1,4,Not Placed
+B.Com_0790,B.Com,Banking,7.98,87.84,32,24,23,7,1,7,Placed
+B.Com_0791,B.Com,Finance,8.93,60.09,26,96,12,0,2,1,Not Placed
+B.Com_0792,B.Com,Taxation,9.04,54.18,88,32,49,1,2,1,Not Placed
+B.Com_0793,B.Com,Finance,6.5,80.45,96,75,58,2,0,3,Not Placed
+B.Com_0794,B.Com,Finance,8.9,86.12,99,75,57,4,1,0,Placed
+B.Com_0795,B.Com,Taxation,4.02,98.61,60,85,60,7,1,7,Not Placed
+B.Com_0796,B.Com,Banking,9.53,41.68,82,67,70,7,0,0,Placed
+B.Com_0797,B.Com,Business Management,9.31,55.13,37,42,78,0,4,5,Placed
+B.Com_0798,B.Com,Finance,7.52,75.67,67,36,22,6,3,2,Placed
+B.Com_0799,B.Com,Taxation,9.42,49.89,100,63,55,3,0,2,Placed
+B.Com_0800,B.Com,Finance,9.99,57.99,31,98,45,7,3,3,Placed
+B.Com_0801,B.Com,Banking,8.57,85.66,77,24,55,1,0,4,Not Placed
+B.Com_0802,B.Com,Banking,8.55,64.05,35,73,72,1,2,0,Not Placed
+B.Com_0803,B.Com,Business Management,6.84,91.44,28,50,14,3,1,0,Not Placed
+B.Com_0804,B.Com,Finance,9.81,53.92,57,79,29,2,3,6,Placed
+B.Com_0805,B.Com,Accounting,8.77,51.68,91,73,18,3,2,2,Placed
+B.Com_0806,B.Com,Finance,5.1,64.04,73,31,97,8,2,3,Not Placed
+B.Com_0807,B.Com,Finance,7.06,53.87,76,49,32,3,4,6,Not Placed
+B.Com_0808,B.Com,Taxation,8.78,74.02,72,79,46,7,2,4,Placed
+B.Com_0809,B.Com,Banking,6.72,96.26,86,57,33,5,0,7,Not Placed
+B.Com_0810,B.Com,Finance,9.53,40.76,32,98,15,0,0,6,Not Placed
+B.Com_0811,B.Com,Business Management,7.31,64.86,22,73,93,5,3,6,Not Placed
+B.Com_0812,B.Com,Finance,6.09,72.46,27,86,39,5,3,0,Not Placed
+B.Com_0813,B.Com,Accounting,6.97,97.17,86,23,66,6,2,6,Not Placed
+B.Com_0814,B.Com,Business Management,5.23,67.67,82,100,35,5,3,2,Not Placed
+B.Com_0815,B.Com,Accounting,8.08,82.16,97,86,53,4,0,2,Placed
+B.Com_0816,B.Com,Finance,9.88,72.54,94,60,86,0,4,4,Placed
+B.Com_0817,B.Com,Taxation,7.54,87.02,67,87,66,2,1,6,Placed
+B.Com_0818,B.Com,Taxation,6.75,75.28,51,44,62,6,0,0,Not Placed
+B.Com_0819,B.Com,Accounting,4.63,93.46,68,63,57,5,2,1,Not Placed
+B.Com_0820,B.Com,Finance,6.25,84.98,47,57,53,4,3,7,Placed
+B.Com_0821,B.Com,Banking,4.25,98.67,32,88,53,4,2,4,Not Placed
+B.Com_0822,B.Com,Business Management,6.37,84.03,39,63,45,4,4,0,Placed
+B.Com_0823,B.Com,Finance,4.37,98.33,41,20,63,8,3,1,Not Placed
+B.Com_0824,B.Com,Business Management,8.27,79.8,80,76,12,4,2,6,Placed
+B.Com_0825,B.Com,Business Management,6.67,99.62,65,30,73,6,2,6,Not Placed
+B.Com_0826,B.Com,Business Management,7.05,47.35,78,44,30,8,3,4,Not Placed
+B.Com_0827,B.Com,Taxation,9.37,59.47,71,65,18,6,2,6,Placed
+B.Com_0828,B.Com,Taxation,5.67,58.18,50,75,70,4,0,1,Not Placed
+B.Com_0829,B.Com,Banking,8.17,59.47,42,94,17,7,4,4,Placed
+B.Com_0830,B.Com,Taxation,4.36,54.16,74,45,54,5,1,1,Not Placed
+B.Com_0831,B.Com,Finance,4.54,53.94,97,49,22,7,4,4,Not Placed
+B.Com_0832,B.Com,Banking,6.08,67.35,62,78,25,4,3,0,Not Placed
+B.Com_0833,B.Com,Finance,8.58,90.73,100,70,22,5,4,2,Placed
+B.Com_0834,B.Com,Accounting,8.32,51.54,65,71,38,4,2,1,Not Placed
+B.Com_0835,B.Com,Taxation,9.99,93.12,91,21,77,8,1,0,Placed
+B.Com_0836,B.Com,Banking,8.41,60.37,31,60,28,6,4,0,Not Placed
+B.Com_0837,B.Com,Finance,4.23,86.08,40,27,48,4,4,2,Not Placed
+B.Com_0838,B.Com,Taxation,8.02,85.6,31,51,56,5,4,6,Placed
+B.Com_0839,B.Com,Banking,5.35,81.28,67,79,40,2,2,7,Not Placed
+B.Com_0840,B.Com,Taxation,5.17,75.06,25,81,98,0,1,1,Not Placed
+B.Com_0841,B.Com,Business Management,4.45,74.7,60,94,24,6,2,2,Not Placed
+B.Com_0842,B.Com,Finance,8.76,43.65,95,23,34,7,2,5,Placed
+B.Com_0843,B.Com,Business Management,8.19,44.07,63,91,68,6,1,1,Placed
+B.Com_0844,B.Com,Banking,6.31,92.14,95,80,78,1,3,3,Placed
+B.Com_0845,B.Com,Accounting,8.35,68.86,100,61,98,1,2,5,Placed
+B.Com_0846,B.Com,Banking,7.94,74.69,66,96,96,2,0,3,Placed
+B.Com_0847,B.Com,Business Management,5.2,59.44,97,49,39,0,4,6,Not Placed
+B.Com_0848,B.Com,Accounting,4.19,59.79,89,20,95,2,4,5,Not Placed
+B.Com_0849,B.Com,Accounting,5.44,89.93,34,69,11,4,1,1,Not Placed
+B.Com_0850,B.Com,Taxation,5.39,43.98,40,68,89,6,1,4,Not Placed
+B.Com_0851,B.Com,Business Management,6.46,56.94,41,63,90,0,2,5,Not Placed
+B.Com_0852,B.Com,Accounting,4.05,60.64,50,78,91,5,0,5,Not Placed
+B.Com_0853,B.Com,Banking,6.57,77.55,84,73,20,5,0,4,Not Placed
+B.Com_0854,B.Com,Finance,7.13,73.15,93,32,24,8,2,7,Placed
+B.Com_0855,B.Com,Banking,9.93,76.31,55,40,86,3,2,7,Placed
+B.Com_0856,B.Com,Accounting,6.14,55.81,84,30,15,4,4,6,Not Placed
+B.Com_0857,B.Com,Banking,6.85,43.58,24,44,59,5,0,1,Not Placed
+B.Com_0858,B.Com,Finance,7.93,53.94,79,64,17,6,2,6,Not Placed
+B.Com_0859,B.Com,Business Management,5.93,44.64,94,67,13,1,4,2,Not Placed
+B.Com_0860,B.Com,Banking,4.54,53.71,49,89,58,7,1,7,Not Placed
+B.Com_0861,B.Com,Business Management,8.2,59.53,47,40,17,3,3,0,Not Placed
+B.Com_0862,B.Com,Finance,4.3,79.29,28,51,76,3,0,1,Not Placed
+B.Com_0863,B.Com,Finance,9.15,51.41,22,54,68,5,0,0,Not Placed
+B.Com_0864,B.Com,Finance,5.62,49.63,56,48,93,4,1,2,Not Placed
+B.Com_0865,B.Com,Accounting,7.26,43.81,27,50,20,7,0,0,Not Placed
+B.Com_0866,B.Com,Business Management,6.46,56.16,91,39,90,4,1,7,Placed
+B.Com_0867,B.Com,Finance,6.4,87.09,28,54,76,6,1,0,Not Placed
+B.Com_0868,B.Com,Business Management,7.87,99.05,100,96,74,7,4,5,Placed
+B.Com_0869,B.Com,Taxation,6.57,60.19,86,97,73,3,4,4,Placed
+B.Com_0870,B.Com,Accounting,7.7,76.2,92,90,23,7,4,2,Placed
+B.Com_0871,B.Com,Taxation,5.92,73.55,78,31,63,2,2,1,Not Placed
+B.Com_0872,B.Com,Banking,5.58,55.48,91,87,14,2,1,0,Not Placed
+B.Com_0873,B.Com,Business Management,4.29,86.9,62,88,81,4,2,1,Not Placed
+B.Com_0874,B.Com,Finance,9.58,56.48,42,66,76,2,3,6,Placed
+B.Com_0875,B.Com,Taxation,7.43,75.57,76,83,55,8,1,2,Placed
+B.Com_0876,B.Com,Banking,5.46,49.98,45,20,90,2,2,1,Not Placed
+B.Com_0877,B.Com,Finance,8.81,61.24,56,88,50,4,4,4,Placed
+B.Com_0878,B.Com,Taxation,7.65,71.33,33,81,52,3,1,6,Not Placed
+B.Com_0879,B.Com,Taxation,9.79,89.85,83,43,18,7,0,2,Placed
+B.Com_0880,B.Com,Banking,8.88,91.55,25,92,51,7,1,6,Placed
+B.Com_0881,B.Com,Business Management,6.59,79.92,78,47,33,2,4,6,Not Placed
+B.Com_0882,B.Com,Banking,8.83,97.52,82,75,89,7,2,3,Placed
+B.Com_0883,B.Com,Accounting,4.12,61.35,50,34,51,2,1,1,Not Placed
+B.Com_0884,B.Com,Taxation,9.22,73.55,44,47,71,5,3,6,Placed
+B.Com_0885,B.Com,Finance,5.2,63.99,81,87,57,1,4,4,Not Placed
+B.Com_0886,B.Com,Banking,4.51,72.85,26,48,87,2,3,7,Not Placed
+B.Com_0887,B.Com,Taxation,7.17,71.68,37,77,49,0,0,6,Not Placed
+B.Com_0888,B.Com,Finance,6.43,56.16,35,61,14,2,3,2,Not Placed
+B.Com_0889,B.Com,Accounting,7.38,59.8,82,52,86,1,1,6,Not Placed
+B.Com_0890,B.Com,Taxation,8.3,43.02,100,41,14,5,2,2,Placed
+B.Com_0891,B.Com,Accounting,6.92,90.09,80,44,73,7,3,2,Not Placed
+B.Com_0892,B.Com,Finance,4.32,85.75,83,97,40,1,3,5,Not Placed
+B.Com_0893,B.Com,Business Management,8.37,73.07,99,98,40,4,4,6,Placed
+B.Com_0894,B.Com,Business Management,4.01,71.81,64,68,42,3,1,5,Not Placed
+B.Com_0895,B.Com,Banking,8.02,69.38,75,39,86,1,0,6,Not Placed
+B.Com_0896,B.Com,Accounting,4.91,64.66,60,83,64,1,3,1,Not Placed
+B.Com_0897,B.Com,Finance,5.89,51.75,23,68,81,4,1,3,Not Placed
+B.Com_0898,B.Com,Business Management,5.72,86.22,37,23,13,4,2,4,Not Placed
+B.Com_0899,B.Com,Taxation,5.04,43.96,38,76,28,7,1,3,Not Placed
+B.Com_0900,B.Com,Finance,7.55,72.05,26,63,96,8,3,7,Placed
+B.Com_0901,B.Com,Taxation,7.54,60.82,57,87,95,4,0,1,Placed
+B.Com_0902,B.Com,Business Management,8.3,74.71,96,48,45,6,2,1,Placed
+B.Com_0903,B.Com,Finance,6.58,87.15,77,98,39,8,2,4,Placed
+B.Com_0904,B.Com,Accounting,6.05,41.21,44,61,51,5,4,6,Not Placed
+B.Com_0905,B.Com,Taxation,4.03,48.24,99,91,56,7,2,0,Not Placed
+B.Com_0906,B.Com,Accounting,9.89,79.07,94,22,82,5,2,1,Placed
+B.Com_0907,B.Com,Accounting,4.33,46.91,74,91,49,1,0,6,Not Placed
+B.Com_0908,B.Com,Accounting,5.28,76.91,68,26,12,0,2,1,Not Placed
+B.Com_0909,B.Com,Taxation,9.41,48.12,52,99,71,5,2,7,Placed
+B.Com_0910,B.Com,Finance,4.88,46.02,54,61,91,3,3,0,Not Placed
+B.Com_0911,B.Com,Accounting,6.42,73.32,68,87,13,5,4,5,Not Placed
+B.Com_0912,B.Com,Finance,6.32,82.04,85,59,24,4,4,1,Placed
+B.Com_0913,B.Com,Business Management,6.68,84.11,65,42,97,5,4,4,Placed
+B.Com_0914,B.Com,Finance,8.74,62.54,100,39,59,5,4,6,Placed
+B.Com_0915,B.Com,Accounting,8.08,70.13,83,95,95,6,4,5,Placed
+B.Com_0916,B.Com,Accounting,8.85,61.2,95,86,50,6,1,2,Placed
+B.Com_0917,B.Com,Banking,8.47,69.48,32,55,73,2,3,5,Not Placed
+B.Com_0918,B.Com,Banking,9.74,78.39,82,42,64,3,3,3,Placed
+B.Com_0919,B.Com,Taxation,7.77,97.1,48,100,68,7,3,0,Placed
+B.Com_0920,B.Com,Finance,7.96,41.45,26,98,58,2,1,6,Not Placed
+B.Com_0921,B.Com,Accounting,8.38,77.42,43,52,87,1,4,6,Placed
+B.Com_0922,B.Com,Banking,8.11,56.06,69,98,20,7,2,3,Placed
+B.Com_0923,B.Com,Taxation,8.55,94.91,27,98,83,1,4,3,Placed
+B.Com_0924,B.Com,Business Management,9.9,53.39,56,30,99,7,2,3,Not Placed
+B.Com_0925,B.Com,Finance,7.85,87.68,31,77,86,4,4,4,Placed
+B.Com_0926,B.Com,Accounting,5.45,82.36,45,82,61,5,2,3,Not Placed
+B.Com_0927,B.Com,Business Management,8.74,51.63,35,65,56,3,0,7,Not Placed
+B.Com_0928,B.Com,Accounting,6.95,71.08,100,56,72,1,0,5,Not Placed
+B.Com_0929,B.Com,Banking,5.66,71.89,28,78,99,1,4,2,Not Placed
+B.Com_0930,B.Com,Business Management,4.37,88.9,51,63,28,2,1,3,Not Placed
+B.Com_0931,B.Com,Taxation,9.32,99.81,64,46,78,2,2,0,Placed
+B.Com_0932,B.Com,Business Management,8.86,42.17,67,76,26,4,4,6,Not Placed
+B.Com_0933,B.Com,Finance,9.83,60.7,57,82,84,8,1,2,Placed
+B.Com_0934,B.Com,Business Management,9.31,51.69,28,59,84,6,1,7,Not Placed
+B.Com_0935,B.Com,Banking,9.26,63.19,96,96,46,5,1,7,Placed
+B.Com_0936,B.Com,Accounting,4.78,90.55,29,96,67,8,1,6,Placed
+B.Com_0937,B.Com,Finance,5.21,66.66,34,57,88,8,1,3,Placed
+B.Com_0938,B.Com,Taxation,4.46,96.02,80,51,21,8,1,0,Not Placed
+B.Com_0939,B.Com,Taxation,7.89,88.61,61,57,12,5,0,3,Placed
+B.Com_0940,B.Com,Finance,7.26,84.29,68,74,86,6,0,4,Not Placed
+B.Com_0941,B.Com,Accounting,9.43,90.42,91,84,75,4,2,3,Placed
+B.Com_0942,B.Com,Finance,7.07,85.74,58,98,32,8,1,3,Placed
+B.Com_0943,B.Com,Finance,7.04,84.24,73,57,37,2,4,7,Not Placed
+B.Com_0944,B.Com,Finance,5.7,86.91,63,42,11,3,0,4,Not Placed
+B.Com_0945,B.Com,Business Management,5.8,54.18,89,93,60,1,3,0,Not Placed
+B.Com_0946,B.Com,Taxation,9.22,50.75,20,60,57,6,4,4,Placed
+B.Com_0947,B.Com,Taxation,8.28,92.24,83,31,62,6,4,4,Placed
+B.Com_0948,B.Com,Finance,8.02,92.57,77,81,27,4,0,6,Not Placed
+B.Com_0949,B.Com,Accounting,5.2,56.12,81,20,72,2,4,3,Not Placed
+B.Com_0950,B.Com,Finance,6.72,67.81,58,81,57,5,1,2,Not Placed
+B.Com_0951,B.Com,Finance,4.57,84.03,97,58,22,6,2,5,Not Placed
+B.Com_0952,B.Com,Accounting,7.51,56.72,70,34,89,7,0,0,Not Placed
+B.Com_0953,B.Com,Banking,7.59,56.38,89,66,17,8,2,0,Placed
+B.Com_0954,B.Com,Accounting,4.21,66.71,88,24,14,4,2,5,Not Placed
+B.Com_0955,B.Com,Accounting,6.06,53.37,69,27,39,0,1,7,Not Placed
+B.Com_0956,B.Com,Accounting,4.01,61.19,56,89,78,3,3,7,Not Placed
+B.Com_0957,B.Com,Finance,9.48,94.09,79,87,35,7,0,2,Placed
+B.Com_0958,B.Com,Taxation,7.81,46.22,53,58,92,5,3,5,Not Placed
+B.Com_0959,B.Com,Finance,9.9,53.05,59,30,18,5,2,2,Not Placed
+B.Com_0960,B.Com,Business Management,4.04,82.76,52,93,66,3,2,3,Not Placed
+B.Com_0961,B.Com,Accounting,8.93,66.3,55,31,65,2,1,4,Not Placed
+B.Com_0962,B.Com,Business Management,7.62,54.5,89,61,66,5,1,7,Not Placed
+B.Com_0963,B.Com,Accounting,5.19,68.69,93,28,57,6,0,0,Not Placed
+B.Com_0964,B.Com,Taxation,4.38,75.07,62,52,62,7,2,6,Not Placed
+B.Com_0965,B.Com,Business Management,8.86,62.43,25,73,48,6,3,7,Not Placed
+B.Com_0966,B.Com,Finance,9.19,72.03,96,75,48,0,3,6,Placed
+B.Com_0967,B.Com,Accounting,7.34,85.36,44,41,32,8,1,7,Not Placed
+B.Com_0968,B.Com,Finance,4.72,49.66,92,34,53,2,4,4,Not Placed
+B.Com_0969,B.Com,Banking,6.24,66.41,87,67,54,0,3,2,Placed
+B.Com_0970,B.Com,Taxation,8.49,90.4,50,63,68,6,2,3,Placed
+B.Com_0971,B.Com,Banking,5.82,55.23,20,95,62,7,1,6,Not Placed
+B.Com_0972,B.Com,Accounting,7.38,70.15,47,72,72,0,1,7,Not Placed
+B.Com_0973,B.Com,Accounting,8.96,83.66,72,28,53,2,0,7,Not Placed
+B.Com_0974,B.Com,Banking,8.36,95.4,30,45,35,0,2,3,Not Placed
+B.Com_0975,B.Com,Banking,7.02,43.09,56,95,74,1,1,1,Not Placed
+B.Com_0976,B.Com,Finance,8.03,44.03,32,73,12,4,1,5,Not Placed
+B.Com_0977,B.Com,Finance,8.74,61.88,30,20,35,3,4,5,Not Placed
+B.Com_0978,B.Com,Taxation,7.78,96.5,40,26,23,6,0,6,Not Placed
+B.Com_0979,B.Com,Banking,5.91,83.52,58,23,57,6,3,7,Not Placed
+B.Com_0980,B.Com,Finance,8.53,56.77,32,58,93,4,4,6,Not Placed
+B.Com_0981,B.Com,Taxation,9.63,58.67,74,59,86,0,3,7,Placed
+B.Com_0982,B.Com,Business Management,5.67,63.32,70,41,98,7,4,5,Placed
+B.Com_0983,B.Com,Business Management,5.22,88.49,80,32,96,2,3,2,Not Placed
+B.Com_0984,B.Com,Accounting,4.06,75.03,30,54,36,4,2,6,Not Placed
+B.Com_0985,B.Com,Accounting,8.89,56.47,61,86,29,2,4,3,Not Placed
+B.Com_0986,B.Com,Accounting,4.16,78.7,77,83,85,2,0,4,Not Placed
+B.Com_0987,B.Com,Finance,6.95,46.59,88,21,42,4,0,6,Not Placed
+B.Com_0988,B.Com,Banking,5.84,70.24,58,43,59,4,4,4,Not Placed
+B.Com_0989,B.Com,Accounting,5.08,69.57,57,77,62,1,1,3,Not Placed
+B.Com_0990,B.Com,Banking,4.21,76.04,78,80,50,1,3,4,Not Placed
+B.Com_0991,B.Com,Finance,9.26,47.22,55,59,39,5,2,3,Not Placed
+B.Com_0992,B.Com,Finance,4.12,61.15,56,75,84,6,3,5,Not Placed
+B.Com_0993,B.Com,Banking,9.58,83.51,64,77,76,8,0,1,Placed
+B.Com_0994,B.Com,Taxation,4.29,64.34,97,46,68,7,2,2,Not Placed
+B.Com_0995,B.Com,Banking,8.34,90.62,95,71,93,7,2,0,Placed
+B.Com_0996,B.Com,Accounting,6.95,56.2,74,25,48,8,1,7,Not Placed
+B.Com_0997,B.Com,Banking,4.15,60.81,86,77,100,8,4,0,Not Placed
+B.Com_0998,B.Com,Business Management,7.16,40.66,57,23,61,2,4,4,Not Placed
+B.Com_0999,B.Com,Banking,7.47,42.99,82,57,61,6,1,4,Not Placed
+B.Com_1000,B.Com,Finance,6.94,96.74,46,39,71,1,3,7,Not Placed
